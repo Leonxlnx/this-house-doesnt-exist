@@ -1,0 +1,10 @@
+import fs from 'node:fs'; import zlib from 'node:zlib'; import { index, IN } from './prep.mjs'; import { pathToFileURL } from 'node:url';
+const { sun } = await import(new URL('../app/src/world/instant_worker.js', import.meta.url).href);
+/** The two pictures of depths in steps. Where leaves lie over each other every point has a depth of its own, which nobody sees: there the middle one of its neighbours stands for it. */
+export function sunMaps(steps, { share = [0.45, 0.45], rounds = 2, up = [1, 0] } = {}) {
+  const g = zlib.gunzipSync(fs.readFileSync(IN + 'sun.bin')), S = sun(g.buffer.slice(g.byteOffset, g.byteOffset + g.length), index.sun.frames.map((f) => f.size));
+  return S.map((a, k) => { const N = index.sun.frames[k].size, st = steps[k]; let q = Uint16Array.from(a, (v) => (v ? Math.max(1, Math.round(v / st) + up[k]) : 0)); const far = Math.round(100 / st) + 2;      // 100 = 21 cm
+    const odd = new Uint8Array(N * N); for (let y = 1; y < N; y++) for (let x = 1; x < N; x++) { const i = y * N + x; if (Math.abs(q[i] - q[i - 1] - q[i - N] + q[i - N - 1]) > far) odd[i] = 1; }
+    const R = 4, sum = new Int32Array((N + 1) * (N + 1)); for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) sum[(y + 1) * (N + 1) + x + 1] = odd[y * N + x] + sum[y * (N + 1) + x + 1] + sum[(y + 1) * (N + 1) + x] - sum[y * (N + 1) + x]; const wild = new Uint8Array(N * N); let many = 0; for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) { const x0 = Math.max(0, x - R), x1 = Math.min(N, x + R + 1), y0 = Math.max(0, y - R), y1 = Math.min(N, y + R + 1), s = sum[y1 * (N + 1) + x1] - sum[y0 * (N + 1) + x1] - sum[y1 * (N + 1) + x0] + sum[y0 * (N + 1) + x0]; if (s > share[k] * (x1 - x0) * (y1 - y0)) { wild[y * N + x] = 1; many++; } }
+    for (let r = 0; r < rounds; r++) { const o = q.slice(), l = []; for (let y = 1; y < N - 1; y++) for (let x = 1; x < N - 1; x++) { const i = y * N + x; if (!wild[i]) continue; l.length = 0; for (let b = -1; b <= 1; b++) for (let c = -1; c <= 1; c++) l.push(q[i + b * N + c]); l.sort((m, n) => m - n); o[i] = l[4]; } q = o; } return { N, q, wild: many / N / N }; });
+}

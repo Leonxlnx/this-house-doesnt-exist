@@ -31,6 +31,10 @@ Then open http://localhost:5190. The first start prepares a few files, which too
 
 It was built and tested on a Windows laptop with a Radeon 780M, a graphics chip without memory of its own. The textures are BC7, which desktop graphics cards read directly and most phones do not. If it runs slowly, pick a lower quality level in the menu (Esc).
 
+### Without installing
+
+Download [page/house.html](page/house.html) and open it. It is the whole house in one 16 MB file that loads nothing from the internet. You can walk through every room, but nothing opens or switches on, and the light is simpler. `node page/page.mjs` builds it again after the first `npm run dev`.
+
 ## Controls
 
 | | Mouse and keyboard | Gamepad |

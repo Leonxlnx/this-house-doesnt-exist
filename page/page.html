@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>This house doesn't exist</title>
+<style>
+:root{color-scheme:dark}
+html,body{margin:0;height:100%;overflow:hidden;background:#23221f;color:#f3f0ea;font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+#view{position:fixed;inset:0;width:100%;height:100%;display:block;outline:none;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#view:active{cursor:grabbing}
+#veil{position:fixed;inset:0;z-index:3;display:grid;place-content:center;justify-items:center;gap:20px;padding:24px;background:#23221f;text-align:center;transition:opacity .6s}
+#veil.away{opacity:0;pointer-events:none}
+#word{margin:0;font-size:22px;font-weight:500;letter-spacing:-.01em;text-wrap:balance}
+#veil div{width:180px;height:2px;background:rgba(243,240,234,.16);overflow:hidden}
+#bar{display:block;height:100%;background:#f3f0ea;transform:scaleX(0);transform-origin:0 50%;transition:transform .3s}
+#help{position:fixed;z-index:1;left:0;right:0;bottom:calc(26px + env(safe-area-inset-bottom));margin:0;padding:0 24px;text-align:center;pointer-events:none;opacity:0;transition:opacity .5s;text-shadow:0 0 14px rgba(0,0,0,.6),0 1px 2px rgba(0,0,0,.5)}
+#help.on{opacity:1}
+#rooms{position:fixed;z-index:2;top:calc(16px + env(safe-area-inset-top));left:calc(16px + env(safe-area-inset-left));opacity:0;pointer-events:none;transition:opacity .5s}
+#rooms.on{opacity:1;pointer-events:auto}
+button{font:inherit;color:inherit;border:0;background:none;margin:0;padding:0;cursor:pointer;text-align:left;-webkit-tap-highlight-color:transparent}
+#where{display:flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border-radius:10px;background:rgba(30,29,26,.62)}
+#where::after{content:"";width:6px;height:6px;margin-top:-4px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);opacity:.7}
+#where[aria-expanded=true]::after{transform:rotate(225deg);margin-top:3px}
+#where:hover{background:rgba(30,29,26,.8)}
+#list{margin-top:6px;padding:6px;border-radius:12px;background:rgba(30,29,26,.88);max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:rgba(243,240,234,.3) transparent}
+#list[hidden]{display:none}
+#list button{display:block;width:100%;min-width:168px;padding:6px 12px;border-radius:7px;color:rgba(243,240,234,.78)}
+#list button:hover{background:rgba(243,240,234,.1);color:#f3f0ea}
+#list button[aria-current]{color:#fff;font-weight:600}
+#list button:disabled{opacity:.38;cursor:default;background:none}
+button:focus-visible{outline:2px solid #f3f0ea;outline-offset:2px}
+@media (pointer:coarse){#list button{padding:9px 14px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="A house you can walk through"></canvas>
+<p id="help" role="status"></p>
+<nav id="rooms" aria-label="Rooms"><button id="where" type="button" aria-expanded="false" aria-controls="list">Foyer</button><div id="list" hidden></div></nav>
+<div id="veil"><p id="word">This house doesn't exist</p><div><i id="bar"></i></div></div>
+<script id="unpack">/*UNPACK*/</script>
+<script>/*MAIN*/
+var got=House.start(/*SET*/)||function(){};</script>
+<!--BLOCKS-->
+</body>
+</html>
