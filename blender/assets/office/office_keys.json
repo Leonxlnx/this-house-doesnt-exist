@@ -1,0 +1,12 @@
+{
+ "_about": "US ANSI keyboard without number block, units of 19.05 mm. Rows from the back: y = first line in units, then keys [label, width, KeyboardEvent.code, colour] or a gap (number). a|b = upper and lower label. Read by keyboard_mech.py and cook/lanes/C_tools/office_tex.mjs, which prints the caps.",
+ "size": [18.25, 6.25],
+ "rows": [
+  [0, [["esc",1,"Escape","o"], 1, ["F1",1,"F1","l"], ["F2",1,"F2","l"], ["F3",1,"F3","l"], ["F4",1,"F4","l"], 0.5, ["F5",1,"F5","g"], ["F6",1,"F6","g"], ["F7",1,"F7","g"], ["F8",1,"F8","g"], 0.5, ["F9",1,"F9","l"], ["F10",1,"F10","l"], ["F11",1,"F11","l"], ["F12",1,"F12","l"], 0.25, ["print",1,"PrintScreen","g"], ["scroll",1,"ScrollLock","g"], ["pause",1,"Pause","g"]]],
+  [1.25, [["~|`",1,"Backquote","l"], ["!|1",1,"Digit1","l"], ["@|2",1,"Digit2","l"], ["#|3",1,"Digit3","l"], ["$|4",1,"Digit4","l"], ["%|5",1,"Digit5","l"], ["^|6",1,"Digit6","l"], ["&|7",1,"Digit7","l"], ["*|8",1,"Digit8","l"], ["(|9",1,"Digit9","l"], [")|0",1,"Digit0","l"], ["_|-",1,"Minus","l"], ["+|=",1,"Equal","l"], ["backspace",2,"Backspace","g"], 0.25, ["insert",1,"Insert","g"], ["home",1,"Home","g"], ["page up",1,"PageUp","g"]]],
+  [2.25, [["tab",1.5,"Tab","g"], ["Q",1,"KeyQ","l"], ["W",1,"KeyW","l"], ["E",1,"KeyE","l"], ["R",1,"KeyR","l"], ["T",1,"KeyT","l"], ["Y",1,"KeyY","l"], ["U",1,"KeyU","l"], ["I",1,"KeyI","l"], ["O",1,"KeyO","l"], ["P",1,"KeyP","l"], ["{|[",1,"BracketLeft","l"], ["}|]",1,"BracketRight","l"], ["||\\",1.5,"Backslash","l"], 0.25, ["delete",1,"Delete","g"], ["end",1,"End","g"], ["page dn",1,"PageDown","g"]]],
+  [3.25, [["caps",1.75,"CapsLock","g"], ["A",1,"KeyA","l"], ["S",1,"KeyS","l"], ["D",1,"KeyD","l"], ["F",1,"KeyF","l"], ["G",1,"KeyG","l"], ["H",1,"KeyH","l"], ["J",1,"KeyJ","l"], ["K",1,"KeyK","l"], ["L",1,"KeyL","l"], [":|;",1,"Semicolon","l"], ["\"|'",1,"Quote","l"], ["enter",2.25,"Enter","o"]]],
+  [4.25, [["shift",2.25,"ShiftLeft","g"], ["Z",1,"KeyZ","l"], ["X",1,"KeyX","l"], ["C",1,"KeyC","l"], ["V",1,"KeyV","l"], ["B",1,"KeyB","l"], ["N",1,"KeyN","l"], ["M",1,"KeyM","l"], ["<|,",1,"Comma","l"], [">|.",1,"Period","l"], ["?|/",1,"Slash","l"], ["shift",2.75,"ShiftRight","g"], 1.25, ["\u2191",1,"ArrowUp","g"]]],
+  [5.25, [["ctrl",1.25,"ControlLeft","g"], ["os",1.25,"MetaLeft","g"], ["alt",1.25,"AltLeft","g"], ["",6.25,"Space","l"], ["alt",1.25,"AltRight","g"], ["fn",1.25,"Fn","g"], ["menu",1.25,"ContextMenu","g"], ["ctrl",1.25,"ControlRight","g"], 0.25, ["\u2190",1,"ArrowLeft","g"], ["\u2193",1,"ArrowDown","g"], ["\u2192",1,"ArrowRight","g"]]]
+ ]
+}

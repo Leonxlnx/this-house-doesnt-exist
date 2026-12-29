@@ -1,0 +1,16 @@
+{
+  "_about": "Office and gym corner (lane C, topic office, pack blender/assets/office). office_atlas is one 2048 picture for all prints and small plain parts (cells in assets-src/generated/office/atlas.json, drawn by cook/lanes/C_tools/office_tex.mjs, own work). Screens use dsk_screen, small metal and paper come from dsk_atlas, wood from oak_furniture, black steel from metal_black, bench pads from leather_black.",
+
+  "office_atlas": { "maps": { "col": "assets-src/generated/office/col.png", "rough": "assets-src/generated/office/rough.png", "metal": "assets-src/generated/office/metal.png" }, "size": [1, 1], "res": { "col": 2048, "orm": 1024 }, "color": [0.60, 0.60, 0.58], "rough": [0.0, 1.0], "metal": 1 },
+  "office_board": { "maps": { "col": "assets-src/generated/office/board.png", "rough": "assets-src/generated/base/smudge.png" }, "size": [1, 1], "res": { "col": 1650, "orm": 512 }, "color": [0.92, 0.93, 0.92], "rough": [0.10, 0.26], "clearcoat": 0.5, "clearcoatRough": 0.08 },
+  "office_plastic": { "color": [0.150, 0.152, 0.158], "maps": { "nrm": "assets-src/generated/base/grain_nrm.png", "rough": "assets-src/generated/base/smudge.png" }, "size": [0.07, 0.07], "rough": [0.44, 0.62], "normal": 0.55 },
+  "office_plastic_pale": { "extends": "office_plastic", "color": [0.800, 0.797, 0.780], "rough": [0.38, 0.55], "normal": 0.35 },
+  "office_powder": { "color": [0.770, 0.772, 0.765], "maps": { "nrm": "assets-src/generated/base/powder_nrm.png", "rough": "assets-src/generated/base/smudge.png" }, "size": [0.10, 0.10], "rough": [0.38, 0.54], "normal": 0.35 },
+  "office_net": { "type": "foliage", "maps": { "col": "assets-src/generated/office/net.png" }, "size": [0.060, 0.060], "res": { "col": 512 }, "color": [0.155, 0.160, 0.170], "rough": 0.72, "translucency": 0, "alphaTest": 0.42 },
+  "office_fabric": { "type": "fabric", "color": [0.205, 0.215, 0.235], "maps": { "nrm": "assets-src/generated/base/linen_nrm.png", "rough": "assets-src/generated/base/smudge.png" }, "size": [0.11, 0.11], "rough": [0.80, 0.94], "normal": 0.7, "sheen": 0.25 },
+  "office_jacket": { "type": "fabric", "color": [0.235, 0.265, 0.250], "maps": { "nrm": "assets-src/generated/base/linen_nrm.png", "rough": "assets-src/generated/base/smudge.png" }, "size": [0.085, 0.085], "rough": [0.78, 0.92], "normal": 0.45, "sheen": 0.15 },
+  "office_belt": { "maps": { "col": "assets-src/generated/office/belt.png", "rough": "assets-src/generated/office/belt_rough.png" }, "size": [0.50, 1.00], "res": { "col": 1024, "orm": 512 }, "color": [0.13, 0.13, 0.132], "rough": [0.0, 1.0] },
+  "office_fleck": { "maps": { "col": "assets-src/generated/office/fleck.png", "nrm": "assets-src/generated/base/powder_nrm.png" }, "size": [0.50, 0.50], "res": { "col": 1024, "nrm": 512 }, "color": [0.20, 0.205, 0.215], "rough": 0.86, "normal": 0.5 },
+  "office_foam": { "color": [0.205, 0.400, 0.415], "maps": { "nrm": "assets-src/generated/base/grain_nrm.png", "rough": "assets-src/generated/base/smudge.png" }, "size": [0.05, 0.05], "rough": [0.76, 0.92], "normal": 0.9 },
+  "office_ball": { "color": [0.420, 0.475, 0.530], "maps": { "nrm": "assets-src/generated/base/grain_nrm.png", "rough": "assets-src/generated/base/smudge.png" }, "size": [0.12, 0.12], "rough": [0.34, 0.54], "normal": 0.25 }
+}

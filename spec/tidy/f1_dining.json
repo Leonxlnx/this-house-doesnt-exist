@@ -1,0 +1,14 @@
+{
+  "note": "Level 2 after STYLE.md: table = runner, wooden bowl, two candles, vase, otherwise empty; no thing on a chair; floor empty. Coasters, cards, glasses, matches, the fruit of three kinds and the magazine come at 3 with the homework, food and box at 4.",
+  "things": {
+    "kd_reading_glasses": 3, "kd_cards": 3, "kd_matches": 3, "fit_din_magazine": 3, "kd_party_letter": 3, "kd_party_list": 3, "kd_pen_jess": 3, "kd_maths": 3, "kd_week": 3, "kd_pencil_theo": 3, "kd_eraser": 3, "kd_crayon_box": 3, "kd_placemat_a": 3, "kd_placemat_b": 3, "kd_watch": 3, "fit_din_salt": 3, "fit_din_pepper": 3, "kd_tote": 3, "kd_shirt_mark": 3, "kd_dog_bone": 3, "pr_dining_1": 3, "pr_dining_2": 3, "pr_dining_3": 3,
+    "kd_tape_measure": 4, "kd_match": 4, "kd_cards_band": 4, "kd_pickle_lid": 4, "kd_peg": 4, "fit_din_plate": 4, "fit_din_crust": 4, "fit_din_glass": 4, "pk_chips_dining": 4, "kd_muffin_bag": 4, "kd_napkin": 4, "fit_din_party_box": 4, "fit_din_party_cups": 4, "fit_din_party_napkins": 4, "fit_din_party_plates": 4, "fit_din_towel": 4, "kd_flip_flop": 4, "kd_flag_floor": 4, "kd_bouncy_ball": 4, "fit_din_brick_way_0": 4, "fit_din_brick_way_1": 4, "kd_wedge": 4, "felt_pad_lost": 4, "traces_f1_dining": 4,
+    "kd_eraser_crumbs": 5, "fit_din_crumbs": 5, "kd_crumbs_floor": 5, "pr_berry_floor": 5
+  },
+  "groups": {
+    "kd_coasters/*": 3, "kd_crayons/*": 3, "kd_coaster/*": 3,
+    "kd_crayon_broken/*": 4, "kd_crayon_floor/*": 4,
+    "kd_shavings/*": 5
+  },
+  "rest": 0
+}

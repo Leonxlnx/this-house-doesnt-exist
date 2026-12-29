@@ -1,0 +1,164 @@
+/* The interface: a dot, one line, sheets that come when they are asked for. Everything else is the house.
+   All sizes are em of one size, 15 px times --k (index.js: the setting for the text size times the size chosen in the browser), so large text keeps its proportions.
+   Dark behind white words: .68 of near black gives 6:1 even in front of a white wall. */
+.u { --ink: #23231f; --soft: #64625b; --line: rgba(35, 35, 31, .12); --paper: #f7f6f3; --well: #e9e7e1; --shade: rgba(26, 26, 24, .68); --accent: #2f4a3c; --k: 1; --edge: max(1.6em, env(safe-area-inset-bottom));
+  position: fixed; inset: 0; overflow: hidden; pointer-events: none; font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", sans-serif; font-size: calc(15px * var(--k)); line-height: 1.45; color: var(--ink); }
+.u [hidden] { display: none !important; }
+.u button { font: inherit; cursor: pointer; }
+.u kbd { display: inline-block; min-width: 1.7em; padding: .02em .42em .06em; border-radius: .36em; font: inherit; font-size: .9em; line-height: 1.5; text-align: center; white-space: nowrap; }
+
+/* ---------------------------------------------------------------- the point where the hand is */
+.u-dot { position: absolute; left: 50%; top: 50%; width: 16px; height: 16px; margin: -8px 0 0 -8px; opacity: 0; transition: opacity .18s; }
+.u-dot::before, .u-dot::after { content: ""; position: absolute; border-radius: 50%; transition: transform .14s ease-out, opacity .14s; }
+.u-dot::before { inset: 6px; background: #fff; box-shadow: 0 0 0 .75px rgba(0, 0, 0, .32); }
+.u-dot::after { inset: 1px; border: 1.5px solid #fff; box-shadow: 0 0 0 .75px rgba(0, 0, 0, .28), inset 0 0 0 .75px rgba(0, 0, 0, .28); opacity: 0; transform: scale(.45); }
+.u-dot.on { opacity: .8; }
+.u-dot.on.hover { opacity: .95; }
+.u-dot.hover::before { transform: scale(.4); opacity: 0; }
+.u-dot.hover::after { transform: none; opacity: 1; }
+
+/* ---------------------------------------------------------------- lines on the picture */
+.u-line, .u-first, .u-note, .u-more, .u-hear { position: absolute; left: 50%; transform: translateX(-50%); width: max-content; max-width: min(36em, calc(100vw - 2.4em)); padding: .34em .8em .4em; border-radius: .6em; background: var(--shade); color: #fff; opacity: 0; transition: opacity .16s; }
+.u-line, .u-first { display: flex; flex-wrap: wrap; justify-content: center; gap: .2em 1.1em; }
+.u-line { top: calc(50% + 2em); }
+.u-first { top: auto; bottom: 22%; padding: .5em 1em .56em; transition-duration: .35s; }
+.u-note { bottom: calc(var(--edge) + .8em); text-align: center; text-wrap: balance; transition-duration: .25s; }
+.u-note .u-act + .u-act { margin-left: 1.1em; }
+.u-start.on:not(.touch) ~ .u-note { bottom: calc(var(--edge) + 5.4em); }
+/* sounds in words: a corner of their own, one line higher than the notes, so the two never meet */
+.u-hear { left: 1.6em; bottom: calc(var(--edge) + 3.8em); transform: none; max-width: min(22em, calc(100vw - 3.2em)); }
+.u-line.on, .u-first.on, .u-note.on, .u-more.on, .u-hear.on { opacity: 1; }
+.u-act { display: inline-flex; align-items: baseline; gap: .5em; }
+/* keys are outlined, not filled: a lighter field behind white letters would fall under 4.5:1 */
+.u-act kbd, .u-more kbd { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .55); transition: background .1s, color .1s; }
+.u-first .u-act { gap: .4em; }
+.u-first .u-act > span { margin-left: .2em; }
+.u-first kbd.on { background: #fff; color: var(--ink); }
+
+/* everything one can do, while its key is held: beside the middle, so the thing itself stays visible */
+.u-more { left: calc(50% + 5em); top: 50%; bottom: auto; transform: translateY(-50%); display: grid; grid-template-columns: auto auto; gap: .34em .8em; align-items: baseline; max-width: calc(50vw - 6em); max-height: calc(100vh - 3em); overflow: hidden; padding: .8em 1.1em .9em .9em; }
+.u-keycell { text-align: right; white-space: nowrap; }
+.u-keycell kbd + kbd { margin-left: .25em; }
+
+/* ---------------------------------------------------------------- the way in, whenever the mouse is free */
+.u-start { position: absolute; left: 50%; bottom: calc(var(--edge) + .8em); transform: translateX(-50%); display: flex; gap: .5em; opacity: 0; visibility: hidden; transition: opacity .4s, visibility 0s .4s; }
+.u-start.on { opacity: 1; visibility: visible; transition: opacity .4s; }
+.u-start button { padding: .62em 1.15em .7em; border: 0; border-radius: .75em; background: var(--shade); color: #fff; font-size: 1.06em; white-space: nowrap; transition: background .15s; }
+.u-start.on button { pointer-events: auto; }
+.u-start button:hover { background: rgba(26, 26, 24, .84); }
+.u-start.touch { left: auto; right: max(1em, env(safe-area-inset-right)); bottom: auto; top: max(1em, env(safe-area-inset-top)); transform: none; }
+.u-start.touch .u-walk { display: none; }
+.u-start.touch .u-gear { min-height: 44px; }
+
+/* ---------------------------------------------------------------- buttons for the thumb: 44 px is the smallest size a thumb hits without looking */
+.u-touch { position: absolute; right: max(1em, env(safe-area-inset-right)); bottom: calc(var(--edge) + .4em); display: flex; align-items: flex-end; justify-content: flex-end; gap: .55em; max-width: calc(100vw - 2em); }
+/* the first column is only there after 'More' */
+.u-thumbs { display: flex; flex-direction: column; align-items: flex-end; gap: .55em; min-width: 0; }
+.u-thumb { min-height: 48px; padding: .5em 1.1em .56em; border: 0; border-radius: .8em; background: var(--shade); color: #fff; pointer-events: auto; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.u-thumb:active, .u-thumb.on { background: #f7f6f3; color: var(--ink); }
+
+/* ---------------------------------------------------------------- sheets: on the right, so that a change can be seen in the house */
+.u-sheet { position: absolute; right: 1.6em; top: 50%; width: min(25.5em, calc(100vw - 2em)); max-height: calc(100vh - 3em); overflow: auto; padding: 1.45em 1.6em 0; border-radius: 1em; background: var(--paper); box-shadow: 0 1px 2px rgba(0, 0, 0, .12), 0 12px 32px rgba(0, 0, 0, .16); pointer-events: auto; overscroll-behavior: contain;
+  opacity: 0; transform: translate(10px, -50%); transition: opacity .16s, transform .2s ease-out; }
+.u-sheet.on { opacity: 1; transform: translate(0, -50%); }
+.u-sheet.wide { width: min(66em, calc(100vw - 2em)); }
+.u-sheet h2 { margin: 0 0 .7em; font-size: 1.27em; line-height: 1.3; font-weight: 600; text-wrap: balance; }
+.u-sheet h3 { margin: 1.5em 0 .1em; font-size: 1em; font-weight: 600; color: var(--soft); }
+.u-sheet h2 + h3 { margin-top: 0; }
+.u-sheet p { margin: 0 0 .8em; }
+.u-soft { color: var(--soft); }
+/* always in sight. The space under it is its own and not that of the sheet: browsers do not agree on whether a sticky line stops before or after the padding */
+.u-foot { position: sticky; bottom: 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .4em 1em; margin: .5em 0 0; padding: .8em 0 1.35em; background: var(--paper); }
+.u-main { padding: .52em 1.2em .6em; border: 0; border-radius: .66em; background: var(--ink); color: #fff; font-weight: 500; }
+.u-main:hover { background: #3a3a35; }
+.u-plain { padding: .52em 0 .6em; border: 0; background: none; color: var(--soft); text-align: left; }
+.u-plain:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.u-items { margin: .4em 0 .2em; border-top: 1px solid var(--line); }
+.u-item { display: flex; justify-content: space-between; align-items: center; gap: 1em; width: 100%; padding: .68em .1em .74em; border: 0; border-bottom: 1px solid var(--line); background: none; color: var(--ink); text-align: left; }
+.u-item:hover > span { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.u-sheet kbd { padding: 0 .38em; border: 1px solid rgba(35, 35, 31, .24); background: #fff; color: var(--ink); }
+
+/* where the keyboard is */
+.u-sheet :focus-visible, .u-photo :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.u-item:focus-visible { outline-offset: -2px; border-radius: .4em; }
+.u-start button:focus-visible, .u-thumb:focus-visible { outline: 2px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 6px rgba(26, 26, 24, .7); }
+
+/* ---------------------------------------------------------------- controls */
+.u-field { margin: 0; padding: .8em 0; border: 0; border-top: 1px solid var(--line); min-width: 0; }
+h2 + .u-field, h3 + .u-field { border-top: 0; padding-top: .3em; }
+.u-row { display: flex; align-items: center; justify-content: space-between; gap: 1em; }
+.u-field legend { float: left; width: 100%; margin-bottom: .5em; padding: 0; font-weight: 500; }
+.u-row > label { font-weight: 500; }
+.u-field legend + * { clear: both; }
+.u-field small { display: block; margin-top: .1em; font-size: .9em; color: var(--soft); font-weight: 400; }
+.u-seg { display: flex; flex-wrap: wrap; padding: .2em; border-radius: .66em; background: var(--well); }
+.u-seg label { position: relative; flex: 1 1 auto; text-align: center; cursor: pointer; }
+.u-seg input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.u-seg span { display: block; padding: .28em .45em .38em; border-radius: .5em; color: #504e48; white-space: nowrap; transition: background .12s, color .12s; }
+.u-seg input:checked + span { background: #fff; color: var(--ink); box-shadow: 0 1px 2px rgba(0, 0, 0, .14); }
+.u-seg input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 1px; }
+.u-slide { display: flex; align-items: center; gap: .7em; min-width: 0; }
+.u-slide output { min-width: 2.8em; text-align: right; color: var(--soft); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.u-range { flex: 0 1 9.6em; width: 9.6em; min-width: 5em; height: 1.7em; margin: 0; background: none; appearance: none; -webkit-appearance: none; cursor: pointer; touch-action: pan-y; }
+/* two flat colours, the border between them is where the thumb is */
+.u-range::-webkit-slider-runnable-track { height: 4px; border-radius: 2px; background: linear-gradient(to right, var(--accent) var(--at, 50%), #c9c6bd var(--at, 50%)); }
+.u-range::-moz-range-track { height: 4px; border-radius: 2px; background: #c9c6bd; }
+.u-range::-moz-range-progress { height: 4px; border-radius: 2px; background: var(--accent); }
+.u-range::-webkit-slider-thumb { appearance: none; -webkit-appearance: none; width: 1.2em; height: 1.2em; margin-top: calc(2px - .6em); border: 0; border-radius: 50%; background: var(--accent); }
+.u-range::-moz-range-thumb { width: 1.2em; height: 1.2em; border: 0; border-radius: 50%; background: var(--accent); }
+.u-switch { flex: none; position: relative; width: 2.8em; height: 1.66em; margin: 0; border-radius: .83em; appearance: none; -webkit-appearance: none; background: #8a877d; cursor: pointer; font-size: 1em; transition: background .15s; }
+.u-switch::after { content: ""; position: absolute; left: .13em; top: .13em; width: 1.4em; height: 1.4em; border-radius: 50%; background: #fff; transition: transform .15s ease-out; }
+.u-switch:checked { background: var(--accent); }
+.u-switch:checked::after { transform: translateX(1.14em); }
+
+/* ---------------------------------------------------------------- help */
+/* as many columns as have room at this text size: three on a laptop, so that everything is seen at once; one on a phone */
+.u-cols { columns: 19em 3; column-gap: 2.4em; }
+.u-group { break-inside: avoid; margin-bottom: 1.4em; }
+.u-group h3 { margin-top: 0; }
+.u-keys { margin: 0; display: grid; grid-template-columns: 1fr auto; }
+.u-keys dt, .u-keys dd { margin: 0; padding: .4em 0; border-top: 1px solid var(--line); }
+.u-keys dt:first-of-type, .u-keys dt:first-of-type + dd { border-top: 0; }
+.u-keys dd { padding-left: 1em; text-align: right; color: var(--soft); }
+.u-try { margin: 0; padding: 0; list-style: none; }
+.u-try li { padding: .4em 0; border-top: 1px solid var(--line); }
+.u-try li:first-child { border-top: 0; }
+
+/* ---------------------------------------------------------------- photo */
+.u-film { position: absolute; inset: 0; width: 100%; height: 100%; }
+.u-focus { position: absolute; width: 46px; height: 46px; margin: -23px 0 0 -23px; border: 1.5px solid #fff; border-radius: 5px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .25); opacity: 0; transition: opacity .3s; }
+.u-focus.on { opacity: .95; transition-duration: .05s; }
+/* what will be saved stays clear, the rest is dimmed */
+.u-crop { position: absolute; box-shadow: 0 0 0 200vmax rgba(26, 26, 24, .6); }
+.u-photo { position: absolute; right: 1.6em; bottom: var(--edge); width: min(25em, calc(100vw - 2em)); max-height: calc(100vh - 3em); overflow: auto; padding: .8em 1.3em .9em; border-radius: 1em; background: var(--paper); box-shadow: 0 1px 2px rgba(0, 0, 0, .12), 0 12px 32px rgba(0, 0, 0, .16); pointer-events: auto; overscroll-behavior: contain; transition: opacity .16s; }
+.u-photo.busy { opacity: 0; pointer-events: none; }
+.u-photo .u-field { padding: .28em 0; border: 0; }
+.u-photo .u-row > label { font-weight: 400; }
+.u-photo .u-seg { flex: 0 1 auto; }
+.u-photo .u-seg span { padding: .16em .6em .24em; }
+.u-photo .u-range { width: 8em; flex-basis: 8em; }
+.u-photo .u-slide output { min-width: 3.6em; }
+.u-photo p { margin: .5em 0 0; font-size: .93em; }
+.u-photo .u-foot { position: static; margin: .5em 0 0; padding: 0; }
+.u-photo .u-foot > span { display: flex; align-items: center; gap: 1.1em; }
+.u.bare .u-photo, .u.bare .u-crop, .u.photo .u-dot, .u.photo .u-line, .u.photo .u-more, .u.photo .u-first, .u.photo .u-touch, .u.photo .u-start { display: none; }
+
+/* ---------------------------------------------------------------- narrow, low, and quiet */
+@media (max-width: 700px) {
+  .u-sheet.wide { width: min(25.5em, calc(100vw - 2em)); }
+  .u-sheet { right: 1em; padding: 1.2em 1.2em 0; }
+  .u-foot { padding-bottom: 1.1em; }
+  .u-photo { right: 1em; left: 1em; width: auto; }
+  .u-photo .u-slide { flex: 1; justify-content: flex-end; }
+  .u-photo .u-range { flex: 1 1 5em; }
+  .u.photo .u-note { bottom: auto; top: max(1em, env(safe-area-inset-top)); }
+  .u-more { left: 50%; top: calc(50% + 2.6em); transform: translateX(-50%); max-width: calc(100vw - 2em); max-height: calc(50vh - 3em); }
+}
+/* a phone held upright: 'More' opens above the other buttons instead of over the walking thumb */
+@media (max-width: 520px) { .u-touch { flex-direction: column; } }
+@media (pointer: coarse) { .u-hear { left: 1em; bottom: auto; top: max(1em, env(safe-area-inset-top)); max-width: calc(100vw - 9em); } }
+/* a sheet higher than the window starts at the top instead of being cut in the middle of a line */
+@media (max-height: 430px) { .u-sheet { top: 1em; max-height: calc(100vh - 2em); transform: translate(10px, 0); } .u-sheet.on { transform: none; } .u-first { bottom: 12%; } .u-photo { max-height: calc(100vh - 2em); } }
+.u.calm *, .u.calm *::before, .u.calm *::after { transition: none !important; }
+@media (prefers-reduced-motion: reduce) { .u *, .u *::before, .u *::after { transition: none !important; } }
+@media (forced-colors: active) { .u-seg input:checked + span, .u-switch:checked, .u kbd { outline: 2px solid; outline-offset: -2px; } }

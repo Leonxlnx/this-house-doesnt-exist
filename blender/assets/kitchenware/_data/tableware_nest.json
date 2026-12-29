@@ -1,0 +1,10 @@
+{
+ "dinner|dinner": 0.0081,
+ "salad|salad": 0.00698,
+ "bread|bread": 0.00602,
+ "pasta|pasta": 0.01148,
+ "cereal|cereal": 0.0132,
+ "small|small": 0.01144,
+ "saucer|saucer": 0.00646,
+ "saucer|espresso": 0.0047
+}

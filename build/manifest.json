@@ -1,0 +1,1017 @@
+{
+ "version": 2,
+ "built": "2026-12-28T10:14:58.520Z",
+ "rooms": [
+  {
+   "id": "ext_house",
+   "level": "ext",
+   "aabb": [
+    [
+     -2.66,
+     -3.02,
+     -2.56327
+    ],
+    [
+     24.22,
+     12.58493,
+     11.95
+    ]
+   ],
+   "glb": "rooms/ext_house.glb",
+   "portals": [
+    "f1_study",
+    "f1_foyer",
+    "f1_powder",
+    "f1_laundry",
+    "f1_kitchen",
+    "f1_dining",
+    "f1_living",
+    "garage",
+    "f2_closet",
+    "f2_office",
+    "f2_primary_bath",
+    "f2_primary",
+    "f2_hallbath",
+    "f2_kid",
+    "f2_guest",
+    "f2_hall",
+    "f3_loft"
+   ],
+   "v": "c968c09e2768c005",
+   "lightmaps": {
+    "sky": "lm/ext_house_sky.a83fde976ec6-16-9-70-35.bc6",
+    "groups": {}
+   },
+   "probes": "probes/ext_house.json",
+   "exterior": true
+  },
+  {
+   "id": "ext_street",
+   "level": "ext",
+   "aabb": [
+    [
+     -480,
+     -480,
+     -2.22
+    ],
+    [
+     480,
+     480,
+     9.957
+    ]
+   ],
+   "glb": "rooms/ext_street.glb",
+   "portals": [],
+   "v": "ce8b5e60eae35a3f",
+   "lightmaps": {
+    "sky": "lm/ext_street_sky.a83fde976ec6-16-9-70-35.bc6",
+    "groups": {}
+   },
+   "probes": "probes/ext_street.json",
+   "exterior": true,
+   "ground": true
+  },
+  {
+   "id": "ext_yard",
+   "level": "ext",
+   "aabb": [
+    [
+     -23.09201,
+     -14.50396,
+     -1.6355
+    ],
+    [
+     47.5108,
+     38.4519,
+     17.06352
+    ]
+   ],
+   "glb": "rooms/ext_yard.glb",
+   "portals": [],
+   "v": "0d484e0db6e956e4",
+   "lightmaps": {
+    "sky": "lm/ext_yard_sky.a83fde976ec6-16-9-70-35.bc6",
+    "groups": {}
+   },
+   "probes": "probes/ext_yard.json",
+   "exterior": true,
+   "ground": true
+  },
+  {
+   "id": "f1_dining",
+   "level": "f1",
+   "aabb": [
+    [
+     5.8,
+     4.8,
+     -0.3
+    ],
+    [
+     9.6,
+     11.8,
+     3.0999999999999996
+    ]
+   ],
+   "glb": "rooms/f1_dining.glb",
+   "portals": [
+    "ext_house",
+    "f1_foyer",
+    "f1_kitchen",
+    "f1_living"
+   ],
+   "v": "f458f82e495877b7",
+   "lightmaps": {
+    "sky": "lm/f1_dining_sky.570e43f7059a-16-9-70-35-006f.bc6",
+    "groups": {
+     "f1_dining_accent": "lm/f1_dining_f1_dining_accent.rried-c5c127-0-8-70-35-333d.bc6",
+     "f1_kitchen_accent": "lm/f1_dining_f1_kitchen_accent.rried-c5c127-0-8-70-35-333d.bc6",
+     "f1_living_lamp": "lm/f1_dining_f1_living_lamp.rried-c5c127-0-8-70-35-7226.bc6",
+     "f1_foyer_main": "lm/f1_dining_f1_foyer_main.rried-c5c127-0-8-70-35-1f52.bc6",
+     "f1_living_accent": "lm/f1_dining_f1_living_accent.rried-c5c127-0-8-70-35-7226.bc6",
+     "f1_living_console": "lm/f1_dining_f1_living_console.rried-c5c127-0-8-70-35-7226.bc6",
+     "f1_foyer_lamp": "lm/f1_dining_f1_foyer_lamp.rried-c5c127-0-8-70-35-7995.bc6",
+     "ext_house_accent": "lm/f1_dining_ext_house_accent.rried-c5c127-0-8-70-35-7226.bc6"
+    }
+   },
+   "moved": [
+    "f1_dining_accent",
+    "f1_kitchen_accent",
+    "f1_living_lamp",
+    "f1_foyer_main",
+    "f1_living_accent",
+    "f1_living_console",
+    "f1_foyer_lamp",
+    "ext_house_accent"
+   ],
+   "probes": "probes/f1_dining.json",
+   "light": {
+    "final": false,
+    "spp": 0,
+    "noise": 0.0266,
+    "why": [
+     "moved light"
+    ]
+   }
+  },
+  {
+   "id": "f1_foyer",
+   "level": "f1",
+   "aabb": [
+    [
+     4.6,
+     0,
+     -0.3
+    ],
+    [
+     9.4,
+     4.8,
+     7.54
+    ]
+   ],
+   "glb": "rooms/f1_foyer.glb",
+   "portals": [
+    "ext_house",
+    "f1_study",
+    "f1_kitchen",
+    "f1_dining",
+    "f2_hall",
+    "f3_loft"
+   ],
+   "v": "9be19dbfae4af7ef",
+   "lightmaps": {
+    "sky": "lm/f1_foyer_sky.570e43f7059a-16-9-70-35-6ae1.bc6",
+    "groups": {
+     "f1_foyer_lamp": "lm/f1_foyer_f1_foyer_lamp.rried-580b29-0-8-70-35-a88c.bc6",
+     "f1_foyer_main": "lm/f1_foyer_f1_foyer_main.rried-580b29-0-8-70-35-f349.bc6",
+     "f1_kitchen_accent": "lm/f1_foyer_f1_kitchen_accent.rried-580b29-0-8-70-35-f349.bc6",
+     "f1_dining_accent": "lm/f1_foyer_f1_dining_accent.rried-580b29-0-8-70-35-f349.bc6",
+     "ext_house_main": "lm/f1_foyer_ext_house_main.rried-580b29-0-8-70-35.bc6"
+    }
+   },
+   "moved": [
+    "f1_foyer_lamp",
+    "f1_foyer_main",
+    "f1_kitchen_accent",
+    "f1_dining_accent",
+    "ext_house_main"
+   ],
+   "probes": "probes/f1_foyer.json",
+   "light": {
+    "final": false,
+    "spp": 0,
+    "noise": 0.0443,
+    "why": [
+     "moved light",
+     "noise 4.4 %"
+    ]
+   }
+  },
+  {
+   "id": "f1_kitchen",
+   "level": "f1",
+   "aabb": [
+    [
+     0,
+     4.8,
+     -0.3
+    ],
+    [
+     5.8,
+     11.8,
+     3.0999999999999996
+    ]
+   ],
+   "glb": "rooms/f1_kitchen.glb",
+   "portals": [
+    "ext_house",
+    "f1_foyer",
+    "f1_dining"
+   ],
+   "v": "a6e959fb3b7225a5",
+   "lightmaps": {
+    "sky": "lm/f1_kitchen_sky.570e43f7059a-16-9-70-35-13e9.bc6",
+    "groups": {
+     "f1_kitchen_accent": "lm/f1_kitchen_f1_kitchen_accent.rried-cd321f-0-8-70-35-b7aa.bc6",
+     "f1_dining_accent": "lm/f1_kitchen_f1_dining_accent.rried-cd321f-0-8-70-35-b7aa.bc6",
+     "f1_foyer_main": "lm/f1_kitchen_f1_foyer_main.rried-cd321f-0-8-70-35-b7aa.bc6"
+    }
+   },
+   "moved": [
+    "f1_kitchen_accent",
+    "f1_dining_accent",
+    "f1_foyer_main"
+   ],
+   "probes": "probes/f1_kitchen.json",
+   "light": {
+    "final": false,
+    "spp": 0,
+    "noise": 0.0403,
+    "why": [
+     "moved light",
+     "noise 4.0 %"
+    ]
+   }
+  },
+  {
+   "id": "f1_laundry",
+   "level": "f1",
+   "aabb": [
+    [
+     11.6,
+     0,
+     -0.3
+    ],
+    [
+     16,
+     2.6,
+     3.0999999999999996
+    ]
+   ],
+   "glb": "rooms/f1_laundry.glb",
+   "portals": [
+    "ext_house",
+    "f1_mudhall"
+   ],
+   "v": "e0a3e297f6b6e839",
+   "lightmaps": {
+    "sky": "lm/f1_laundry_sky.570e43f7059a-16-9-70-35.bc6",
+    "groups": {}
+   },
+   "probes": "probes/f1_laundry.json",
+   "light": {
+    "final": false,
+    "spp": 16,
+    "noise": 0.0333,
+    "why": [
+     "16 samples",
+     "noise 3.3 %"
+    ]
+   }
+  },
+  {
+   "id": "f1_living",
+   "level": "f1",
+   "aabb": [
+    [
+     9.6,
+     4.8,
+     -0.3
+    ],
+    [
+     16,
+     11.8,
+     3.0999999999999996
+    ]
+   ],
+   "glb": "rooms/f1_living.glb",
+   "portals": [
+    "ext_house",
+    "f1_mudhall",
+    "f1_dining"
+   ],
+   "v": "3be06873b6432c2b",
+   "lightmaps": {
+    "sky": "lm/f1_living_sky.570e43f7059a-16-9-70-35-5e98.bc6",
+    "groups": {
+     "f1_living_accent": "lm/f1_living_f1_living_accent.rried-17dcc6-0-8-70-35-a88c.bc6",
+     "f1_living_console": "lm/f1_living_f1_living_console.rried-17dcc6-0-8-70-35-a88c.bc6",
+     "f1_dining_accent": "lm/f1_living_f1_dining_accent.rried-17dcc6-0-8-70-35-a88c.bc6",
+     "f1_living_lamp": "lm/f1_living_f1_living_lamp.rried-17dcc6-0-8-70-35-a88c.bc6",
+     "f1_kitchen_accent": "lm/f1_living_f1_kitchen_accent.rried-17dcc6-0-8-70-35-a88c.bc6",
+     "ext_house_accent": "lm/f1_living_ext_house_accent.rried-17dcc6-0-8-70-35-a88c.bc6"
+    }
+   },
+   "moved": [
+    "f1_living_accent",
+    "f1_living_console",
+    "f1_dining_accent",
+    "f1_living_lamp",
+    "f1_kitchen_accent",
+    "ext_house_accent"
+   ],
+   "probes": "probes/f1_living.json",
+   "light": {
+    "final": false,
+    "spp": 0,
+    "noise": 0.0503,
+    "why": [
+     "moved light",
+     "noise 5.0 %"
+    ]
+   }
+  },
+  {
+   "id": "f1_mudhall",
+   "level": "f1",
+   "aabb": [
+    [
+     9.4,
+     2.6,
+     -0.3
+    ],
+    [
+     16,
+     4.8,
+     3.0999999999999996
+    ]
+   ],
+   "glb": "rooms/f1_mudhall.glb",
+   "portals": [
+    "f1_living",
+    "f1_powder",
+    "f1_laundry",
+    "garage"
+   ],
+   "v": "01ab9755388d8426",
+   "lightmaps": {
+    "sky": "lm/f1_mudhall_sky.570e43f7059a-16-9-70-35-a1c9.bc6",
+    "groups": {}
+   },
+   "probes": "probes/f1_mudhall.json",
+   "light": {
+    "final": false,
+    "spp": 16,
+    "noise": 0.0274,
+    "why": [
+     "16 samples"
+    ]
+   }
+  },
+  {
+   "id": "f1_powder",
+   "level": "f1",
+   "aabb": [
+    [
+     9.4,
+     0,
+     -0.3
+    ],
+    [
+     11.6,
+     2.6,
+     3.0999999999999996
+    ]
+   ],
+   "glb": "rooms/f1_powder.glb",
+   "portals": [
+    "ext_house",
+    "f1_mudhall"
+   ],
+   "v": "127d676b2375d30a",
+   "lightmaps": {
+    "sky": "lm/f1_powder_sky.570e43f7059a-16-9-70-35.bc6",
+    "groups": {}
+   },
+   "probes": "probes/f1_powder.json",
+   "light": {
+    "final": false,
+    "spp": 16,
+    "noise": 0.0869,
+    "why": [
+     "16 samples",
+     "noise 8.7 %"
+    ]
+   }
+  },
+  {
+   "id": "f1_study",
+   "level": "f1",
+   "aabb": [
+    [
+     0,
+     0,
+     -0.3
+    ],
+    [
+     4.6,
+     4.8,
+     3.0999999999999996
+    ]
+   ],
+   "glb": "rooms/f1_study.glb",
+   "portals": [
+    "ext_house",
+    "f1_foyer"
+   ],
+   "v": "62da129edda362c9",
+   "lightmaps": {
+    "sky": "lm/f1_study_sky.570e43f7059a-16-9-70-35.bc6",
+    "groups": {
+     "f1_study_accent": "lm/f1_study_f1_study_accent.rried-8b8323-0-8-70-35.bc6",
+     "f1_foyer_main": "lm/f1_study_f1_foyer_main.rried-8b8323-0-8-70-35.bc6",
+     "ext_house_main": "lm/f1_study_ext_house_main.rried-8b8323-0-8-70-35.bc6"
+    }
+   },
+   "moved": [
+    "f1_study_accent",
+    "f1_foyer_main",
+    "ext_house_main"
+   ],
+   "probes": "probes/f1_study.json",
+   "light": {
+    "final": false,
+    "spp": 0,
+    "noise": 0.0625,
+    "why": [
+     "moved light",
+     "noise 6.3 %"
+    ]
+   }
+  },
+  {
+   "id": "f2_closet",
+   "level": "f2",
+   "aabb": [
+    [
+     0,
+     0,
+     3.1
+    ],
+    [
+     4.6,
+     3.2,
+     6.1899999999999995
+    ]
+   ],
+   "glb": "rooms/f2_closet.glb",
+   "portals": [
+    "ext_house",
+    "f2_primary_bath"
+   ],
+   "v": "f60e625b59a7ea26",
+   "lightmaps": {
+    "sky": "lm/f2_closet_sky.570e43f7059a-16-9-70-35.bc6",
+    "groups": {}
+   },
+   "probes": "probes/f2_closet.json",
+   "light": {
+    "final": false,
+    "spp": 16,
+    "noise": 0.043,
+    "why": [
+     "16 samples",
+     "noise 4.3 %"
+    ]
+   }
+  },
+  {
+   "id": "f2_guest",
+   "level": "f2",
+   "aabb": [
+    [
+     12.2,
+     6.4,
+     3.1
+    ],
+    [
+     16,
+     11.8,
+     6.1899999999999995
+    ]
+   ],
+   "glb": "rooms/f2_guest.glb",
+   "portals": [
+    "ext_house",
+    "f2_hall"
+   ],
+   "v": "3e215b135b72b227",
+   "lightmaps": {
+    "sky": "lm/f2_guest_sky.570e43f7059a-16-9-70-35.bc6",
+    "groups": {}
+   },
+   "probes": "probes/f2_guest.json",
+   "light": {
+    "final": false,
+    "spp": 16,
+    "noise": 0.0397,
+    "why": [
+     "16 samples",
+     "noise 4.0 %"
+    ]
+   }
+  },
+  {
+   "id": "f2_hall",
+   "level": "f2",
+   "aabb": [
+    [
+     4.6,
+     4.8,
+     3.1
+    ],
+    [
+     16,
+     6.4,
+     6.1899999999999995
+    ]
+   ],
+   "glb": "rooms/f2_hall.glb",
+   "portals": [
+    "ext_house",
+    "f2_primary",
+    "f2_hallbath",
+    "f2_kid",
+    "f2_guest",
+    "f2_office",
+    "f1_foyer"
+   ],
+   "v": "29400a6be90ab0a3",
+   "lightmaps": {
+    "sky": "lm/f2_hall_sky.570e43f7059a-16-9-70-35.bc6",
+    "groups": {
+     "f2_hall_accent": "lm/f2_hall_f2_hall_accent.rried-a581dc-0-8-70-35.bc6",
+     "f2_hall_table": "lm/f2_hall_f2_hall_table.rried-a581dc-0-8-70-35.bc6",
+     "f1_foyer_main": "lm/f2_hall_f1_foyer_main.rried-a581dc-0-8-70-35.bc6",
+     "f2_kid_main": "lm/f2_hall_f2_kid_main.rried-a581dc-0-8-70-35.bc6",
+     "f2_hallbath_accent": "lm/f2_hall_f2_hallbath_accent.rried-a581dc-0-8-70-35.bc6",
+     "f2_primary_bed_r": "lm/f2_hall_f2_primary_bed_r.rried-a581dc-0-8-70-35.bc6",
+     "f2_guest_bed": "lm/f2_hall_f2_guest_bed.rried-a581dc-0-8-70-35.bc6"
+    }
+   },
+   "moved": [
+    "f2_hall_accent",
+    "f2_hall_table",
+    "f1_foyer_main",
+    "f2_kid_main",
+    "f2_hallbath_accent",
+    "f2_primary_bed_r",
+    "f2_guest_bed"
+   ],
+   "probes": "probes/f2_hall.json",
+   "light": {
+    "final": false,
+    "spp": 0,
+    "noise": 0.073,
+    "why": [
+     "moved light",
+     "noise 7.3 %"
+    ]
+   }
+  },
+  {
+   "id": "f2_hallbath",
+   "level": "f2",
+   "aabb": [
+    [
+     5.6,
+     6.4,
+     3.1
+    ],
+    [
+     8.4,
+     11.8,
+     6.1899999999999995
+    ]
+   ],
+   "glb": "rooms/f2_hallbath.glb",
+   "portals": [
+    "ext_house",
+    "f2_hall"
+   ],
+   "v": "8d37f1a94aeca6b5",
+   "lightmaps": {
+    "sky": "lm/f2_hallbath_sky.570e43f7059a-16-9-70-35.bc6",
+    "groups": {}
+   },
+   "probes": "probes/f2_hallbath.json",
+   "light": {
+    "final": false,
+    "spp": 16,
+    "noise": 0.084,
+    "why": [
+     "16 samples",
+     "noise 8.4 %"
+    ]
+   }
+  },
+  {
+   "id": "f2_kid",
+   "level": "f2",
+   "aabb": [
+    [
+     8.4,
+     6.4,
+     3.1
+    ],
+    [
+     12.2,
+     11.8,
+     6.1899999999999995
+    ]
+   ],
+   "glb": "rooms/f2_kid.glb",
+   "portals": [
+    "ext_house",
+    "f2_hall"
+   ],
+   "v": "ede772cfb0c88442",
+   "lightmaps": {
+    "sky": "lm/f2_kid_sky.570e43f7059a-16-9-70-35.bc6",
+    "groups": {}
+   },
+   "probes": "probes/f2_kid.json",
+   "light": {
+    "final": false,
+    "spp": 16,
+    "noise": 0.0362,
+    "why": [
+     "16 samples",
+     "noise 3.6 %"
+    ]
+   }
+  },
+  {
+   "id": "f2_office",
+   "level": "f2",
+   "aabb": [
+    [
+     9.4,
+     0,
+     3.1
+    ],
+    [
+     16,
+     4.8,
+     6.1899999999999995
+    ]
+   ],
+   "glb": "rooms/f2_office.glb",
+   "portals": [
+    "ext_house",
+    "f2_hall"
+   ],
+   "v": "43663f90397d55b8",
+   "lightmaps": {
+    "sky": "lm/f2_office_sky.570e43f7059a-16-9-70-35.bc6",
+    "groups": {}
+   },
+   "probes": "probes/f2_office.json",
+   "light": {
+    "final": false,
+    "spp": 16,
+    "noise": 0.0518,
+    "why": [
+     "16 samples",
+     "noise 5.2 %"
+    ]
+   }
+  },
+  {
+   "id": "f2_primary",
+   "level": "f2",
+   "aabb": [
+    [
+     0,
+     6.4,
+     3.1
+    ],
+    [
+     5.6,
+     11.8,
+     6.1899999999999995
+    ]
+   ],
+   "glb": "rooms/f2_primary.glb",
+   "portals": [
+    "ext_house",
+    "f2_hall",
+    "f2_primary_bath"
+   ],
+   "v": "c5d8c5f77aea67b1",
+   "lightmaps": {
+    "sky": "lm/f2_primary_sky.570e43f7059a-16-9-70-35.bc6",
+    "groups": {
+     "f2_primary_bed_r": "lm/f2_primary_f2_primary_bed_r.rried-625718-0-8-70-35.bc6",
+     "f2_primary_bed_l": "lm/f2_primary_f2_primary_bed_l.rried-625718-0-8-70-35.bc6",
+     "f2_primary_bath_accent": "lm/f2_primary_f2_primary_bath_accent.rried-625718-0-8-70-35.bc6",
+     "f1_foyer_main": "lm/f2_primary_f1_foyer_main.rried-625718-0-8-70-35.bc6"
+    }
+   },
+   "moved": [
+    "f2_primary_bed_r",
+    "f2_primary_bed_l",
+    "f2_primary_bath_accent",
+    "f1_foyer_main"
+   ],
+   "probes": "probes/f2_primary.json",
+   "light": {
+    "final": false,
+    "spp": 0,
+    "noise": 0.0477,
+    "why": [
+     "moved light",
+     "noise 4.8 %"
+    ]
+   }
+  },
+  {
+   "id": "f2_primary_bath",
+   "level": "f2",
+   "aabb": [
+    [
+     0,
+     3.2,
+     3.1
+    ],
+    [
+     4.6,
+     6.4,
+     6.1899999999999995
+    ]
+   ],
+   "glb": "rooms/f2_primary_bath.glb",
+   "portals": [
+    "ext_house",
+    "f2_primary",
+    "f2_closet"
+   ],
+   "v": "6f35df6f5b798d69",
+   "lightmaps": {
+    "sky": "lm/f2_primary_bath_sky.570e43f7059a-16-9-70-35.bc6",
+    "groups": {}
+   },
+   "probes": "probes/f2_primary_bath.json",
+   "light": {
+    "final": false,
+    "spp": 16,
+    "noise": 0.0329,
+    "why": [
+     "16 samples",
+     "noise 3.3 %"
+    ]
+   }
+  },
+  {
+   "id": "f3_loft",
+   "level": "f3",
+   "aabb": [
+    [
+     0,
+     2,
+     6.19
+    ],
+    [
+     13,
+     9.8,
+     9.14
+    ]
+   ],
+   "glb": "rooms/f3_loft.glb",
+   "portals": [
+    "ext_house",
+    "f1_foyer"
+   ],
+   "v": "deb1bc19545e8f2f",
+   "lightmaps": {
+    "sky": "lm/f3_loft_sky.570e43f7059a-16-9-70-35.bc6",
+    "groups": {}
+   },
+   "probes": "probes/f3_loft.json",
+   "light": {
+    "final": false,
+    "spp": 16,
+    "noise": 0.0365,
+    "why": [
+     "16 samples",
+     "noise 3.6 %"
+    ]
+   }
+  },
+  {
+   "id": "garage",
+   "level": "garage",
+   "aabb": [
+    [
+     16,
+     1.2,
+     -0.7
+    ],
+    [
+     23,
+     8.4,
+     2.8
+    ]
+   ],
+   "glb": "rooms/garage.glb",
+   "portals": [
+    "f1_mudhall",
+    "ext_house"
+   ],
+   "v": "778b6e566876c0e6",
+   "lightmaps": {
+    "sky": "lm/garage_sky.570e43f7059a-16-9-70-35.bc6",
+    "groups": {}
+   },
+   "probes": "probes/garage.json",
+   "light": {
+    "final": false,
+    "spp": 16,
+    "noise": 0.0231,
+    "why": [
+     "16 samples"
+    ]
+   }
+  }
+ ],
+ "materials": "materials.json",
+ "lampScale": 0.04,
+ "spawn": {
+  "position": [
+   5.8,
+   1.2,
+   0
+  ],
+  "yaw": 0,
+  "room": "f1_foyer"
+ },
+ "sky": {
+  "hdr": "sky/house_sky_2k.hdr",
+  "gain": 1,
+  "turn": 0,
+  "clip": 24,
+  "sunColor": [
+   1,
+   0.915,
+   0.795
+  ],
+  "sunIntensity": 4.2,
+  "toSun": [
+   -0.71418,
+   -0.33303,
+   0.61566
+  ],
+  "sh": [
+   1.02678,
+   1.17595,
+   1.41914,
+   -0.13273,
+   -0.17151,
+   -0.23591,
+   0.28059,
+   0.37754,
+   0.67229,
+   -0.26417,
+   -0.32459,
+   -0.42609,
+   0.08654,
+   0.1146,
+   0.16901,
+   -0.133,
+   -0.17181,
+   -0.24036,
+   0.09328,
+   0.07577,
+   0.05237,
+   -0.2731,
+   -0.32445,
+   -0.42306,
+   0.14004,
+   0.15176,
+   0.17977
+  ],
+  "large": "sky/house_sky.bc6",
+  "full": "sky/house_sky.hdr"
+ },
+ "zip": {
+  "sky/house_sky.bc6": 3841357,
+  "rooms/ext_house.glb": 3475276,
+  "lm/ext_house_sky.a83fde976ec6-16-9-70-35.bc6": 1910858,
+  "probes/ext_house.json": 24805,
+  "rooms/ext_street.glb": 9697441,
+  "lm/ext_street_sky.a83fde976ec6-16-9-70-35.bc6": 3430423,
+  "probes/ext_street.json": 79534,
+  "rooms/ext_yard.glb": 17856120,
+  "lm/ext_yard_sky.a83fde976ec6-16-9-70-35.bc6": 724319,
+  "probes/ext_yard.json": 79539,
+  "rooms/f1_dining.glb": 743335,
+  "lm/f1_dining_sky.570e43f7059a-16-9-70-35-006f.bc6": 587718,
+  "lm/f1_dining_f1_dining_accent.rried-c5c127-0-8-70-35-333d.bc6": 631031,
+  "lm/f1_dining_f1_kitchen_accent.rried-c5c127-0-8-70-35-333d.bc6": 621977,
+  "lm/f1_dining_f1_living_lamp.rried-c5c127-0-8-70-35-7226.bc6": 570938,
+  "lm/f1_dining_f1_foyer_main.rried-c5c127-0-8-70-35-1f52.bc6": 581870,
+  "lm/f1_dining_f1_living_accent.rried-c5c127-0-8-70-35-7226.bc6": 574258,
+  "lm/f1_dining_f1_living_console.rried-c5c127-0-8-70-35-7226.bc6": 589321,
+  "lm/f1_dining_f1_foyer_lamp.rried-c5c127-0-8-70-35-7995.bc6": 515588,
+  "lm/f1_dining_ext_house_accent.rried-c5c127-0-8-70-35-7226.bc6": 433225,
+  "probes/f1_dining.json": 132686,
+  "rooms/f1_foyer.glb": 1896681,
+  "lm/f1_foyer_sky.570e43f7059a-16-9-70-35-6ae1.bc6": 722365,
+  "lm/f1_foyer_f1_foyer_lamp.rried-580b29-0-8-70-35-a88c.bc6": 749227,
+  "lm/f1_foyer_f1_foyer_main.rried-580b29-0-8-70-35-f349.bc6": 720897,
+  "lm/f1_foyer_f1_kitchen_accent.rried-580b29-0-8-70-35-f349.bc6": 766402,
+  "lm/f1_foyer_f1_dining_accent.rried-580b29-0-8-70-35-f349.bc6": 681358,
+  "lm/f1_foyer_ext_house_main.rried-580b29-0-8-70-35.bc6": 667083,
+  "probes/f1_foyer.json": 139420,
+  "rooms/f1_kitchen.glb": 11772112,
+  "lm/f1_kitchen_sky.570e43f7059a-16-9-70-35-13e9.bc6": 2498072,
+  "lm/f1_kitchen_f1_kitchen_accent.rried-cd321f-0-8-70-35-b7aa.bc6": 2816804,
+  "lm/f1_kitchen_f1_dining_accent.rried-cd321f-0-8-70-35-b7aa.bc6": 2598929,
+  "lm/f1_kitchen_f1_foyer_main.rried-cd321f-0-8-70-35-b7aa.bc6": 2447662,
+  "probes/f1_kitchen.json": 86477,
+  "rooms/f1_laundry.glb": 3396457,
+  "lm/f1_laundry_sky.570e43f7059a-16-9-70-35.bc6": 672315,
+  "probes/f1_laundry.json": 7550,
+  "rooms/f1_living.glb": 3338980,
+  "lm/f1_living_sky.570e43f7059a-16-9-70-35-5e98.bc6": 732270,
+  "lm/f1_living_f1_living_accent.rried-17dcc6-0-8-70-35-a88c.bc6": 743924,
+  "lm/f1_living_f1_living_console.rried-17dcc6-0-8-70-35-a88c.bc6": 768713,
+  "lm/f1_living_f1_dining_accent.rried-17dcc6-0-8-70-35-a88c.bc6": 728198,
+  "lm/f1_living_f1_living_lamp.rried-17dcc6-0-8-70-35-a88c.bc6": 755734,
+  "lm/f1_living_f1_kitchen_accent.rried-17dcc6-0-8-70-35-a88c.bc6": 777723,
+  "lm/f1_living_ext_house_accent.rried-17dcc6-0-8-70-35-a88c.bc6": 506285,
+  "probes/f1_living.json": 155957,
+  "rooms/f1_mudhall.glb": 2308139,
+  "lm/f1_mudhall_sky.570e43f7059a-16-9-70-35-a1c9.bc6": 517847,
+  "probes/f1_mudhall.json": 9281,
+  "rooms/f1_powder.glb": 1116438,
+  "lm/f1_powder_sky.570e43f7059a-16-9-70-35.bc6": 470610,
+  "probes/f1_powder.json": 4225,
+  "rooms/f1_study.glb": 3736806,
+  "lm/f1_study_sky.570e43f7059a-16-9-70-35.bc6": 765303,
+  "lm/f1_study_f1_study_accent.rried-8b8323-0-8-70-35.bc6": 792178,
+  "lm/f1_study_f1_foyer_main.rried-8b8323-0-8-70-35.bc6": 761417,
+  "lm/f1_study_ext_house_main.rried-8b8323-0-8-70-35.bc6": 540197,
+  "probes/f1_study.json": 45941,
+  "rooms/f2_closet.glb": 3834804,
+  "lm/f2_closet_sky.570e43f7059a-16-9-70-35.bc6": 721803,
+  "probes/f2_closet.json": 7834,
+  "rooms/f2_guest.glb": 2809091,
+  "lm/f2_guest_sky.570e43f7059a-16-9-70-35.bc6": 693948,
+  "probes/f2_guest.json": 11234,
+  "rooms/f2_hall.glb": 1590966,
+  "lm/f2_hall_sky.570e43f7059a-16-9-70-35.bc6": 691009,
+  "lm/f2_hall_f2_hall_accent.rried-a581dc-0-8-70-35.bc6": 711494,
+  "lm/f2_hall_f2_hall_table.rried-a581dc-0-8-70-35.bc6": 479057,
+  "lm/f2_hall_f1_foyer_main.rried-a581dc-0-8-70-35.bc6": 683447,
+  "lm/f2_hall_f2_kid_main.rried-a581dc-0-8-70-35.bc6": 591050,
+  "lm/f2_hall_f2_hallbath_accent.rried-a581dc-0-8-70-35.bc6": 607285,
+  "lm/f2_hall_f2_primary_bed_r.rried-a581dc-0-8-70-35.bc6": 482424,
+  "lm/f2_hall_f2_guest_bed.rried-a581dc-0-8-70-35.bc6": 423713,
+  "probes/f2_hall.json": 78988,
+  "rooms/f2_hallbath.glb": 2323042,
+  "lm/f2_hallbath_sky.570e43f7059a-16-9-70-35.bc6": 649457,
+  "probes/f2_hallbath.json": 9304,
+  "rooms/f2_kid.glb": 3028802,
+  "lm/f2_kid_sky.570e43f7059a-16-9-70-35.bc6": 718988,
+  "probes/f2_kid.json": 11689,
+  "rooms/f2_office.glb": 3131502,
+  "lm/f2_office_sky.570e43f7059a-16-9-70-35.bc6": 721440,
+  "probes/f2_office.json": 16900,
+  "rooms/f2_primary.glb": 3603637,
+  "lm/f2_primary_sky.570e43f7059a-16-9-70-35.bc6": 724316,
+  "lm/f2_primary_f2_primary_bed_r.rried-625718-0-8-70-35.bc6": 701912,
+  "lm/f2_primary_f2_primary_bed_l.rried-625718-0-8-70-35.bc6": 707900,
+  "lm/f2_primary_f2_primary_bath_accent.rried-625718-0-8-70-35.bc6": 678437,
+  "lm/f2_primary_f1_foyer_main.rried-625718-0-8-70-35.bc6": 646073,
+  "probes/f2_primary.json": 79936,
+  "rooms/f2_primary_bath.glb": 2890665,
+  "lm/f2_primary_bath_sky.570e43f7059a-16-9-70-35.bc6": 679607,
+  "probes/f2_primary_bath.json": 7694,
+  "rooms/f3_loft.glb": 4517376,
+  "lm/f3_loft_sky.570e43f7059a-16-9-70-35.bc6": 2674258,
+  "probes/f3_loft.json": 48838,
+  "rooms/garage.glb": 6712615,
+  "lm/garage_sky.570e43f7059a-16-9-70-35.bc6": 2836371,
+  "probes/garage.json": 25255
+ }
+}

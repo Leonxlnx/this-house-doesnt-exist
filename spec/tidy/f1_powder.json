@@ -1,0 +1,14 @@
+{
+  "note": "Level 2 after STYLE.md: counter = soap pump, candle, bud vase; tank empty; floor = waste bin and the basket with guest towels; sill = vase and diffuser. Tissues, second soap, spare roll, toy car, step stool and the small poppy come at 3.",
+  "things": {
+    "sm_powder_diffuser": 1, "sm_life_powder_vase": 1, "sm_life_powder_basket": 1, "sm_life_powder_guest_towel": 1, "sm_life_powder_roll_in": 1, "sm_life_powder_hand_towel": 1, "sm_life_powder_candle": 1,
+    "soap_powder/soap": 3, "sm_life_powder_tissues": 3, "sm_life_powder_loo_roll_1": 3, "sm_life_powder_dish": 3, "sm_powder_car": 3, "sm_life_powder_cream": 3, "sm_life_powder_spray": 3, "sm_powder_roll_1": 3, "sm_powder_roll_2": 3, "sm_powder_jiggle": 3, "sm_powder_matches": 3, "art_powder_poppy": 3, "sm_powder_stool": 3, "soap_powder/soap_dish": 3, "in_pwl_0": 3, "in_pwl_1": 3, "in_pwl_2": 3, "in_pwm_2": 3, "in_pwm_3": 3, "in_pwm_4": 3, "in_pwm_7": 3,
+    "sm_life_powder_crossword": 4, "sm_life_powder_pen": 4, "sm_powder_magazine": 4, "sm_life_powder_rope": 4, "sm_life_powder_ball": 4, "sm_life_powder_sock": 4, "sm_powder_tube": 4, "sm_life_powder_stubby": 4, "sm_life_powder_shoe": 4, "sm_life_powder_shoe_2": 4, "sm_life_powder_stick": 4, "sm_life_powder_feather": 4, "sm_life_powder_shell": 4, "sm_life_powder_tweezers": 4, "sm_life_powder_plasters": 4, "sm_life_powder_bracelet": 4, "sm_life_powder_clip": 4, "sm_life_powder_stone": 4, "sm_life_powder_pencil": 4, "drops_powder": 4, "traces_f1_powder": 4,
+    "sm_life_powder_wrapper": 5, "sm_life_powder_button": 5, "sm_life_powder_tissue_used_1": 5, "sm_life_powder_ball_paper": 5, "sm_life_powder_thread": 5, "sm_life_powder_nickel": 5, "sm_life_powder_twist": 5, "sm_life_powder_lint": 5, "sm_life_powder_cap": 5, "sm_life_powder_penny_floor": 5, "sm_life_powder_paper": 5, "sm_life_powder_strip": 5
+  },
+  "groups": {
+    "sm_life_powder_tie_1/*": 4,
+    "sm_life_powder_seed_*": 5, "sm_life_powder_crayon/*": 5, "sm_life_powder_brick/*": 5
+  },
+  "rest": 0
+}

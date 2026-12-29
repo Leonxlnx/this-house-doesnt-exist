@@ -1,0 +1,16 @@
+{
+ "note": "dress_up, 26 Dec (STYLE.md): fewer and finer things. Undo: cook/snapshots/dress_up",
+ "leave": {
+  "sm_lb_closet_hair_tie_1": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_lb_closet_button": "litter (level 5)",
+  "sm_lb_closet_thread": "litter (level 5)",
+  "sm_lb_closet_quarter": "litter (level 5)",
+  "sm_lb_closet_penny": "litter (level 5)",
+  "sm_lb_closet_lint": "litter (level 5)",
+  "sm_lb_closet_tie_floor": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_lb_closet_ball": "litter (level 5)",
+  "traces_f2_closet": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "tote_a": "clash_up: 45 cm high, stood through the board of a 36 cm bay",
+  "hang_0_5": "clash_up: hung 2 cm through the lowest board"
+ }
+}

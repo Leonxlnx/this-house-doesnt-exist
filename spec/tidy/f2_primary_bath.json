@@ -1,0 +1,19 @@
+{
+  "note": "Level 2 after STYLE.md: counter = mug with brushes at one basin, cotton at the other, cream and perfume; mat at the shower; tub sill = the vase; stool, hamper, robe, plant. Tubes, pouch, watch, spray, tissue roll, speaker, tea lights, slippers, scale, dumbbell, novel and the damp towel come at 3.",
+  "things": {
+    "art_pbath": 0, "paper_primary": 0, "sm_primary_bath_bin": 0, "sm_primary_bath_heron": 0, "sm_primary_bath_vase": 0, "sm_primary_bath_stool": 0,
+    "sm_life_primary_bath_robe": 1, "sm_life_primary_bath_perfume": 1, "sm_life_primary_bath_cream_1": 1, "sm_life_primary_bath_conditioner": 1, "sm_life_primary_bath_shampoo": 1, "sm_life_primary_bath_wash": 1,
+    "sm_life_primary_bath_mat": 3, "sm_life_primary_bath_weight": 3, "sm_life_primary_bath_pads": 3, "sm_life_primary_bath_swabs": 3, "sm_life_primary_bath_roll": 3, "sm_life_primary_bath_spray": 3, "sm_life_primary_bath_pouch": 3, "sm_primary_bath_novel": 3, "sm_life_primary_bath_speaker": 3, "sm_life_primary_bath_watch": 3, "sm_life_primary_bath_towel_glass": 3, "sm_life_primary_bath_razor_2": 3, "sm_life_primary_bath_towel_tub": 3, "sm_life_primary_bath_deo_1": 3, "sm_life_primary_bath_deo_2": 3, "sm_life_primary_bath_foam": 3, "sm_life_primary_bath_floss": 3, "sm_life_primary_bath_razor": 3, "sm_life_primary_bath_hairbrush": 3, "sm_life_primary_bath_comb": 3, "sm_life_primary_bath_vitamins": 3, "sm_life_primary_bath_glasses_folded_1": 3, "sm_primary_bath_candle": 3, "sm_primary_bath_matches": 3, "sm_life_primary_bath_salt": 3, "sm_life_primary_bath_conditioner_full": 3, "sm_life_primary_bath_rex": 3, "sm_life_primary_bath_lid": 3, "sm_life_primary_bath_shell": 3, "sm_life_primary_bath_coffee": 3, "sm_life_primary_bath_scale": 3, "sm_life_primary_bath_tea_1": 3, "sm_life_primary_bath_tea_2": 3,
+    "sm_life_primary_bath_glass": 4, "sm_life_primary_bath_magazine": 4, "sm_life_primary_bath_kid_sock": 4, "sm_life_primary_bath_tube": 4, "sm_primary_bath_cream": 4, "sm_primary_bath_submarine": 4, "sm_life_primary_bath_balm": 4, "sm_life_primary_bath_blush": 4, "sm_life_primary_bath_drops": 4, "sm_life_primary_bath_lenses": 4, "sm_life_primary_bath_lipstick_1": 4, "sm_life_primary_bath_mascara": 4, "sm_life_primary_bath_powder": 4, "sm_life_primary_bath_concealer": 4, "sm_life_primary_bath_polish": 4, "sm_life_primary_bath_polish_2": 4, "sm_life_primary_bath_tablets": 4, "sm_life_primary_bath_tweezers": 4, "sm_life_primary_bath_clipper": 4, "drops_primary_1": 4, "drops_primary_2": 4, "traces_f2_primary_bath": 4,
+    "sm_life_primary_bath_pins": 5, "sm_life_primary_bath_quarter": 5, "sm_life_primary_bath_tissue": 5, "sm_life_primary_bath_tissue_lips": 5, "sm_life_primary_bath_button": 5, "sm_life_primary_bath_receipt": 5, "sm_life_primary_bath_tag": 5, "sm_life_primary_bath_thread": 5, "sm_life_primary_bath_wrapper": 5
+  },
+  "groups": {
+    "sm_primary_bath_hamper*": 0, "in_*": 0,
+    "sm_life_primary_bath_mug/*": 1,
+    "sm_life_primary_bath_scale*": 2, "sm_primary_bath_slippers*": 2, "sm_life_primary_bath_tea_*": 2,
+    "sm_life_primary_bath_paste/*": 3, "sm_life_primary_bath_clean_*": 3, "sm_primary_bath_slippers/*": 3,
+    "sm_life_primary_bath_sock/*": 4, "sm_life_primary_bath_brush_*": 4,
+    "sm_life_primary_bath_lint_*": 5, "sm_life_primary_bath_tie_*": 5
+  },
+  "rest": 0
+}

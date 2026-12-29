@@ -1,0 +1,5 @@
+{
+  "_about": "Part life_kid_loft (cook/lanes/D/life_kid_loft.md). lk_sheet = votes, dart scores, notes, tape labels, tickets, stickers, carton deck, chess board, guitar top, wood, leaf in one picture (assets-src/generated/d_life_kid_loft/make.mjs, cells in atlas.json there). UV 0-1 on the whole sheet, used by blender/assets/small/lk_*.py. lk_gloss = the same picture under varnish (guitar, chess men).",
+  "lk_sheet": { "color": [0.78, 0.70, 0.55], "maps": { "col": "assets-src/generated/d_life_kid_loft/col.png" }, "size": [1, 1], "res": 2048, "rough": 0.84 },
+  "lk_gloss": { "color": [0.55, 0.35, 0.20], "maps": { "col": "assets-src/generated/d_life_kid_loft/col.png" }, "size": [1, 1], "res": 2048, "rough": 0.30 }
+}

@@ -1,0 +1,71 @@
+{
+  "_about": "Afternoon sky and sun, the same numbers for the Cycles bake and the app. Made by tools/sky_make.mjs, change the numbers there.",
+  "_units": "sun: irradiance on a surface that faces it (= Blender sun light strength) for each colour = sunColor * sunIntensity. sky: radiance = hdr * skyIntensity (= Blender world strength). Lightmap = irradiance / pi. All colours linear Rec.709.",
+  "hdr": "assets-src/hdri/house_sky/house_sky.hdr",
+  "rotation": 0,
+  "_rotation": "degrees about Blender Z (mapping node of the environment texture). The file is already turned: its sun side is at compass 245. u = 0.5 looks to Blender +X, u grows clockwise seen from above.",
+  "skyIntensity": 1,
+  "sunColor": [
+    1,
+    0.915,
+    0.795
+  ],
+  "sunIntensity": 4.2,
+  "sunAngle": 0.533,
+  "sunAzimuth": 245,
+  "sunAltitude": 38,
+  "toSun": [
+    -0.71418,
+    -0.33303,
+    0.61566
+  ],
+  "exposure": 1,
+  "exposureInterior": 4,
+  "_exposure": "linear multiplier before the tone curve (Khronos PBR Neutral) for a fair picture: outdoors in the sun 1, a daylit room about 4. In Blender: view exposure = log2(value). The app measures its own.",
+  "skyIrradianceUp": [
+    1.236,
+    1.461,
+    1.974
+  ],
+  "_skyIrradianceUp": "check value: light of the sky without sun on open level ground",
+  "groundAlbedo": [
+    0.2,
+    0.205,
+    0.165
+  ],
+  "sh": [
+    1.02678,
+    1.17595,
+    1.41914,
+    -0.13273,
+    -0.17151,
+    -0.23591,
+    0.28059,
+    0.37754,
+    0.67229,
+    -0.26417,
+    -0.32459,
+    -0.42609,
+    0.08654,
+    0.1146,
+    0.16901,
+    -0.133,
+    -0.17181,
+    -0.24036,
+    0.09328,
+    0.07577,
+    0.05237,
+    -0.2731,
+    -0.32445,
+    -0.42306,
+    0.14004,
+    0.15176,
+    0.17977
+  ],
+  "_sh": "9 x rgb, radiance of the sky without sun, Blender axes, order 1, y, z, x, xy, yz, 3zz-1, xz, xx-yy",
+  "source": {
+    "name": "kloofendal_48d_partly_cloudy_puresky",
+    "url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+    "licence": "CC0 1.0"
+  }
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Darkroom</title>
+  <link rel="icon" href="data:,">
+  <style>html, body { margin: 0; background: #202021; } canvas { display: block; }</style>
+</head>
+<body>
+  <canvas id="view" aria-label="Developed picture"></canvas>
+  <script type="module">
+    // The camera of src/render/post.js without the house: develops a stored HDR picture again and again with other numbers of LOOK.
+    // Pictures: build/shots/hdr/<name>.bin (half floats, rgba, bottom row first) and .json {width, height, dim, light}, written by build/_r20.mjs.
+    // await darkroom.load('t_S05'); darkroom.develop({ key: 0.42 }); or open /test/render.html?pic=t_S05&look={"key":0.42}
+    import * as THREE from 'three';
+    import { LOOK } from '/src/render/config.js';
+    import { Fullscreen } from '/src/render/fullscreen.js';
+    import { Post } from '/src/render/post.js';
+    import { blueNoiseTexture } from '/src/render/noise.js';
+
+    const canvas = document.getElementById('view'), normal = { ...LOOK }, renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: false, preserveDrawingBuffer: true });
+    renderer.autoClear = false; renderer.toneMapping = THREE.NoToneMapping; renderer.setPixelRatio(1);
+    const fs = new Fullscreen(renderer), blue = blueNoiseTexture();
+    let picture = null, info = null;
+    window.darkroom = {
+      LOOK: normal,
+      async load(name) {
+        info = await (await fetch(`/build/shots/hdr/${name}.json`, { cache: 'no-store' })).json();
+        const data = new Uint16Array(await (await fetch(`/build/shots/hdr/${name}.bin`, { cache: 'no-store' })).arrayBuffer());
+        if (picture) picture.dispose();
+        picture = new THREE.DataTexture(data, info.width, info.height, THREE.RGBAFormat, THREE.HalfFloatType);
+        picture.minFilter = picture.magFilter = THREE.LinearFilter; picture.colorSpace = THREE.NoColorSpace; picture.needsUpdate = true;
+        renderer.setSize(info.width, info.height);
+        return [info.width, info.height];
+      },
+      /** look: changed numbers of LOOK, ev: compensation in stops, fusion: local tone mapping. Returns exposure and measured brightness. */
+      develop(look = {}, { ev = 0, fusion = true, bloom = true } = {}) {
+        Object.assign(LOOK, normal, look);
+        const post = new Post(fs, renderer, blue);
+        post.configure({ bloom, fusion }); post.dim = info.dim; if (info.light) post.light.value.set(...info.light); post.settings.ev = ev; post.resize(info.width, info.height);
+        for (let i = 0; i < 2; i++) post.render(picture, info.width, info.height, 0, true, i);
+        const r = post.read(); post.dispose();
+        return r;
+      },
+    };
+    const q = new URLSearchParams(location.search);
+    if (q.has('pic')) { await darkroom.load(q.get('pic')); darkroom.develop(JSON.parse(q.get('look') ?? '{}')); }
+  </script>
+</body>
+</html>

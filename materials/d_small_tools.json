@@ -1,0 +1,11 @@
+{
+  "_about": "Pack small_tools (cook/lanes/D/small_tools.md). dt_atlas holds every print, plastic, metal, wood and cloth of the pack in one picture (assets-src/generated/d_small_tools/make.mjs, cells in atlas.json), so a whole shelf of tools is one draw call. UV 0-1 on the whole atlas. blender/assets/small/st_common.py puts parts on their cells.",
+  "dt_atlas": { "color": [0.6, 0.6, 0.6], "maps": { "col": "assets-src/generated/d_small_tools/atlas_col.png", "nrm": "assets-src/generated/d_small_tools/atlas_nrm.png", "rough": "assets-src/generated/d_small_tools/atlas_rough.png", "metal": "assets-src/generated/d_small_tools/atlas_metal.png" }, "size": [1, 1], "res": { "col": 4096, "nrm": 2048, "orm": 2048 }, "rough": [0.0, 1.0], "normal": 1.0 },
+  "dt_ink": { "type": "decal", "maps": { "col": "assets-src/generated/d_small_tools/ink.png" }, "size": [1, 1], "res": 1024, "rough": 0.86 },
+  "dt_clear": { "type": "glass", "thin": true, "color": [0.962, 0.970, 0.968], "rough": 0.05, "ior": 1.5 },
+  "dt_film": { "type": "glass", "thin": true, "color": [0.900, 0.915, 0.915], "rough": 0.12, "ior": 1.5 },
+  "dt_liquid_blue": { "type": "glass", "thin": true, "color": [0.420, 0.690, 0.900], "rough": 0.03, "ior": 1.33 },
+  "dt_liquid_amber": { "type": "glass", "thin": true, "color": [0.930, 0.760, 0.460], "rough": 0.03, "ior": 1.45 },
+  "dt_led_green": { "type": "emissive", "color": [0.10, 0.45, 0.16], "emissive": [0.25, 1.0, 0.35], "strength": 1.4, "rough": 0.3 },
+  "dt_lamp": { "type": "emissive", "color": [0.86, 0.86, 0.84], "emissive": [1.0, 0.95, 0.86], "strength": 0.0, "rough": 0.12 }
+}

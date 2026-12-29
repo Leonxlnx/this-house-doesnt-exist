@@ -1,0 +1,47 @@
+{
+  "_about": "House exterior, Lane A. Textures in assets-src/generated/ext are made by cook/tools_a/ext_textures.mjs (own work or recoloured CC0 scans, see assets-src/CREDITS_A.md). size = metres per tile [u, v].",
+
+  "ext_lap": { "maps": { "col": "assets-src/generated/ext/lap_col.jpg", "nrm": "assets-src/generated/ext/lap_nrm.jpg", "rough": "assets-src/generated/ext/lap_rough.jpg", "ao": "assets-src/generated/ext/lap_ao.jpg" }, "size": [1.2192, 2], "tint": [0.985, 0.984, 0.978], "rough": [0.54, 0.70], "normal": 0.30 },
+  "ext_trim": { "maps": { "col": "assets-src/generated/ext/paint_col.jpg", "nrm": "assets-src/generated/ext/paint_nrm.jpg", "rough": "assets-src/generated/ext/paint_rough.jpg" }, "size": [2, 2], "tint": [1, 1, 1], "rough": [0.30, 0.40], "normal": 0.06 },
+  "ext_batten": { "extends": "ext_trim", "tint": [0.985, 0.984, 0.978], "rough": [0.46, 0.62], "normal": 0.20 },
+
+  "ext_shingle": { "maps": { "col": "assets-src/generated/ext/shingle_col.jpg", "nrm": "assets-src/generated/ext/shingle_nrm.jpg" }, "size": [2.288, 1.144], "res": 1024, "tint": [0.77, 0.80, 0.83], "rough": 0.94, "normal": 0.9, "ior": 1.45 },
+  "ext_metal_roof": { "maps": { "nrm": "assets-src/generated/ext/metal_nrm.jpg", "rough": "assets-src/generated/ext/metal_rough.jpg" }, "size": [0.8, 3.0], "color": [0.165, 0.168, 0.172], "rough": [0.34, 0.50], "normal": 0.8 },
+  "ext_metal_black": { "color": [0.19, 0.19, 0.193], "rough": 0.42 },
+  "ext_flashing": { "color": [0.70, 0.71, 0.72], "rough": 0.42, "metal": 1 },
+  "ext_galv": { "color": [0.66, 0.67, 0.68], "rough": 0.48, "metal": 1 },
+  "ext_dark": { "color": [0.085, 0.083, 0.080], "rough": 0.95 },
+
+  "ext_ledge_grey": { "maps": { "col": "assets-src/generated/ext/ledge_grey_col.jpg", "nrm": "assets-src/ambientcg/Rock030/nrm.jpg", "rough": "assets-src/ambientcg/Rock030/rough.jpg" }, "size": [0.95, 0.95], "tint": [0.987, 1.002, 1.067], "rough": [0.70, 0.95], "normal": 0.45 },
+  "ext_ledge_tan": { "maps": { "col": "assets-src/generated/ext/ledge_tan_col.jpg", "nrm": "assets-src/polyhaven/rock_face_03/nrm.jpg", "rough": "assets-src/polyhaven/rock_face_03/rough.jpg" }, "size": [1.1, 1.1], "tint": [0.901, 0.949, 1.004], "rough": [0.70, 0.95], "normal": 0.45 },
+  "ext_stone_bed": { "color": [0.47, 0.445, 0.41], "rough": 0.95 },
+  "ext_sill": { "maps": { "col": "assets-src/ambientcg/Concrete034/col.jpg", "nrm": "assets-src/ambientcg/Concrete034/nrm.jpg", "rough": "assets-src/ambientcg/Concrete034/rough.jpg" }, "size": [1.4, 1.4], "tint": [0.985, 0.955, 0.90], "rough": [0.66, 0.88], "normal": 0.5 },
+  "ext_ledge_dark": { "maps": { "col": "assets-src/generated/ext/ledge_dark_col.jpg", "nrm": "assets-src/ambientcg/Rock030/nrm.jpg", "rough": "assets-src/ambientcg/Rock030/rough.jpg" }, "size": [0.95, 0.95], "tint": [1.181, 1.133, 1.081], "rough": [0.68, 0.92], "normal": 0.45 },
+  "ext_bluestone": { "maps": { "col": "assets-src/generated/ext/bluestone_col.jpg", "nrm": "assets-src/polyhaven/rock_surface/nrm.jpg", "rough": "assets-src/polyhaven/rock_surface/rough.jpg" }, "size": [1.8, 1.8], "tint": [0.962, 0.980, 0.963], "rough": [0.52, 0.82], "normal": 0.28 },
+  "ext_bluestone_b": { "extends": "ext_bluestone", "tint": [1.061, 1.035, 0.962] },
+  "ext_bluestone_c": { "extends": "ext_bluestone", "tint": [0.901, 0.921, 0.910] },
+  "ext_mortar": { "color": [0.60, 0.585, 0.56], "rough": 0.95 },
+  "ext_foundation": { "maps": { "col": "assets-src/ambientcg/Concrete034/col.jpg", "nrm": "assets-src/ambientcg/Concrete034/nrm.jpg", "rough": "assets-src/ambientcg/Concrete034/rough.jpg" }, "size": [1.8, 1.8], "tint": [0.86, 0.855, 0.84], "rough": [0.72, 0.95], "normal": 0.8 },
+  "ext_slab": { "maps": { "col": "assets-src/generated/ext/slab_col.jpg", "nrm": "assets-src/polyhaven/garage_floor/nrm.jpg", "rough": "assets-src/polyhaven/garage_floor/rough.jpg" }, "size": [2.6, 2.6], "rough": [0.34, 0.70], "normal": 0.5 },
+
+  "ext_cedar": { "maps": { "col": "assets-src/generated/ext/cedar_col.jpg", "nrm": "assets-src/polyhaven/oak_veneer_01/nrm.jpg", "rough": "assets-src/polyhaven/oak_veneer_01/rough.jpg" }, "size": [1.9, 1.9], "tint": [0.99, 1.07, 1.13], "rough": [0.42, 0.62], "normal": 0.7 },
+  "ext_swing_paint": { "color": [0.175, 0.178, 0.180], "rough": 0.48 },
+  "ext_step_wood": { "extends": "ext_cedar", "tint": [0.90, 0.98, 1.02], "rough": [0.60, 0.80] },
+
+  "ext_coir": { "maps": { "col": "assets-src/generated/ext/coir_col.jpg", "nrm": "assets-src/generated/ext/coir_nrm.jpg" }, "size": [0.24, 0.24], "rough": 0.96, "normal": 1.0 },
+  "ext_coir_dark": { "extends": "ext_coir", "tint": [0.40, 0.42, 0.46] },
+  "ext_planter": { "color": [0.215, 0.218, 0.222], "rough": 0.62 },
+  "ext_soil": { "color": [0.215, 0.165, 0.125], "rough": 0.98 },
+  "ext_leaf": { "type": "foliage", "maps": { "col": "assets-src/generated/ext/leaf_col.jpg" }, "size": [1, 1], "rough": 0.42, "translucency": 0.2 },
+  "ext_flower": { "type": "foliage", "color": [0.93, 0.92, 0.89], "rough": 0.62, "translucency": 0.35 },
+  "ext_flower_eye": { "type": "foliage", "color": [0.80, 0.66, 0.22], "rough": 0.7 },
+  "ext_canvas": { "extends": "linen_natural" },
+  "ext_shade": { "extends": "linen_natural", "tint": [0.935, 0.915, 0.875], "normal": 0.6, "sheen": 0.05, "translucency": 0.35 },
+
+  "ext_ac": { "color": [0.72, 0.71, 0.68], "rough": 0.44 },
+  "ext_meter": { "color": [0.60, 0.61, 0.61], "rough": 0.40 },
+  "ext_pipe": { "color": [0.16, 0.16, 0.165], "rough": 0.60 },
+  "ext_lens": { "type": "emissive", "color": [0.93, 0.92, 0.90], "emissive": [1.0, 0.90, 0.76], "strength": 1.0, "rough": 0.45 },
+  "ext_joint": { "color": [0.825, 0.812, 0.785], "rough": 0.80 },
+  "ext_wheel_red": { "color": [0.55, 0.13, 0.10], "rough": 0.42 }
+}

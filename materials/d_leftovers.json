@@ -1,0 +1,4 @@
+{
+  "_about": "Part leftovers (cook/lanes/D/leftovers.md): labels, stickers, tape and one note on the shell (blender/shell/leftover_life.py). Picture and cells: assets-src/generated/d_leftovers/make.mjs, atlas.json.",
+  "lo_print": { "color": [0.76, 0.73, 0.66], "maps": { "col": "assets-src/generated/d_leftovers/col.png" }, "size": [1, 1], "res": { "col": 1024 }, "rough": 0.56 }
+}

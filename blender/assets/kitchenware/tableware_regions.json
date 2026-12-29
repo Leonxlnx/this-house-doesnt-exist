@@ -1,0 +1,35 @@
+{
+ "_note": "Places [x, y, w, h] in pixels, by sheet (assets-src/generated/b_tableware/<sheet>.png). Read by cook/tools_b/tableware_tex.mjs (draws) and tableware_shapes_common.py (uses).",
+ "_sheets": {"print":[2048,2048],"dip":[4096,1024],"etch":[1024,1024],"wear":[2048,2048]},
+ "print": {
+  "mug_county": [8,8,680,600],
+  "mug_beetle": [696,8,680,600],
+  "mug_school": [1384,8,656,580],
+  "stamp": [8,620,640,640],
+  "stamp_ellie": [656,620,640,640],
+  "burn_maple": [1304,620,480,240],
+  "burn_walnut": [1304,868,480,144],
+  "ring": [8,1272,2032,72],
+  "ring_milk": [8,1352,2032,60],
+  "drip": [1792,620,240,640],
+  "fork_marks": [8,1420,620,620]
+ },
+ "dip": {
+  "dip_a": [0,8,4096,480],
+  "dip_run": [0,496,4096,480],
+  "pool": [8,984,1024,32],
+  "pool_white": [1040,984,1024,32]
+ },
+ "etch": {
+  "blade_chef": [8,8,900,150],
+  "blade_bread": [8,166,900,150],
+  "blade_santoku": [8,324,780,136],
+  "blade_utility": [8,468,670,120],
+  "blade_paring": [8,596,400,140]
+ },
+ "wear": {
+  "wear_maple": [0,0,2048,1274],
+  "wear_walnut": [0,1282,1024,674],
+  "wear_plastic": [1032,1282,970,674]
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "note": "A clean street on a summer Saturday, level 2: the letters in the box and the bin of the neighbours. Lemonade table, signs, weeds in the joints and grit come at 3, flags, chalk, cups on the ground, sticks and lost things at 4 and 5.",
+  "things": {
+    "s_mail_magazine": 0, "s_mail_flyer": 0, "s_mail_bill": 0, "s_mail_card": 0, "s_bin_parks": 0,
+    "os_s_leaves0": 1, "os_s_leaves1": 1, "os_s_leaves2": 1, "os_s_leaves3": 1,
+    "os_s_lemon_table": 3, "os_s_weeds0": 3, "os_s_weeds1": 3, "os_s_weeds2": 3, "os_s_weeds3": 3, "os_s_cup0": 3, "os_s_lemonade": 3, "s_party_sign": 3, "os_s_sign_gutter": 3, "os_s_quarter": 3, "os_s_arrow0": 3, "os_s_arrow1": 3, "os_s_grit0": 3, "os_s_grit1": 3, "s_cat_poster": 3, "s_party_list": 3, "s_clippings": 3,
+    "os_s_stub": 4, "os_s_shoe": 4, "os_s_paper_flag": 4, "os_s_tennis": 4, "os_s_cup1": 4, "os_s_cup2": 4, "os_s_gas_line0": 4, "os_s_gas_line1": 4, "os_s_gas_text": 4, "os_s_gas_arrow": 4, "os_s_water_line": 4, "os_s_comm_line": 4, "s_ants": 4, "os_s_gum0": 4, "os_s_gum1": 4,
+    "os_s_crushed_can": 5, "os_s_crown": 5, "os_s_scraps": 5
+  },
+  "groups": {
+    "os_s_flag*": 4, "os_s_stick*": 4,
+    "os_s_stone*": 5
+  },
+  "rest": 0
+}

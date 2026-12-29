@@ -1,0 +1,15 @@
+{
+  "note": "Porch, level 2 after STYLE.md: two rocking chairs with the small table between them, one book and a glass on it, fern, wind chime, planters, nothing else. Newspaper, sunglasses, parcel and watering can come at 3 with the borrowed tables, the repair of the step and its tools at 4.",
+  "things": {
+    "lgp_table": 0, "lgp_rocker_a": 0, "lgp_rocker_b": 0, "lgp_pad": 0, "lgp_fern": 0, "os_h_chime": 0,
+    "lgp_book": 1,
+    "lgp_glass": 2, "lgp_coaster": 2,
+    "lgp_sunglasses": 3, "lgp_newspaper": 3, "os_h_parcel": 3, "sm_porch_watering_can": 3, "lgp_table_ours": 3, "lgp_table_hendersons": 3, "lgp_table_cover": 3, "lgp_thirsty": 3, "lgp_broom": 3, "sm_porch_cushion": 3, "sm_porch_bowl": 3, "sm_porch_tennis": 3, "sm_porch_pots": 3, "sm_porch_pot": 3, "sm_porch_saucer": 3, "sm_porch_water": 3, "os_h_boot0": 3, "os_h_boot1": 3,
+    "lgp_step": 4, "lgp_tread_back": 4, "lgp_tread_front": 4, "lgp_driver": 4, "lgp_step_screws": 4, "lgp_bits": 4, "lgp_star_bit": 4, "lgp_circular_saw": 4, "lgp_square": 4, "lgp_bracket_0": 4, "lgp_bracket_1": 4, "lgp_offcut": 4, "lgp_battery": 4, "lgp_pencil": 4, "lgp_hook_box": 4, "sm_porch_hammer": 4, "sm_porch_level": 4, "sm_porch_screw_box": 4, "sm_porch_tape_measure": 4, "sm_porch_stubby": 4, "sm_porch_stain": 4, "sm_porch_brush": 4, "sm_porch_stir_stick": 4, "sm_porch_hardware_bag": 4, "sm_porch_rag": 4, "sm_porch_rope": 4, "sm_porch_car": 4, "sm_porch_hand_fork": 4, "sm_porch_seeds": 4, "sm_porch_garden_glove": 4, "lgp_sawdust": 4, "os_h_web_garage": 4, "os_h_web_porch": 4, "os_h_web_garage2": 4, "lgp_chalk_drawing": 4,
+    "lgp_pop_stick": 5, "sm_porch_receipt": 5, "sm_porch_fork": 5, "sm_porch_brick_1": 5, "sm_porch_brick_2": 5, "sm_porch_screws": 5
+  },
+  "groups": {
+    "lgp_wedge_*": 4, "lgp_old_*": 4, "lgp_mount_*": 4, "lgp_spring_*": 4, "lgp_lag_*": 4, "lgp_chalk_*": 4
+  },
+  "rest": 0
+}

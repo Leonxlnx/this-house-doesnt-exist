@@ -1,0 +1,5 @@
+{
+  "_note": "Inside of the family car (cook/lanes/E/car_inside.md). cars_cabin: one picture for leather, cloth, walnut, brushed metal, seams and marks; cells in assets-src/generated/car_cabin/cabin_cells.json, drawn by make.mjs there. cars_frit: dots at the black edge of the windscreen, 13 mm along the edge. Everything is own work.",
+  "cars_cabin": {"color": [0.3, 0.3, 0.3], "maps": {"col": "assets-src/generated/car_cabin/cabin_col.png", "nrm": "assets-src/generated/car_cabin/cabin_nrm.png", "rough": "assets-src/generated/car_cabin/cabin_rough.png", "metal": "assets-src/generated/car_cabin/cabin_metal.png"}, "size": [1, 1], "res": {"col": 2048, "nrm": 2048, "orm": 1024}, "rough": [0.0, 1.0], "normal": 1.0},
+  "cars_frit": {"type": "decal", "maps": {"col": "assets-src/generated/car_cabin/frit.png"}, "size": [0.013, 0.026], "res": 128, "rough": 0.3}
+}

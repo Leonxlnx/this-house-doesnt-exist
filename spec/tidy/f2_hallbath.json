@@ -1,0 +1,19 @@
+{
+  "note": "Level 2 after STYLE.md: floor = mat, waste bin, hamper, step stool; tub empty, the basket holds the toys; counter = cup with brushes, soap, lotion. Wet cloths, goggles, foam letters, tubes, spare rolls come at 3.",
+  "things": {
+    "sm_hallbath_photo": 0, "sm_hallbath_stool": 0, "sm_hallbath_bin": 0, "sm_life_hallbath_shampoo": 0, "sm_life_hallbath_wash": 0,
+    "sm_life_hallbath_basket": 1, "sm_life_hallbath_lotion": 1,
+    "sm_life_hallbath_mat": 3, "paper_hall_next": 3, "sm_life_hallbath_roll": 3, "sm_life_hallbath_tissues": 3, "sm_life_hallbath_cream": 3, "sm_life_hallbath_towel_rim": 3, "sm_life_hallbath_goggles": 3, "sm_life_hallbath_tug": 3, "sm_life_hallbath_face_cloth": 3, "sm_life_hallbath_floss": 3, "sm_life_hallbath_detangler": 3, "sm_life_hallbath_hairbrush": 3, "sm_life_hallbath_dino": 3, "sm_life_hallbath_syrup": 3, "sm_life_hallbath_fisher": 3, "sm_life_hallbath_rowboat": 3, "sm_life_hallbath_pirate": 3, "sm_life_hallbath_letter_e": 3, "sm_hallbath_car": 3, "sm_hallbath_ball": 3,
+    "sm_life_hallbath_claw_clip_1": 4, "sm_life_hallbath_bracelet": 4, "sm_life_hallbath_elastics": 4, "sm_life_hallbath_patchy": 4, "sm_life_hallbath_thermometer": 4, "sm_life_hallbath_balm": 4, "sm_life_hallbath_car": 4, "sm_life_hallbath_car_2": 4, "sm_life_hallbath_comb_1": 4, "sm_life_hallbath_washcloth": 4, "sm_life_hallbath_cup_tub": 4, "sm_life_hallbath_letter_t": 4, "sm_life_hallbath_sauro": 4, "sm_life_hallbath_towel": 4, "sm_life_hallbath_flop": 4, "sm_life_hallbath_story": 4, "sm_life_hallbath_lw_kid_sock_1": 4, "sm_hallbath_shirt": 4, "sm_hallbath_washcloth": 4, "sm_hallbath_tube": 4, "drops_hall_1": 4, "drops_hall_2": 4, "toothpaste_hall": 4, "traces_f2_hallbath": 4,
+    "sm_life_hallbath_paper": 5, "sm_life_hallbath_blob": 5, "sm_life_hallbath_bouncy": 5, "sm_life_hallbath_wrapper": 5, "sm_life_hallbath_cap": 5, "sm_hallbath_clip": 5, "sm_hallbath_bouncy": 5
+  },
+  "groups": {
+    "art_hallbath_*": 0, "sm_hallbath_hamper*": 0, "in_*": 0,
+    "sm_life_hallbath_lw_tumbler_1/*": 1,
+    "sm_life_hallbath_fox*": 2,
+    "sm_life_hallbath_gel*": 3, "sm_hallbath_bucket*": 3, "sm_life_hallbath_fox/*": 3, "sm_life_hallbath_letter_*": 3,
+    "sm_hallbath_sock_2/*": 4,
+    "sm_life_hallbath_tie_*": 5, "sm_life_hallbath_strip_*": 5, "sm_life_hallbath_brick/*": 5, "sm_hallbath_brick/*": 5
+  },
+  "rest": 0
+}

@@ -1,0 +1,4 @@
+{
+  "_about": "Part closets (cook/lanes/D/closets.md). clo_atlas holds every towel, sheet, wrapping paper, label, photograph and tint of blender/assets/closet/hall_*.py in one picture (assets-src/generated/d_closets/make.mjs, cells in atlas.json), so a full cupboard is few draw calls. UV 0-1 on the whole sheet, blender/assets/closet/hall_kit.py puts parts on their cells.",
+  "clo_atlas": { "color": [0.68, 0.66, 0.62], "maps": { "col": "assets-src/generated/d_closets/col.png", "nrm": "assets-src/generated/d_closets/nrm.png", "rough": "assets-src/generated/d_closets/rough.png", "metal": "assets-src/generated/d_closets/metal.png" }, "size": [1, 1], "res": { "col": 2048, "nrm": 2048, "orm": 1024 }, "rough": [0.0, 1.0], "normal": 1.0 }
+}

@@ -1,0 +1,15 @@
+{
+  "_note": "Topic yard (lane C): furniture, grill, fire pit, games behind the house. Pictures: node cook/lanes/C_tools/yard_tex.mjs. yard_atlas, yard_cloth and yard_ink are sheets with cells (blender/assets/outside/yard_kit.py), UV 0 to 1 over the whole sheet.",
+  "yard_atlas": { "color": [0.4, 0.4, 0.4], "maps": { "col": "assets-src/generated/yard/atlas_col.png", "rough": "assets-src/generated/yard/atlas_rough.png", "metal": "assets-src/generated/yard/atlas_metal.png" }, "size": [1, 1], "res": { "col": 2048, "orm": 1024 }, "rough": [0.0, 1.0] },
+  "yard_cloth": { "type": "fabric", "color": [0.55, 0.52, 0.48], "maps": { "col": "assets-src/generated/yard/cloth.png" }, "size": [1, 1], "res": { "col": 1024 }, "rough": 0.96, "sheen": 0.25, "translucency": 0.10 },
+  "yard_ink": { "type": "decal", "maps": { "col": "assets-src/generated/yard/ink.png" }, "size": [1, 1], "res": 1024, "rough": 0.9 },
+  "yard_teak": { "color": [0.50, 0.45, 0.39], "maps": { "col": "assets-src/generated/yard/teak_col.png", "rough": "assets-src/generated/yard/teak_rough.png", "nrm": "assets-src/polyhaven/oak_veneer_01/nrm.jpg" }, "size": [0.6, 0.6], "res": { "col": 1024, "nrm": 1024, "orm": 512 }, "rough": [0.0, 1.0], "normal": 0.9 },
+  "yard_teak_new": { "extends": "yard_teak", "tint": [1.04, 0.90, 0.74] },
+  "yard_canopy": { "type": "fabric", "color": [0.68, 0.38, 0.30], "maps": { "col": "assets-src/generated/yard/canopy_col.png" }, "size": [1, 1], "res": { "col": 2048 }, "rough": 0.94, "sheen": 0.10, "translucency": 0.34, "double": true },
+  "yard_cushion": { "type": "fabric", "color": [0.72, 0.68, 0.59], "maps": { "col": "assets-src/generated/yard/cushion_col.png", "nrm": "assets-src/generated/base/linen_nrm.png" }, "size": [0.5, 0.5], "res": { "col": 1024 }, "rough": 0.95, "normal": 0.6, "sheen": 0.12 },
+  "yard_cushion_old": { "extends": "yard_cushion", "tint": [0.62, 0.80, 0.78] },
+  "yard_sling": { "type": "fabric", "color": [0.385, 0.365, 0.325], "maps": { "nrm": "assets-src/generated/base/linen_nrm.png", "rough": "assets-src/generated/base/smudge.png" }, "size": [0.16, 0.16], "rough": [0.72, 0.92], "normal": 1.1, "sheen": 0.06, "translucency": 0.14 },
+  "yard_rust": { "color": [0.34, 0.20, 0.13], "maps": { "col": "assets-src/generated/yard/rust_col.png", "rough": "assets-src/generated/yard/rust_rough.png", "nrm": "assets-src/generated/base/cast_nrm.png" }, "size": [0.5, 0.5], "res": { "col": 1024, "orm": 512 }, "rough": [0.0, 1.0], "normal": 0.8 },
+  "yard_board": { "type": "glass", "thin": true, "color": [0.930, 0.945, 0.950], "rough": 0.06, "ior": 1.49 },
+  "yard_ice": { "type": "glass", "thin": true, "color": [0.900, 0.935, 0.945], "rough": 0.20, "ior": 1.31 }
+}

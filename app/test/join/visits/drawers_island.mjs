@@ -1,0 +1,3 @@
+// The drawers of the island, the nook, the trays of the pantry, the bin and the warming drawer: as drawers.mjs.
+import { visit } from './drawers.mjs';
+export default visit([['island', 'dr_mixing0', true], ['island', 'dr_mixing1', true], ['island', 'dr_mixing2'], ['island', 'dr_serving0', true], ['island', 'dr_tools0', true], ['island', 'dr_tools1', true], ['island', 'dr_tools2'], ['island', 'dr_tools3', true], ['island', 'dr_wrap0', true], ['island', 'dr_wrap1'], ['island', 'dr_wrap2', true], ['island', 'dr_wrap3'], ['nook', 'drawer0', true], ['nook', 'drawer1'], ['nook', 'drawer2', true], ['trash', 'drawer'], ['oven_tower', 'drawer']]);

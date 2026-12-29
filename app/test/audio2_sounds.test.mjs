@@ -1,0 +1,59 @@
+// Nobody can listen while the machine is busy: every new sound is rendered and described in numbers. node app/test/audio2_sounds.test.mjs [-t]
+// -t prints the table: name, takes, seconds, dBFS(A) of the buffer, peak at 1 m in dBFS when played at its level, spectrum centre (Hz),
+// length of the 20 dB decay after the loudest moment (ms). Recordings are measured from their entry in samples2.json.
+import fs from 'node:fs';
+import { CATALOG, STEP_DB } from '../src/audio/catalog.js';
+import { once } from '../src/audio/dsp/mechanisms.js';
+import { loop } from '../src/audio/dsp/loops.js';
+import { HANDLING } from '../src/audio/dsp/handling.js';
+import { GLASS } from '../src/audio/dsp/glass.js';
+import { BODY } from '../src/audio/dsp/body.js';
+import { LIVING } from '../src/audio/dsp/living.js';
+import { RUBBING, OUTSIDE } from '../src/audio/dsp/loops_more.js';
+import { FLOORS, step } from '../src/audio/dsp/steps.js';
+import { render } from '../src/audio/dsp/render.js';
+import { roomModes } from '../src/audio/dsp/tone.js';
+import { mapLevel } from '../src/audio/engine/voices.js';
+import { SR, peak, mean, lafMax, laEq, rms, hp, bp, toDb } from '../src/audio/dsp/core.js';
+
+let good = 0; const bad = [], ok = (n, v, i = '') => { if (v) good++; else { bad.push(n); console.log('FAIL', n, i); } }, between = (n, v, a, b, u = '') => ok(`${n} ${a}..${b} ${u}`, v >= a && v <= b, `is ${typeof v === 'number' ? v.toFixed(3) : v}`), show = process.argv.includes('-t');
+const list2 = JSON.parse(fs.readFileSync(new URL('../src/audio/samples2.json', import.meta.url)));
+/** Centre of the spectrum (energy), from 40 to 20000 Hz, by third-octave-like bands of a plain FFT. */
+function fft(re, im) { const n = re.length; for (let i = 1, j = 0; i < n; i++) { let b = n >> 1; for (; j & b; b >>= 1) j ^= b; j ^= b; if (i < j) { [re[i], re[j]] = [re[j], re[i]]; [im[i], im[j]] = [im[j], im[i]]; } } for (let l = 2; l <= n; l <<= 1) { const a = -2 * Math.PI / l, wr = Math.cos(a), wi = Math.sin(a); for (let i = 0; i < n; i += l) { let cr = 1, ci = 0; for (let k = 0; k < l / 2; k++) { const p = i + k, q = p + l / 2, xr = re[q] * cr - im[q] * ci, xi = re[q] * ci + im[q] * cr; re[q] = re[p] - xr; im[q] = im[p] - xi; re[p] += xr; im[p] += xi; [cr, ci] = [cr * wr - ci * wi, cr * wi + ci * wr]; } } } }
+function spectrum(x, sr = SR) { const n = 1 << Math.min(17, Math.ceil(Math.log2(x.length))), re = new Float64Array(n), im = new Float64Array(n); for (let i = 0; i < Math.min(n, x.length); i++) re[i] = x[i]; fft(re, im); const P = new Float64Array(n / 2); for (let i = 0; i < n / 2; i++) P[i] = re[i] ** 2 + im[i] ** 2; return { P, hz: sr / n }; }
+const centre = (x, sr) => { const { P, hz } = spectrum(x, sr); let a = 0, b = 0; for (let i = Math.ceil(40 / hz); i < P.length; i++) { a += P[i] * i * hz; b += P[i]; } return a / b; };
+const top = (x, lo, hi, sr) => { const { P, hz } = spectrum(x, sr); let m = 0, at = 0; for (let i = Math.ceil(lo / hz); i * hz < hi; i++) if (P[i] > m) { m = P[i]; at = i * hz; } return at; };
+/** ms from the loudest 5 ms to the last moment that is less than 20 dB below it. */
+const decay = (x) => { const h = 240, L = []; for (let i = 0; i + h <= x.length; i += h) L.push(rms(x, i, i + h)); if (!L.length) return 0; const m = L.indexOf(Math.max(...L)); let e = m; for (let i = m; i < L.length; i++) if (L[i] > L[m] * 0.1) e = i; return (e - m) * 5; };
+/** Number of separate onsets: 2 ms energy jumps by 6 dB. */
+const onsets = (x, jump = 2) => { const h = 96; let n = 0, last = 0, slow = 0; for (let i = 0; i + h <= x.length; i += h) { const e = rms(x, i, i + h); if (e > jump * Math.max(slow, 0.004) && e > last) n++; slow = Math.max(e, slow * 0.72); last = e; } return n; };
+
+const made = { ...HANDLING, ...GLASS, ...BODY, ...LIVING }, rows = [], C = {}, TOP = 9;
+for (const name in made) {
+  const c = CATALOG[name]; ok(`${name} is in the catalogue`, c?.kind === 'once'); if (!c) continue; const a = once(name, 0), b = once(name, 1); let diff = Math.abs(a.length - b.length) > 200 ? 1 : 0; if (!diff) { let d = 0, e = 0; for (let i = 0; i < Math.min(a.length, b.length); i++) { d += (a[i] - b[i]) ** 2; e += a[i] ** 2; } diff = d / e; }
+  ok(`${name}: two takes are two takes`, diff > 0.05 && c.n > 1, diff); for (const x of [a, b]) { ok(`${name} is a number`, x.every(Number.isFinite)); between(`${name} peak`, peak(x), 0.5, 0.9); between(`${name} DC`, Math.abs(mean(x)), 0, 0.004); between(`${name} edges`, Math.max(Math.abs(x[0]), Math.abs(x[x.length - 1])), 0, 0.012); between(`${name} length`, x.length / SR, 0.02, 3, 's'); }
+  const laf = lafMax(a), pk = mapLevel(c.db) - laf + toDb(peak(a)); C[name] = centre(a); between(`${name}: peak at 1 m`, pk, -45, TOP, 'dBFS'); rows.push([name, c.n, a.length / SR, laf, pk, C[name], decay(a)]);
+}
+const L = {}; for (const name of [...Object.keys(RUBBING), ...Object.keys(OUTSIDE)]) { const c = CATALOG[name]; ok(`${name} is a loop`, c?.kind === 'loop'); const x = loop(name); L[name] = centre(x); ok(`${name} is a number`, x.every(Number.isFinite)); between(`${name} peak`, peak(x), 0.5, 0.72); between(`${name} length`, x.length / SR, 1.9, 16.1); const n = x.length, jump = Math.abs(x[0] - x[n - 1]), usual = Math.sqrt(x.reduce((s, v, i) => s + (i ? (v - x[i - 1]) ** 2 : 0), 0) / n); ok(`${name}: no seam`, jump < 5 * usual + 0.01, `${jump} against ${usual}`); rows.push([name, 1, n / SR, laEq(x), mapLevel(c.db) - laEq(x) + toDb(peak(x)), L[name], 0]); }
+
+// ---------------------------------------------------------------- facts
+const lower = (a, b, k = 1.15) => ok(`${a} is lower than ${b}`, (C[a] ?? L[a]) * k < (C[b] ?? L[b]), `${(C[a] ?? L[a])?.toFixed(0)} ${(C[b] ?? L[b])?.toFixed(0)}`);
+lower('trampoline_bounce', 'bed_bounce', 1); lower('bed_bounce', 'jump_off'); lower('sofa_sit', 'clothes_move'); lower('book_drop', 'paper_drop'); lower('box_drop', 'bag_drop'); lower('newspaper', 'paper_crumple'); lower('paper_bag', 'plastic_bag'); lower('cloth_rip', 'paper_tear'); lower('land_wood', 'land_tile'); lower('land_carpet', 'land_wood', 0.8); lower('fall_wood', 'land_gravel'); lower('land_grass', 'step_wet', 0.2); lower('mirror_break', 'pane_break'); lower('drywall_crunch', 'tile_crack'); lower('rub_wind', 'rub_cloth'); lower('rub_crayon', 'rub_pencil'); lower('rub_eraser', 'rub_pen'); lower('rub_cloth', 'rub_blade'); lower('children', 'cicada');
+between('a coin rings above', C.coin_drop, 3000, 15000, 'Hz'); between('glass under a shoe', C.glass_crunch, 3500, 11000, 'Hz'); between('cicada', L.cicada, 4500, 8500, 'Hz'); between('phone motor', top(once('phone_buzz', 0), 100, 400), 165, 185, 'Hz'); between('squeaky toy', top(once('squeak_toy', 0), 300, 4000), 700, 2200, 'Hz');
+// the house as it is lived in: what is full is dull, what is hollow is low, what settles gets faster
+lower('tin_drop', 'can_drop'); lower('hollow_drop', 'gadget_drop'); lower('bin_drop', 'hollow_drop'); lower('jar_drop', 'glass_piece'); lower('sack_drop', 'paper_bag'); lower('slosh', 'jar_drop'); lower('tennis_bounce', 'ball_hard'); lower('pan_drop', 'lid_wobble'); lower('dishes_rattle', 'cutlery_shift'); lower('stair_creak', 'board_creak', 1); lower('chair_sit', 'office_sit', 1); lower('pane_buzz', 'dishes_rattle'); lower('shoe_scuff', 'step_grit'); lower('roll_ball', 'roll_glass'); lower('drag_chair', 'roll_glass'); lower('clutter_shift', 'cutlery_shift');
+between('a loose board', C.board_creak, 250, 1600, 'Hz'); between('a wine glass sings for a while', decay(once('wineglass_ting', 0)), 60, 900, 'ms'); between('a full can does not', decay(once('tin_drop', 0)), 0, 130, 'ms'); between('squeak of a sole', top(once('shoe_squeak', 0), 400, 6000), 700, 5000, 'Hz');
+for (const n of ['plate_wobble', 'lid_wobble', 'cap_spin']) { const x = once(n, 2), h = 240, on = []; let slow = 0; for (let i = 0; i + h <= x.length; i += h) { const e = rms(x, i, i + h); if (e > 1.25 * slow && e > 0.004) on.push(i / SR); slow = Math.max(e, slow * 0.8); } ok(`${n}: rocks more than five times`, on.length > 5, on.length); }
+for (let v = 0; v < 6; v++) ok('a board has one voice, whatever the step', Math.abs(Math.log2(top(once('board_creak', v), 250, 900) / top(once('board_creak', 0), 250, 900))) < 0.4, top(once('board_creak', v), 250, 900));
+const cr = once('tempered_crumble', 0); between('tempered glass goes on pouring', cr.length / SR, 1.2, 3, 's'); between('  a tenth of a second after the bang it is still there', toDb(rms(cr, 0.3 * SR, 0.6 * SR) / rms(cr, 0, 0.05 * SR)), -26, -4, 'dB'); ok('  many cubes', onsets(cr, 1.4) > 40, onsets(cr, 1.4));
+const pb = once('pane_break', 0); ok('the blades of a window land later', onsets(pb.slice(0.25 * SR)) > 5, onsets(pb.slice(0.25 * SR))); ok('a pane that only cracks is short', once('pane_crack', 0).length < 0.5 * SR); between('cards: number of snaps', onsets(once('cards_shuffle', 0), 1.3), 30, 130); between('pen: clicks', onsets(once('pen_click', 0)), 1, 5);
+for (const f of Object.keys(FLOORS)) { const l = once('land_' + f, 0), s = step(f, 0); ok(`landing on ${f} sounds like ${f}`, Math.abs(Math.log2(centre(l) / centre(s))) < 2.2, `${centre(l).toFixed(0)} ${centre(s).toFixed(0)}`); ok(`${f} has a level`, STEP_DB[f] > 30); }
+// room tones: quiet is dark, and every room has its own lowest wave
+const T = {}; for (const [n, job] of Object.entries({ bath: { size: [2.6, 2.7, 1.7], soft: 0.1, kind: 'bath' }, kitchen: { size: [9, 2.7, 6], soft: 0.18, kind: 'kitchen' }, closet: { size: [2.4, 2.5, 2], soft: 0.85, kind: 'closet' }, garage: { size: [7, 3, 7], soft: 0.08, kind: 'garage' } })) { const r = render({ k: 'tone', ...job }), x = r.ch[0]; T[n] = x; ok(`tone ${n}`, x.every(Number.isFinite) && Number.isFinite(r.laf), r.laf); between(`tone ${n} centre`, centre(x, r.sr), 60, 700, 'Hz'); between(`tone ${n} seam`, Math.abs(x[0] - x[x.length - 1]), 0, 0.12); const f = roomModes(job.size)[0].f, w = bp(Float32Array.from(x), f, 8 * (r.sr / SR) * 2); ok(`tone ${n}: lowest wave ${f.toFixed(0)} Hz is there`, rms(w) > 0); rows.push([`(tone ${n})`, 1, x.length / r.sr, r.laf, 0, centre(x, r.sr), 0]); }
+const high = (x) => rms(hp(Float32Array.from(x), 8000)) / rms(hp(Float32Array.from(x), 2000)); ok('a closet swallows the air noise that a garage keeps', high(T.closet) < high(T.garage) * 0.8, `${high(T.closet)} ${high(T.garage)}`); 
+// recordings of the second set
+let mb = 0; const dir = new URL('../src/audio/samples/', import.meta.url), files = new Set(fs.readdirSync(new URL('more/', dir)).filter((f) => /ogg$/.test(f)).map((f) => 'more/' + f)), used = new Set();
+for (const k in list2) { const e = list2[k], [kind, name] = k.split('/'); used.add(e.f); ok(`${k} file`, files.has(e.f)); between(`${k} loudness`, e.laf, -34, -8); ok(`${k} is known`, kind === 'once' ? CATALOG[name]?.kind === 'once' : !!FLOORS[name]); mb += fs.statSync(new URL(e.f, dir)).size / 1e6; if (kind === 'once') between(`${k}: peak at 1 m`, mapLevel(CATALOG[name].db) - e.laf - 1.5, -45, TOP); }
+for (const f of files) ok(`${f} is used`, used.has(f)); ok('all 16 sources are credited', [...used].length > 0 && fs.readFileSync(new URL('more/CREDITS.md', dir), 'utf8').split('freesound.org/s/').length - 1 === 16, fs.readFileSync(new URL('more/CREDITS.md', dir), 'utf8').split('freesound.org/s/').length - 1);
+if (show) { console.log('| sound | takes | s | dBFS(A) | peak 1 m | centre Hz | -20 dB ms |\n|---|---|---|---|---|---|---|'); for (const [n, t, s, l, p, c, d] of rows) console.log(`| ${n}${list2[`once/${n}/0`] ? ' (rec.)' : ''} | ${Object.keys(list2).filter((k) => k.startsWith(`once/${n}/`)).length || t} | ${s.toFixed(2)} | ${l.toFixed(1)} | ${p.toFixed(0)} | ${Math.round(c)} | ${d} |`); }
+console.log(`${rows.length} sounds, ${Object.keys(list2).length} recordings (${mb.toFixed(2)} MB); ${good} checks passed, ${bad.length} failed`); process.exit(bad.length ? 1 : 0);

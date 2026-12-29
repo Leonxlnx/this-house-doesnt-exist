@@ -1,0 +1,16 @@
+{
+  "note": "Level 2 after STYLE.md: one coat per hook, bench = straw hat, shoes in pairs in their cubbies, three baskets above, mat at the garage door, keys on the rack. traces_f1_mudhall stays at 0: it holds the growth marks of the family. Bags, caps on the shelf, single flip-flop and grit come at 3 and 4. cl_ is the closed cupboard.",
+  "things": {
+    "sm_mudhall_basket": 1, "mud_basket_1": 1, "mud_basket_2": 1, "mud_basket_3": 1, "mud_jess_l": 1, "mud_jess_r": 1, "mud_mark_l": 1, "mud_mark_r": 1, "mud_chelsea_l": 1, "mud_chelsea_r": 1, "mud_straw_hat": 1, "sm_mudhall_leash": 1, "sm_mudhall_tote": 1, "sm_mudhall_shed_key": 1,
+    "sm_mudhall_cap": 2, "sm_mudhall_glove_1": 2,
+    "mud_sunglasses": 3, "mud_cap_theo": 3, "sm_mudhall_bat_bag": 3, "lgm_camp_bag": 3, "sm_mudhall_scarf": 3, "lgm_lunch": 3, "lgm_lunch_note": 3, "sm_mudhall_ball": 3, "sm_mudhall_umbrella": 3, "sm_mudhall_returns": 3, "fit_mud_shirt": 3, "lgm_sunscreen": 3, "lgm_bug_spray": 3, "sm_mudhall_note": 3, "sm_mudhall_plug_n1218": 3, "lgm_flipflop": 3,
+    "sm_mudhall_paper": 4, "sm_mudhall_dog_towel": 4, "lgm_waste_bags": 4, "lgm_turner": 4, "lgm_mug": 4, "sm_mudhall_receipt": 4, "sm_mudhall_parcel": 4, "sm_mudhall_mailer": 4, "sm_mudhall_socks": 4, "fit_mud_box_top": 4, "fit_mud_towel": 4, "cl_bulb_hall": 4, "cl_ball_bouncy": 4, "cl_ball_pingpong": 4, "cl_lighter": 4, "cl_battery_aa": 4, "cl_door_wedge": 4, "lgm_grit_1": 4, "lgm_grit_2": 4, "lgm_grit_3": 4,
+    "lgm_stick": 5, "lgm_stone": 5, "cl_quarter": 5, "cl_clothes_peg": 5
+  },
+  "groups": {
+    "mud_sneakers_theo/*": 1,
+    "lgm_boot_*": 4, "sm_mudhall_cleat_*": 4, "fit_mud_*": 4, "lgm_sneakers_nora/*": 4, "lgm_flipflop/*": 4, "lgm_grit_*": 4,
+    "lgm_hair_tie/*": 5
+  },
+  "rest": 0
+}

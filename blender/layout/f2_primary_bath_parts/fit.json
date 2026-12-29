@@ -1,0 +1,38 @@
+{
+ "note": "dress_up, 26 Dec (STYLE.md): fewer and finer things. Undo: cook/snapshots/dress_up",
+ "leave": {
+  "drops_primary_1": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "drops_primary_2": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_life_primary_bath_tie_1": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_life_primary_bath_tie_2": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_life_primary_bath_pins": "litter (level 5)",
+  "sm_life_primary_bath_tie_3": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_life_primary_bath_tissue_lips": "litter (level 5)",
+  "sm_life_primary_bath_quarter": "litter (level 5)",
+  "sm_life_primary_bath_tie_4": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_life_primary_bath_tissue": "litter (level 5)",
+  "sm_life_primary_bath_weight": "heavy and hidden at the standard level: its shadow would stay on the floor",
+  "sm_life_primary_bath_receipt": "litter (level 5)",
+  "sm_life_primary_bath_thread": "litter (level 5)",
+  "sm_life_primary_bath_button": "litter (level 5)",
+  "sm_life_primary_bath_wrapper": "litter (level 5)",
+  "sm_life_primary_bath_lint_1": "litter (level 5)",
+  "sm_life_primary_bath_tie_5": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_life_primary_bath_tag": "litter (level 5)",
+  "traces_f2_primary_bath": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_life_primary_bath_towel_glass": "damp towel over the glass",
+  "sm_life_primary_bath_towel_tub": "towel on the floor of the tub",
+  "sm_primary_bath_novel": "its place on the stool belongs to the rolled towels",
+  "sm_primary_bath_candle": "a candle on the floor",
+  "sm_primary_bath_matches": "matches on the floor"
+ },
+ "add": [
+  {"id": "u_towel_tray", "asset": "fine/u_rolled_towels", "on": "sm_primary_bath_stool", "at": [0.0, 0.0, 0.2055], "rot": 0, "seed": 1, "params": {"kind": "tray"}, "why": "STYLE.md primary bath 3: three white rolled towels at the tub"},
+  {"id": "u_towel_roll_0", "asset": "fine/u_rolled_towels", "on": "u_towel_tray", "at": [0.004, -0.055, 0.0103], "rot": 0, "seed": 1, "params": {"kind": "roll"}},
+  {"id": "u_towel_roll_1", "asset": "fine/u_rolled_towels", "on": "u_towel_tray", "at": [-0.003, 0.0545, 0.0103], "rot": 180, "seed": 2, "params": {"kind": "roll"}},
+  {"id": "u_towel_roll_2", "asset": "fine/u_rolled_towels", "on": "u_towel_tray", "at": [0.002, -0.0002, 0.0950], "rot": 0, "seed": 3, "params": {"kind": "roll"}}
+ ],
+ "move": [
+  {"id": "sm_life_primary_bath_robe", "was": [3.93, 6.2875, 5.0875], "by": [0.0066, 0.0038, -0.0167], "near": 0.0011, "why": "clash_up: hung 17 mm in the metal of its hook"}
+ ]
+}

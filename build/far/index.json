@@ -1,0 +1,151 @@
+{
+ "rooms": {
+  "ext_house": {
+   "file": "ext_house.bin",
+   "tag": "a9f7dc2edb",
+   "shapes": 368,
+   "bytes": 2105211,
+   "key": "2|c968c09e2768c005|rooms/ext_house.glb|2|tz8oeu4nzp.d48ff369e0"
+  },
+  "ext_street": {
+   "file": "ext_street.bin",
+   "tag": "31752064bf",
+   "shapes": 1114,
+   "bytes": 3994980,
+   "key": "2|ce8b5e60eae35a3f|rooms/ext_street.glb|2|ufk5wkctu9.d48ff369e0"
+  },
+  "ext_yard": {
+   "file": "ext_yard.bin",
+   "tag": "9aa6713479",
+   "shapes": 1052,
+   "bytes": 11053534,
+   "key": "2|0d484e0db6e956e4|rooms/ext_yard.glb|2|ibne8a7bvj.d48ff369e0"
+  },
+  "f1_dining": {
+   "file": "f1_dining.bin",
+   "tag": "0ac1c5dcc3",
+   "shapes": 198,
+   "bytes": 325435,
+   "key": "2|f458f82e495877b7|rooms/f1_dining.glb|2|byvj8w2e36.d48ff369e0"
+  },
+  "f1_foyer": {
+   "file": "f1_foyer.bin",
+   "tag": "7c8729f184",
+   "shapes": 344,
+   "bytes": 643383,
+   "key": "2|9be19dbfae4af7ef|rooms/f1_foyer.glb|2|iudv45hc1r.d48ff369e0"
+  },
+  "f1_kitchen": {
+   "file": "f1_kitchen.bin",
+   "tag": "61f0bce810",
+   "shapes": 3114,
+   "bytes": 4605748,
+   "key": "2|a6e959fb3b7225a5|rooms/f1_kitchen.glb|2|164utj56urw.d48ff369e0"
+  },
+  "f1_living": {
+   "file": "f1_living.bin",
+   "tag": "4819956449",
+   "shapes": 778,
+   "bytes": 1309265,
+   "key": "2|3be06873b6432c2b|rooms/f1_living.glb|2|aigpbihjte.d48ff369e0"
+  },
+  "f2_hall": {
+   "file": "f2_hall.bin",
+   "tag": "305a7d368f",
+   "shapes": 346,
+   "bytes": 556580,
+   "key": "2|29400a6be90ab0a3|rooms/f2_hall.glb|2|9f13vmaq3l.d48ff369e0"
+  },
+  "f1_study": {
+   "file": "f1_study.bin",
+   "tag": "e87fb521db",
+   "shapes": 1598,
+   "bytes": 1575971,
+   "key": "2|62da129edda362c9|rooms/f1_study.glb|2|1276s2tr9km.d48ff369e0"
+  },
+  "f3_loft": {
+   "file": "f3_loft.bin",
+   "tag": "3305f072c7",
+   "shapes": 846,
+   "bytes": 3092106,
+   "key": "2|deb1bc19545e8f2f|rooms/f3_loft.glb|2|1295qoi1gc4.d48ff369e0"
+  },
+  "garage": {
+   "file": "garage.bin",
+   "tag": "c530e6a1c7",
+   "shapes": 1066,
+   "bytes": 2903623,
+   "key": "2|778b6e566876c0e6|rooms/garage.glb|2|13v1ygrxef3.d48ff369e0"
+  },
+  "f2_primary": {
+   "file": "f2_primary.bin",
+   "tag": "9832cdacdf",
+   "shapes": 832,
+   "bytes": 1824922,
+   "key": "2|c5d8c5f77aea67b1|rooms/f2_primary.glb|2|rg72isbdvy.d48ff369e0"
+  },
+  "f1_laundry": {
+   "file": "f1_laundry.bin",
+   "tag": "7081936dac",
+   "shapes": 724,
+   "bytes": 1290908,
+   "key": "2|e0a3e297f6b6e839|rooms/f1_laundry.glb|2|fd422d005t.d48ff369e0"
+  },
+  "f2_office": {
+   "file": "f2_office.bin",
+   "tag": "744f950e3c",
+   "shapes": 742,
+   "bytes": 1023165,
+   "key": "2|43663f90397d55b8|rooms/f2_office.glb|2|w7jd1fj84d.d48ff369e0"
+  },
+  "f2_closet": {
+   "file": "f2_closet.bin",
+   "tag": "f9c364adce",
+   "shapes": 984,
+   "bytes": 1663754,
+   "key": "2|f60e625b59a7ea26|rooms/f2_closet.glb|2|10mfgmrhhed.d48ff369e0"
+  },
+  "f2_kid": {
+   "file": "f2_kid.bin",
+   "tag": "1214245640",
+   "shapes": 504,
+   "bytes": 940200,
+   "key": "2|ede772cfb0c88442|rooms/f2_kid.glb|2|17cui9yqnj8.d48ff369e0"
+  },
+  "f2_primary_bath": {
+   "file": "f2_primary_bath.bin",
+   "tag": "ba4cd76c25",
+   "shapes": 658,
+   "bytes": 1697681,
+   "key": "2|6f35df6f5b798d69|rooms/f2_primary_bath.glb|2|bvj4p2bvxk.d48ff369e0"
+  },
+  "f2_hallbath": {
+   "file": "f2_hallbath.bin",
+   "tag": "923dc6677a",
+   "shapes": 532,
+   "bytes": 1371818,
+   "key": "2|8d37f1a94aeca6b5|rooms/f2_hallbath.glb|2|xhd0wmcwrg.d48ff369e0"
+  },
+  "f2_guest": {
+   "file": "f2_guest.bin",
+   "tag": "a09c599553",
+   "shapes": 700,
+   "bytes": 1395592,
+   "key": "2|3e215b135b72b227|rooms/f2_guest.glb|2|xm9dcwwho3.d48ff369e0"
+  },
+  "f1_mudhall": {
+   "file": "f1_mudhall.bin",
+   "tag": "7e709b1a09",
+   "shapes": 366,
+   "bytes": 1305409,
+   "key": "2|01ab9755388d8426|rooms/f1_mudhall.glb|2|10oo90uvzcs.d48ff369e0"
+  },
+  "f1_powder": {
+   "file": "f1_powder.bin",
+   "tag": "ba666dc8e7",
+   "shapes": 264,
+   "bytes": 651240,
+   "key": "2|127d676b2375d30a|rooms/f1_powder.glb|2|5evchqk1y5.d48ff369e0"
+  }
+ }
+}

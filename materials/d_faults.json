@@ -1,0 +1,11 @@
+{
+  "_about": "Wool of the cardigans (lane D, key picture_faults, used by blender/assets/small/garment_small_home_common.py). shm_cardi_*: the plain knit of living.json with stitches of 4.4 mm instead of 2.7, so that it is seen as knit from two metres. shm_rib_*: ribs of 6 mm for cuffs, hem and button band, pictures made by cook/lanes/D/tools_small_home/rib.mjs (own work).",
+  "shm_cardi_grey": { "extends": "shm_knit_grey", "size": [0.436, 0.436], "normal": 1.35 },
+  "shm_cardi_navy": { "extends": "shm_knit_navy", "size": [0.436, 0.436], "normal": 1.35 },
+  "shm_cardi_rust": { "extends": "shm_knit_rust", "size": [0.436, 0.436], "normal": 1.35 },
+  "shm_cardi_sage": { "extends": "shm_cardi_grey", "tint": [0.560, 0.600, 0.505] },
+  "shm_rib_sage": { "extends": "shm_rib_grey", "tint": [0.560, 0.600, 0.505] },
+  "shm_rib_grey": { "type": "fabric", "maps": { "col": "assets-src/generated/d_faults/rib_col.jpg", "nrm": "assets-src/generated/d_faults/rib_nrm.png" }, "size": [0.060, 0.060], "tint": [0.640, 0.645, 0.655], "rough": 0.93, "normal": 1.0, "sheen": 0.35 },
+  "shm_rib_navy": { "extends": "shm_rib_grey", "tint": [0.275, 0.335, 0.440] },
+  "shm_rib_rust": { "extends": "shm_rib_grey", "tint": [0.660, 0.365, 0.270] }
+}

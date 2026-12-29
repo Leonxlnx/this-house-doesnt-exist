@@ -1,0 +1,8 @@
+{
+  "note": "detail_kitchen (reader), 28 Dec 04:00, for the assemblies of 28 Dec. The basket of the guests stands 3.5 mm over the tiles, its towel 4.5 mm over the bottom of the basket (new places since 28 Dec 01:29, therefore new numbers). paper_powder was here for two hours: since 03:43 the panels of the layout leave room for it.",
+  "moves": {
+    "sm_life_powder_basket": {"by": [0, 0, -0.0032]},
+    "sm_life_powder_guest_towel": {"by": [0, 0, -0.0042]}
+  },
+  "hide": []
+}

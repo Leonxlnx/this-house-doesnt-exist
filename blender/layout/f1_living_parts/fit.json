@@ -1,0 +1,12 @@
+{
+ "leave": {},
+ "move": [
+  {"id": "ls_glass", "by": [0, -0.24, 0.0105], "why": "stands on side_table_chairs, which came 24 cm nearer with the chairs so that the whole group stands on the larger rug (STYLE, living 1)"},
+  {"id": "ls_knitting", "by": [0, -0.24, 0.0105], "why": "lies on lounge_chair_e, which moved the same way"}
+ ],
+ "set": [],
+ "add": [
+  {"id": "fit_liv_plant", "asset": "green/house_plant", "at": [10.03, 11.262, 0.0], "rot": 140, "seed": 7, "params": {"kind": "snake", "size": 0.86}, "why": "the corner between the patio door and the curtain; in S08 it is the background behind the table. 30 cm across, stands clear of the curtain (its rod begins at 10.24)"},
+  {"id": "fit_liv_bird", "asset": "decor/accent", "at": [15.668, 9.092, 2.143], "rot": -52, "seed": 3, "params": {"kind": "bird", "n": 1}, "why": "top shelf, alone"}
+ ]
+}

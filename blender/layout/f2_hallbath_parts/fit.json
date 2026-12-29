@@ -1,0 +1,49 @@
+{
+ "note": "dress_up, 26 Dec (STYLE.md): fewer and finer things. Undo: cook/snapshots/dress_up",
+ "leave": {
+  "drops_hall_1": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "drops_hall_2": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "toothpaste_hall": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_life_hallbath_tie_faucet_1": "litter (level 5)",
+  "sm_life_hallbath_tie_faucet_2": "litter (level 5)",
+  "sm_life_hallbath_gel": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_life_hallbath_tie_1": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_life_hallbath_tie_2": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_life_hallbath_tie_3": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_life_hallbath_tie_4": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_life_hallbath_strip_1": "litter (level 5)",
+  "sm_life_hallbath_strip_2": "litter (level 5)",
+  "sm_life_hallbath_paper": "litter (level 5)",
+  "sm_life_hallbath_tie_5": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_life_hallbath_blob": "litter (level 5)",
+  "sm_life_hallbath_bouncy": "litter (level 5)",
+  "sm_life_hallbath_wrapper": "litter (level 5)",
+  "sm_life_hallbath_cap": "litter (level 5)",
+  "sm_hallbath_clip": "litter (level 5)",
+  "sm_hallbath_bouncy": "litter (level 5)",
+  "traces_f2_hallbath": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_life_hallbath_goggles": "hung on the towel hook",
+  "sm_life_hallbath_towel": "wet towel on the floor",
+  "sm_life_hallbath_towel_rim": "wet towel over the tub",
+  "sm_hallbath_hook_1": "two rings with equal towels instead of the hooks",
+  "sm_hallbath_hook_2": "same",
+  "sm_life_hallbath_letter_n": "foam letters at the tile",
+  "sm_life_hallbath_letter_o": "same",
+  "sm_life_hallbath_letter_r": "same",
+  "sm_life_hallbath_letter_h": "same",
+  "sm_life_hallbath_letter_e": "same",
+  "sm_life_hallbath_letter_t": "same",
+  "sm_life_hallbath_face_cloth": "lay in the cream tube; the counter has cup and soap only",
+  "sm_hallbath_bucket": "toys are in one basket",
+  "sm_hallbath_ball": "same",
+  "sm_hallbath_car": "same",
+  "sm_hallbath_washcloth": "cloth on the floor"
+ },
+ "move": [
+  {"id": "sm_life_hallbath_basket", "was": [7.56, 11.42, 3.4032], "by": [0, 0, -0.0036], "near": 0.0011, "why": "clash_up: 3.6 mm over the floor"}
+ ],
+ "add": [
+  {"id": "u_ring_hall_1", "asset": "bath/towel_ring", "at": [5.66, 9.9, 4.82], "rot": 90, "seed": 1, "why": "STYLE.md hall bath 2: two equal towels"},
+  {"id": "u_ring_hall_2", "asset": "bath/towel_ring", "at": [5.66, 9.5, 4.82], "rot": 90, "seed": 1}
+ ]
+}

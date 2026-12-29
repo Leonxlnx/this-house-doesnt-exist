@@ -1,0 +1,29 @@
+node_modules/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+.DS_Store
+
+# made on your machine (app/setup.mjs, app/start.mjs)
+/build/rooms/*.glb
+/build/ready/
+/build/instant/first-*.bin
+/build/instant/index.json
+/build/start/app/
+/build/start/app.*
+/build/start/small.json
+/build/start/small-*.bin
+/build/dev.log
+
+# made when you build the house from its sources
+/assets-src/
+/build/cache/
+/build/scene/
+/build/lm/raw/
+/build/stills/
+/build/film/
+/build/t/
+/build/jobs/
+/build/locks/
+/build/browser/

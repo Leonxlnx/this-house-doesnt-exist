@@ -1,0 +1,52 @@
+{
+  "_note": "Topic homes: neighbour houses, fences, gates. homes_paint is a box of 76 colours (blender/assets/homes/homes_palette.json): one material for all paint, vinyl, metal and cloth of a house, so a house costs few draw calls. Textures by cook/lanes/C_tools/homes_tex.mjs: cedar and brick laid out from CC0 scans of Poly Haven, the rest own work. Brick and shingle pictures are long and low on purpose: walls and roofs are built of bands that each take another place of them (homes_common.py). *_far = type foliage without translucency: no light map, probes only, for houses farther than about 60 m.",
+
+  "homes_paint": { "maps": { "col": "assets-src/generated/homes/palette_col.png", "rough": "assets-src/generated/homes/palette_rough.png", "metal": "assets-src/generated/homes/palette_metal.png" }, "size": [1, 1], "res": 1024 },
+  "homes_paint_far": { "extends": "homes_paint", "type": "foliage", "translucency": 0 },
+
+  "homes_net": { "extends": "op_screen", "size": [0.26, 0.26], "tint": [0.42, 0.42, 0.44] },
+
+  "homes_shingle_char": { "maps": { "col": "assets-src/generated/homes/shingle_char.jpg", "nrm": "assets-src/generated/homes/shingle_nrm.png" }, "size": [4.576, 1.144], "res": { "col": 4096, "nrm": 4096 }, "rough": 0.93, "normal": 1 },
+  "homes_shingle_wood": { "maps": { "col": "assets-src/generated/homes/shingle_wood.jpg", "nrm": "assets-src/generated/homes/shingle_nrm.png" }, "size": [4.576, 1.144], "res": { "col": 4096, "nrm": 4096 }, "rough": 0.93, "normal": 1 },
+  "homes_shingle_grey": { "maps": { "col": "assets-src/generated/homes/shingle_grey.jpg", "nrm": "assets-src/generated/homes/shingle_nrm.png" }, "size": [4.576, 1.144], "res": { "col": 4096, "nrm": 4096 }, "rough": 0.93, "normal": 1 },
+  "homes_shingle_char_far": { "maps": { "col": "assets-src/generated/homes/shingle_char_far.jpg" }, "size": [9.152, 9.152], "res": 1024, "rough": 0.95, "type": "foliage", "translucency": 0 },
+  "homes_shingle_wood_far": { "maps": { "col": "assets-src/generated/homes/shingle_wood_far.jpg" }, "size": [9.152, 9.152], "res": 1024, "rough": 0.95, "type": "foliage", "translucency": 0 },
+  "homes_shingle_grey_far": { "maps": { "col": "assets-src/generated/homes/shingle_grey_far.jpg" }, "size": [9.152, 9.152], "res": 1024, "rough": 0.95, "type": "foliage", "translucency": 0 },
+
+  "homes_brick_red": { "maps": { "col": "assets-src/generated/homes/brick_red.jpg", "nrm": "assets-src/generated/homes/brick_nrm.png", "ao": "assets-src/generated/homes/brick_ao.png" }, "size": [4.8768, 1.2192], "res": { "col": 4096, "nrm": 4096, "orm": 1024 }, "rough": 0.91, "normal": 1 },
+  "homes_brick_tan": { "maps": { "col": "assets-src/generated/homes/brick_tan.jpg", "nrm": "assets-src/generated/homes/brick_nrm.png", "ao": "assets-src/generated/homes/brick_ao.png" }, "size": [4.8768, 1.2192], "res": { "col": 4096, "nrm": 4096, "orm": 1024 }, "rough": 0.91, "normal": 1 },
+  "homes_brick_white": { "maps": { "col": "assets-src/generated/homes/brick_white.jpg", "nrm": "assets-src/generated/homes/brick_nrm.png", "ao": "assets-src/generated/homes/brick_ao.png" }, "size": [4.8768, 1.2192], "res": { "col": 4096, "nrm": 4096, "orm": 1024 }, "rough": 0.72, "normal": 0.75 },
+  "homes_brick_red_far": { "maps": { "col": "assets-src/generated/homes/brick_red.jpg" }, "size": [4.8768, 1.2192], "res": 1024, "rough": 0.9, "type": "foliage", "translucency": 0 },
+  "homes_brick_tan_far": { "maps": { "col": "assets-src/generated/homes/brick_tan.jpg" }, "size": [4.8768, 1.2192], "res": 1024, "rough": 0.9, "type": "foliage", "translucency": 0 },
+  "homes_brick_white_far": { "maps": { "col": "assets-src/generated/homes/brick_white.jpg" }, "size": [4.8768, 1.2192], "res": 1024, "rough": 0.9, "type": "foliage", "translucency": 0 },
+
+  "homes_cedar": { "maps": { "col": "assets-src/generated/homes/cedar_col.jpg", "rough": "assets-src/generated/homes/cedar_rough.png", "nrm": "assets-src/generated/homes/cedar_nrm.png" }, "size": [1.96, 1.96], "res": { "col": 4096, "nrm": 2048, "orm": 1024 }, "normal": 0.9 },
+  "homes_grime": { "type": "decal", "maps": { "col": "assets-src/generated/homes/grime.png" }, "size": [1, 1], "res": 1024, "rough": 0.93 },
+
+  "homes_stone_grey": { "extends": "ext_ledge_grey" },
+  "homes_stone_tan": { "extends": "ext_ledge_tan" },
+  "homes_stone_dark": { "extends": "ext_ledge_grey", "tint": [0.66, 0.67, 0.70] },
+
+  "homes_glass": { "extends": "glass_thin" },
+  "homes_glow": { "type": "emissive", "color": [0.40, 0.36, 0.31], "emissive": [1, 0.72, 0.44], "strength": 1.6, "rough": 0.9 },
+
+  "homes_conc": { "extends": "site_conc" },
+  "homes_conc_b": { "extends": "site_conc", "tint": [0.95, 0.945, 0.935] },
+  "homes_conc_c": { "extends": "site_conc", "tint": [0.90, 0.895, 0.885] },
+
+  "homes_lap_white": { "extends": "ext_lap", "tint": [1.022, 1.021, 1.018] },
+  "homes_lap_white_warm": { "extends": "ext_lap", "tint": [1.005, 0.989, 0.958] },
+  "homes_lap_cream": { "extends": "ext_lap", "tint": [0.991, 0.947, 0.854] },
+  "homes_lap_blue_slate": { "extends": "ext_lap", "tint": [0.523, 0.611, 0.686] },
+  "homes_lap_blue_light": { "extends": "ext_lap", "tint": [0.716, 0.799, 0.865] },
+  "homes_lap_sage": { "extends": "ext_lap", "tint": [0.676, 0.719, 0.628] },
+  "homes_lap_olive": { "extends": "ext_lap", "tint": [0.500, 0.514, 0.425] },
+  "homes_lap_yellow": { "extends": "ext_lap", "tint": [1.016, 0.947, 0.761] },
+  "homes_lap_greige": { "extends": "ext_lap", "tint": [0.789, 0.753, 0.703] },
+  "homes_lap_taupe": { "extends": "ext_lap", "tint": [0.619, 0.577, 0.530] },
+  "homes_lap_grey": { "extends": "ext_lap", "tint": [0.676, 0.690, 0.703] },
+  "homes_lap_charcoal": { "extends": "ext_lap", "tint": [0.308, 0.321, 0.339] },
+  "homes_lap_navy": { "extends": "ext_lap", "tint": [0.262, 0.317, 0.414] },
+  "homes_lap_tan": { "extends": "ext_lap", "tint": [0.852, 0.770, 0.639] },
+  "homes_lap_barn_red": { "extends": "ext_lap", "tint": [0.517, 0.218, 0.188] }
+}

@@ -1,0 +1,8 @@
+{
+  "note": "clash_up (reader), 26 Dec 23:10, for the assembly of 22:46 to 23:06: everything older stands in the layouts now (cook/lanes/E/clash_up.layout.md). Coin and hair tie are parts of assets and stay here.",
+  "moves": {
+    "in_gc2_7/coin_5": {"by":[0,0,-0.0031]},
+    "in_gc1_5/hair_tie_0": {"by":[0,0.004,-0.0025]}
+  },
+  "hide": []
+}

@@ -1,0 +1,4 @@
+{
+  "_about": "Part drawers (cook/lanes/D/drawers.md). ins_atlas holds every print, cloth pattern and tint of blender/assets/small/inside_*.py in one picture (assets-src/generated/d_drawers/make.mjs, cells in atlas.json), so the contents of all drawers of a room are few draw calls. UV 0-1 on the whole sheet. blender/assets/small/inside_parts.py puts parts on their cells.",
+  "ins_atlas": { "color": [0.7, 0.68, 0.64], "maps": { "col": "assets-src/generated/d_drawers/col.png", "nrm": "assets-src/generated/d_drawers/nrm.png", "rough": "assets-src/generated/d_drawers/rough.png", "metal": "assets-src/generated/d_drawers/metal.png" }, "size": [1, 1], "res": { "col": 2048, "nrm": 2048, "orm": 1024 }, "rough": [0.0, 1.0], "normal": 1.0 }
+}

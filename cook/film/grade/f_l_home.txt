@@ -1,0 +1,1 @@
+format=gbrp10le,lutrgb=r='maxval*pow(val/maxval\,0.893)':g='maxval*pow(val/maxval\,0.893)':b='maxval*pow(val/maxval\,0.893)'

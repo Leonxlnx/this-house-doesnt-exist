@@ -1,0 +1,27 @@
+{
+  "_about": "Lane A, windows, doors and garage door (blender/shell/openings.py, hardware.py). Everything else those files use comes from base.json.",
+
+  "op_clad_black": { "color": [0.191, 0.191, 0.195], "rough": 0.46 },
+  "op_hw_black": { "color": [0.191, 0.191, 0.192], "rough": 0.4 },
+  "op_brass": { "extends": "metal_brass_aged", "color": [0.78, 0.67, 0.47] },
+  "op_door_oak": { "maps": {"col": "assets-src/polyhaven/oak_veneer_01/col.jpg", "nrm": "assets-src/polyhaven/oak_veneer_01/nrm.jpg", "rough": "assets-src/polyhaven/oak_veneer_01/rough.jpg"}, "size": [1.2, 1.2], "tint": [0.73, 0.735, 0.8], "rough": [0.34, 0.52], "normal": 0.6, "clearcoat": 0.12, "clearcoatRough": 0.28 },
+  "op_jamb_liner": { "color": [0.83, 0.825, 0.80], "rough": 0.48 },
+  "op_spacer": { "color": [0.40, 0.40, 0.41], "rough": 0.50 },
+  "op_seal": { "extends": "rubber_black" },
+  "op_pile": { "color": [0.44, 0.44, 0.435], "rough": 0.96 },
+  "op_dark": { "color": [0.11, 0.11, 0.11], "rough": 0.75 },
+  "op_threshold": { "color": [0.36, 0.325, 0.285], "rough": 0.40, "metal": 1 },
+  "op_galv": { "color": [0.74, 0.745, 0.75], "rough": 0.42, "metal": 1 },
+  "op_stainless": { "extends": "stainless_brushed" },
+  "op_track_worn": { "color": [0.84, 0.838, 0.825], "rough": 0.20, "metal": 1 },
+  "op_spring": { "maps": { "nrm": "assets-src/generated/openings/coil_nrm.png" }, "size": [0.0256, 0.0256], "color": [0.27, 0.265, 0.26], "rough": 0.42, "metal": 1, "normal": 1.0 },
+  "op_garage_paint": { "color": [0.885, 0.88, 0.865], "rough": 0.46 },
+  "op_garage_back": { "color": [0.86, 0.86, 0.85], "rough": 0.55 },
+  "op_nylon": { "color": [0.86, 0.855, 0.83], "rough": 0.50 },
+  "op_red": { "color": [0.70, 0.13, 0.11], "rough": 0.50 },
+  "op_label": { "color": [0.90, 0.62, 0.16], "rough": 0.60 },
+  "op_lens_black": { "color": [0.08, 0.08, 0.085], "rough": 0.06 },
+  "op_led_white": { "type": "emissive", "color": [0.85, 0.88, 0.90], "emissive": [0.80, 0.90, 1.0], "strength": 0.6, "rough": 0.40 },
+  "op_opener_lens": { "extends": "light_lens" },
+  "op_screen": { "type": "decal", "alpha": true, "maps": { "col": "assets-src/generated/openings/screen_mesh.png" }, "size": [0.0224, 0.0224], "rough": 0.65 }
+}

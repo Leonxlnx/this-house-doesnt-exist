@@ -1,0 +1,52 @@
+// Faucet, spray head, sink, disposal, soap, with the real effects. node app/test/kitchen.sink.test.mjs [part of a name]
+import { THREE, kitchen, suite } from './kitchen.kit.mjs';
+import faucet, { flowAt } from '../src/behaviors/faucet.js';
+import sink_basin from '../src/behaviors/sink_basin.js';
+import disposal_switch from '../src/behaviors/disposal_switch.js';
+import soap_pump from '../src/behaviors/soap_pump.js';
+
+const { test, ok, near, say, run } = suite(); const press = (k, n, s = 0.12) => { k.hands.press(n, s); k.seconds(s + 0.15); }; const ALL = { faucet, sink_basin, disposal_switch, soap_pump };
+/** Counter top at 0.92, sink floor at 0.69, faucet behind it with the outlet over the sink. */
+function sink(k) {
+  const P = {}, Z = -1.0; k.solid('counter_l', [0.6, 0.92, 0.6], [-0.7, 0.46, Z], 'stone'); k.solid('counter_r', [0.6, 0.92, 0.6], [0.7, 0.46, Z], 'stone'); k.solid('counter_b', [0.8, 0.92, 0.1], [0, 0.46, Z - 0.25], 'stone');
+  const root = (P.sink = k.node('kitchen_sink', [0, 0, Z], k.scene, { behavior: 'sink_basin', id: 'kitchen_sink', name: 'sink' })); k.box('col_floor', [0.8, 0.04, 0.5], [0, 0.67, 0.05], root); k.box('col_front', [0.8, 0.26, 0.03], [0, 0.79, 0.285], root); for (const s of [-1, 1]) k.box('col_s', [0.03, 0.26, 0.5], [s * 0.4, 0.79, 0.05], root);
+  P.basin = k.part(root, 'basin', [0, 0.6912, -0.05], { fx: 'basin', shape: [0.76, 0.42], max: 0.19, offset: [0, -0.08], basin: { type: 'rect', size: [0.77, 0.43], depth: 0.226, corner: 0.034, taper: 0.985, center: [0, -0.08] } }); P.stopper = k.part(root, 'stopper', [0, 0.692, -0.05], { joint: 'slide', axis: 'z', min: 0, max: 0.012, name: 'sink strainer', feel: 'lid' }, [0.078, 0.004, 0.078]);
+  const F = (P.faucet = k.node('kitchen_faucet', [0, 0.92, Z - 0.22], k.scene, { behavior: 'faucet', kind: 'kitchen', id: 'kitchen_faucet' })); k.box('col_body', [0.05, 0.12, 0.05], [0, 0.06, 0], F);
+  P.temp = k.part(F, 'lever_temp', [0.037, 0.076, 0], { joint: 'rotary', axis: 'x', min: -45, max: 45, name: 'water temperature', feel: 'faucet_lever' }, [0.022, 0.032, 0.032], [0.011, 0, 0]); P.lever = k.part(P.temp, 'lever', [0.011, 0, 0], { joint: 'rotary', axis: 'y', min: 0, max: 28, name: 'faucet', feel: 'faucet_lever' }, [0.014, 0.085, 0.014], [0, 0.061, 0]);
+  P.spout = k.part(F, 'spout', [0, 0.119, 0], { joint: 'rotary', axis: 'z', min: -70, max: 70, name: 'spout', feel: 'knob' }, [0.027, 0.18, 0.027], [0, 0.09, 0]); k.box('col_arc', [0.027, 0.027, 0.225], [0, 0.18, 0.1125], P.spout); k.box('col_head', [0.036, 0.11, 0.036], [0, 0.112, 0.225], P.spout);
+  P.head = k.part(P.spout, 'spray_head', [0, 0.167, 0.225], { name: 'spray head', pull: 0.38, hose: { r: 0.0065, mat: 'surfaces_braid' } }); k.box('shell', [0.03, 0.108, 0.03], [0, -0.054, 0], P.head); P.spray = k.part(P.head, 'btn_spray', [0, -0.052, 0.0172], { joint: 'press', axis: 'y', depth: 0.0014, name: 'spray', feel: 'button' }, [0.0125, 0.033, 0.005]); P.outlet = k.part(P.head, 'outlet', [0, -0.1088, 0], { fx: 'water_outlet', radius: 0.008 });
+  const W = k.node('disposal_switch', [0.25, 0.92, Z - 0.22], k.scene, { behavior: 'disposal_switch', target: 'kitchen_sink' }); P.sw = k.part(W, 'switch', [0, 0.007, 0], { joint: 'press', axis: '-z', depth: 0.0035, name: 'garbage disposal', feel: 'button' }, [0.024, 0.01, 0.024]);
+  const S = k.node('kitchen_soap', [-0.2, 0.92, Z - 0.20], k.scene, { behavior: 'soap_pump' }); P.pump = k.part(S, 'pump', [0, 0.08, 0], { joint: 'press', axis: '-z', depth: 0.013, name: 'soap', feel: 'button' }, [0.03, 0.024, 0.03], [0, 0.026, 0]); k.part(P.pump, 'outlet', [0, 0.0108, 0.1059], { fx: 'soap_outlet', radius: 0.0025 }); return P;
+}
+const wet = async (more, fx = 'real') => { const k = await kitchen(ALL, { fx }), P = sink(k); more?.(k, P); k.build(); k.seconds(0.6); return [k, P, k.one('faucet'), k.one('sink_basin')]; };
+const lever = (k, P, deg) => { k.joint(P.lever).set(deg); k.frames(2); };
+
+test('flow curve', () => { ok(flowAt(0) === 0 && flowAt(0.04) === 0 && flowAt(0.1) > 0.05, 'dead zone'); near(flowAt(1), 1, 1e-6, 'full'); });
+test('a click lets water run into the open drain, a second click stops it', async () => {
+  const [k, P, f, s] = await wet(); ok(s.open, 'the drain should be open at the start'); ok(f.prompt({ part: 'lever', joint: k.joint(P.lever) }) === 'Turn on water', 'prompt'); k.use(P.lever); k.seconds(3); ok(f.flow > 0.05 && f.flow < 0.115, `flow ${f.flow}`); ok(f.tap.running, 'no stream'); near(f.tap.target.point.y, 0.692, 0.03, 'ends in the sink'); k.seconds(10); ok(s.litres < 0.6, `collects ${s.litres}`); k.use(P.lever); k.seconds(2); ok(f.flow === 0, 'off'); k.clean();
+});
+test('a tap that was not closed firmly: the click pushes it home', async () => {
+  const [k, P, f] = await wet(), j = k.joint(P.lever); lever(k, P, 28 * 0.025); ok(j.turned > 0.006 && j.turned < 0.05, `lever at ${j.turned}`); ok(f.prompt({ part: 'lever', joint: j }) === 'Close tap firmly', 'prompt'); k.use(P.lever); k.seconds(1.5); ok(j.turned < 0.006 && f.flow === 0, `still loose ${j.turned}`); ok(f.prompt({ part: 'lever', joint: j }) === 'Turn on water', 'prompt after'); k.use(P.lever); k.seconds(2); ok(f.flow > 0.05, 'opens again'); k.clean();
+});
+test('strainer down: fills at the right speed, runs over onto the floor, drains', async () => {
+  const [k, P, f, s] = await wet(); k.use(P.stopper); k.seconds(1); ok(!s.open && k.joint(P.stopper).value < 0.002, `plug ${k.joint(P.stopper).value}`); lever(k, P, 28); const l = s.litres; k.seconds(10); near(s.litres - l, 1.14, 0.1, 'litres in 10 s'); const max = s.basin.max; say('sink holds', max.toFixed(0), 'l'); ok(max > 45 && max < 70, `${max} litres`); s.basin.litres = max - 0.1; k.seconds(6); ok(k.fx.puddles.list.length > 0, 'nothing on the floor'); near(k.fx.puddles.list.at(-1).y ?? k.fx.puddles.list.at(-1).position?.y ?? 0, 0, 0.05, 'puddle height');
+  lever(k, P, 0); s.basin.litres = 8; k.use(P.stopper); k.seconds(1); ok(s.open, 'open'); let t = 0; while (s.litres > 0.05 && t < 80) { k.seconds(1); t++; } say('8 litres in', t, 's'); ok(t > 6 && t < 60, `${t}`); k.clean();
+});
+test('hot water arrives late and steams', async () => {
+  const [k, P, f] = await wet(); k.joint(P.temp).set(45); lever(k, P, 28); k.seconds(1.5); ok(f.warmth < 25, `at once ${f.warmth}`); k.seconds(9); ok(f.warmth > 49, `hot ${f.warmth}`); ok(f.tap.hot > 0.3, 'steam'); k.joint(P.temp).set(-45); k.seconds(4); ok(f.warmth < 18, `cold ${f.warmth}`); k.clean();
+});
+test('spray: rocker, and back to a stream when it was closed', async () => { const [k, P, f] = await wet(); lever(k, P, 28); k.seconds(1); press(k, P.spray); k.seconds(1); ok(f.rose?.level > 0.9 && f.tap.flow === 0, 'spray'); lever(k, P, 0); k.seconds(1); ok(f.rose.level === 0 && !f.spray, 'off'); lever(k, P, 28); k.seconds(1); ok(f.tap.flow > 0.1 && f.rose.level === 0, 'stream again'); k.clean(); });
+test('spray head: pulled out by hand, returns; with a click it follows the view', async () => {
+  const [k, P, f, s] = await wet(), dock = P.head.position.clone(), w = () => P.head.getWorldPosition(new THREE.Vector3()), h0 = w(); k.stand(0, 0.05, [h0.x, h0.y - 0.008, h0.z]); ok(k.hands.prompt === 'Pull out spray head', `${k.hands.prompt} ${k.hands.aim.target?.part}`); k.down('Mouse0'); k.frames(45, () => ({ dx: 6, dy: 5 })); say('pulled', (w().distanceTo(h0) * 100).toFixed(0), 'cm'); ok(w().distanceTo(h0) > 0.1 && w().distanceTo(h0) < 0.385, `out ${w().distanceTo(h0)}`); ok(f.hose.mesh.visible, 'hose'); const g = f.hose.geometry; ok(Number.isFinite(g.attributes.position.array[100]), 'hose points'); k.up('Mouse0'); k.seconds(1); ok(!f.out && P.head.position.distanceTo(dock) < 1e-6 && !f.hose.mesh.visible, 'not back');
+  lever(k, P, 28); k.stand(0, 0.05, [h0.x, h0.y - 0.008, h0.z]); k.click(); ok(f.out?.mode === 'free', `click ${f.out?.mode}`); k.look([0.2, 0.7, -0.85]); k.seconds(1); const p = w(); say('over', p.toArray().map((x) => x.toFixed(2)).join(' ')); ok(Math.abs(p.x - 0.2) < 0.08, 'does not follow'); ok(f.rose?.level > 0.5, 'sprays'); const o = P.outlet.getWorldPosition(new THREE.Vector3()); ok(o.y < p.y - 0.09, 'upside down'); k.stand(0, 0.05, [h0.x, h0.y + 0.07, h0.z - 0.1]); ok(k.hands.prompt === 'Put back spray head', k.hands.prompt); k.click('KeyE'); k.seconds(1); ok(!f.out && P.head.position.distanceTo(dock) < 1e-6, 'docked'); k.clean();
+});
+test('things float, soap foams, the grinder takes scraps', async () => {
+  let duck, scrap; const [k, P, f, s] = await wet((k) => { duck = k.prop('duck', [0.08, 0.07, 0.08], [0.2, 0.70, -0.92], { mat: 'plastic', mass: 0.05 }); scrap = k.prop('scrap', [0.03, 0.01, 0.03], [0.015, 0.70, -1.045], { mat: 'food', mass: 0.01 }); });
+  k.use(P.stopper); k.seconds(0.5); s.basin.level = 25 / s.basin.max; k.seconds(4); const y = duck.position.y; say('duck', y.toFixed(3), 'water', s.basin.surfaceY.toFixed(3)); ok(y > 0.73 && y < s.basin.surfaceY + 0.02, 'does not float'); press(k, P.pump); k.seconds(1); ok(s.basin.soap > 0.2, `soap ${s.basin.soap}`);
+  s.basin.level = 0; k.seconds(0.5); scrap.parent && k.phys.place(scrap, { x: 0.015, y: 0.70, z: -1.045 }); press(k, P.sw); ok(s.grinding > 20, 'grinder'); k.use(P.stopper); k.seconds(1.5); ok(!scrap.parent, 'scrap is still there'); ok(duck.parent, 'duck is gone'); press(k, P.sw); ok(s.grinding <= 0, 'off'); k.clean();
+});
+test('bath faucet with two handles', async () => {
+  const k = await kitchen(ALL, { fx: 'real' }), F = k.node('bath', [0, 0.9, -1], k.scene, { behavior: 'faucet', kind: 'bath' }), H = (n, x) => k.part(F, n, [x, 0.03, 0], { joint: 'rotary', axis: 'z', min: 0, max: 90, name: n, feel: 'faucet_lever' }, [0.02, 0.03, 0.06]), hot = H('handle_hot', -0.1), cold = H('handle_cold', 0.1); k.part(F, 'outlet', [0, 0.1, 0.12], { fx: 'water_outlet', radius: 0.006 }); k.build(); k.frames(5); const f = k.one('faucet'); k.joint(hot).set(90); k.seconds(14); near(f.mix, 1, 0.001, 'mix'); ok(f.flow > 0.03 && f.warmth > 48, `${f.flow} ${f.warmth}`); k.joint(cold).set(90); k.seconds(4); near(f.warmth, 33.5, 3, 'mixed'); near(f.flow, 0.076, 0.002, 'full'); k.clean();
+});
+test('nothing breaks without effects and parts', async () => { const [k, P] = await wet(null, false); k.use(P.lever); k.seconds(1); press(k, P.sw); press(k, P.pump); k.use(P.stopper); k.seconds(1); k.clean(); const m = await kitchen(ALL, { fx: false }); for (const n of ['faucet', 'sink_basin', 'disposal_switch', 'soap_pump']) m.node(n, [0, 0, 0], m.scene, { behavior: n }); m.build(); m.seconds(1); m.clean(); });
+run();

@@ -1,0 +1,17 @@
+{
+  "note": "Level 2 after STYLE.md: counter = one straight stack, the jar, the iron; no jugs and boxes on it (they stand behind the doors above), no socks, no notes; two dry shirts at the rail; floor = food bin of the dog, waste basket, one laundry basket, broom.",
+  "things": {
+    "in_lda_0": 0, "in_lda_1": 0, "in_lda_2": 0, "in_lda_3": 0, "in_lda_4": 0, "in_lda_6": 0, "in_lda_12": 0, "in_lda_15": 0,
+    "ld_iron": 1, "ld_jar": 1, "ld_fold1": 1, "ld_fold2": 1, "ld_dry1": 1, "sm_laundry_broom": 1,
+    "ld_fold3": 2, "ld_fold4": 2, "ld_dry2": 2, "sm_laundry_basket": 2,
+    "ld_soft": 3, "sm_laundry_pegs": 3, "ld_sheets": 3, "sm_life_laundry_hanger_3": 3, "sm_life_laundry_jersey": 3, "sm_laundry_flat_mop": 3, "ld_fold5": 3, "ld_fold6": 3, "ld_stain": 3, "ld_pods": 3, "sm_life_laundry_roller": 3, "sm_life_laundry_brush": 3, "sm_life_laundry_gloves": 3, "sm_life_laundry_bowl": 3, "sm_life_laundry_b_button": 3, "sm_life_laundry_b_penny": 3, "sm_life_laundry_b_quarter": 3, "sm_life_laundry_b_stone": 3, "sm_life_laundry_tee_1": 3, "sm_life_laundry_tee_2": 3, "sm_life_laundry_tee_3": 3, "ld_note": 3, "sm_life_laundry_ball": 3, "ld_dry3": 3, "sm_life_laundry_hanger_1": 3, "sm_life_laundry_hanger_2": 3, "sm_life_laundry_swim": 3, "sm_life_laundry_camp": 3, "sm_laundry_lint_note": 3, "sm_life_laundry_whites": 3, "sm_laundry_bucket": 3, "sm_laundry_brush": 3, "sm_laundry_bag": 3, "in_ldb_2": 3, "in_ldb_4": 3, "in_ldc_3": 3, "in_ldc_6": 3, "in_ldc_9": 3, "in_lds_1": 3, "in_lds_8": 3, "in_ldd_4": 3, "in_ldd_6": 3, "in_le1_3": 3, "in_le2_4": 3, "in_le3_0": 3, "in_le3_1": 3, "in_le3_4": 3, "in_le4_2": 3, "in_le4_4": 3, "in_le5_2": 3, "in_le5_3": 3, "in_le6_1": 3, "in_le6_2": 3, "in_le7_2": 3, "ld_jug": 3, "sm_life_laundry_line": 3, "sm_laundry_freshener": 3,
+    "sm_life_laundry_rag": 4, "sm_life_laundry_peg_c": 4, "sm_laundry_pawn": 4, "sm_laundry_peg": 4, "sm_laundry_peg_2": 4, "sm_life_laundry_balm": 4, "sm_life_laundry_bracelet": 4, "sm_life_laundry_ticket": 4, "sm_laundry_tee": 4, "sm_life_laundry_kid_sock": 4, "sm_laundry_rag": 4, "sm_life_laundry_peg_1": 4, "in_lda_11": 4, "in_lda_18": 4, "in_lda_19": 4, "in_lda_20": 4, "in_lda_21": 4, "in_lda_22": 4, "in_lda_23": 4, "in_ldb_6": 4, "in_ldc_7": 4, "in_ldc_8": 4, "in_lds_10": 4, "in_le6_5": 4, "traces_f1_laundry": 4,
+    "sm_life_laundry_button_1": 5, "sm_life_laundry_thread_1": 5, "sm_life_laundry_lint_c": 5, "sm_life_laundry_penny": 5, "sm_life_laundry_wrapper": 5, "sm_life_laundry_seed": 5, "sm_laundry_receipt_ball": 5, "sm_life_laundry_lint_d": 5, "sm_life_laundry_receipt": 5, "sm_laundry_lint_1": 5, "sm_laundry_lint_2": 5, "sm_life_laundry_lint_1": 5, "sm_life_laundry_lint_2": 5, "sm_life_laundry_button_2": 5, "sm_life_laundry_thread_2": 5, "sm_life_laundry_dime": 5
+  },
+  "groups": {
+    "sm_life_laundry_b_brick/*": 3, "in_lda_*": 3, "in_le4_3/*": 3,
+    "ld_sock*": 4, "sm_laundry_brick/*": 4, "sm_life_laundry_sock_d/*": 4, "sm_laundry_sock_1/*": 4,
+    "sm_life_laundry_tie_*": 5, "sm_life_laundry_coins/*": 5
+  },
+  "rest": 0
+}

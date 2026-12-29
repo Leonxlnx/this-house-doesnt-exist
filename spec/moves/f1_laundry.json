@@ -1,0 +1,12 @@
+{
+  "note": "detail_kitchen (reader), 28 Dec 02:05: scoop with new numbers, the bin stands somewhere else since the assembly of 01:33 and the old entry did nothing any more. detail_kitchen, 28 Dec 00:07: food_bin taken out, it is in the layout for the assembly of 28 Dec 00:30. clash_service, 27 Dec 02:25, for the assembly of 22:05. Step stool down to the floor, scoop out of the pet food, bin 19 cm out of the way of the lowest drawer (this one is in cook/lanes/E/clash_service.layout.md; take it out here once the layout has it). The three small things in the bowl on the dryer are only there at untidiness 3 to 5. makes_sense, 27 Dec 16:55: the bin 5 cm from the wall, its lid opened 37 mm into it (in the layout since 13:15).",
+  "moves": {
+    "sm_laundry_steps": {"by":[0,0,-0.0044]},
+    "food_bin/scoop": {"by":[-0.0015,-0.0017,0.005]},
+    "sm_laundry_bin": {"by":[0,0.19,0]},
+    "sm_life_laundry_b_brick/brick_0": {"by":[0,0,-0.0045]},
+    "sm_life_laundry_b_stone": {"by":[0,0,-0.0037]},
+    "sm_life_laundry_b_button": {"by":[0,0,-0.0045]}
+  },
+  "hide": []
+}

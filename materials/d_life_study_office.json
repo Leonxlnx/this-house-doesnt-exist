@@ -1,0 +1,6 @@
+{
+  "_about": "Part life_study_office (cook/lanes/D/life_study_office.md). ls_sheet = all new prints of study and office (bridge plans, sketches, notes, practice table, lesson pad, tax receipt, record and song book covers) and their plain parts in ONE picture: assets-src/generated/d_life_study_office/make.mjs, cells in atlas.json there (0..1, y down). UV 0-1 on the whole sheet, used by blender/assets/small/ls_*.py. ls_sheet2 = the second picture (make2.mjs, atlas2.json): county map, circle of fifths, recital card, note cards, licence. Own drawing, CC0.",
+  "ls_sheet": { "maps": { "col": "assets-src/generated/d_life_study_office/col.png", "rough": "assets-src/generated/d_life_study_office/rough.png" }, "size": [1, 1], "res": { "col": 2048, "orm": 1024 }, "color": [0.78, 0.74, 0.64], "rough": [0.0, 1.0] },
+  "ls_sheet2": { "maps": { "col": "assets-src/generated/d_life_study_office/col2.png", "rough": "assets-src/generated/d_life_study_office/rough2.png" }, "size": [1, 1], "res": { "col": 2048, "orm": 1024 }, "color": [0.82, 0.79, 0.70], "rough": [0.0, 1.0] },
+  "ls_blued": { "color": [0.135, 0.142, 0.165], "metal": 1, "rough": 0.36 }
+}

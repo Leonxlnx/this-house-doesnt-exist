@@ -1,0 +1,10 @@
+# byte for byte as it is: the app recognises its files by their size
+* -text
+*.ktx2 binary
+*.bin binary
+*.gz binary
+*.hdr binary
+*.wasm binary
+*.ogg binary
+*.npz binary
+*.f32 binary

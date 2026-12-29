@@ -1,0 +1,22 @@
+{
+  "about": "What lies on the dining table from untidiness 3 on (spec/tidy); at the standard 2 the table is empty. Everything else of the old list (chairs pushed about, floor, bags, food) went on 26 Dec with cook/lanes/E/STYLE.md; it is in cook/snapshots/dress_ground. Placed by small.py.",
+  "moves": [],
+  "groups": [
+    { "why": "Window end, north-east: Theo wrote \"My week\" after the bridge and went out in the middle of a sentence. His chair stands away and turned.", "items": [
+      {"id": "kd_maths", "asset": "small/sheet", "params": {"n": 5}, "seed": 1, "at": [8.035, 9.56, 0.7505], "rot": 76},
+      {"id": "kd_week", "asset": "small/kd_paper", "params": {"kind": "week"}, "seed": 1, "at": [8.06, 9.3, 0.7497], "rot": 97},
+      {"id": "kd_pencil_theo", "asset": "small/pen", "params": {"kind": "pencil", "n": 3}, "seed": 1, "at": [8.1048, 9.3352, 0.7522], "rot": [-15.93, 0.08, 41]},
+      {"id": "kd_eraser", "asset": "small/stationery", "params": {"kind": "eraser"}, "seed": 1, "at": [8.155, 9.115, 0.7505], "rot": 63},
+      {"id": "kd_crayon_box", "asset": "small/toys", "params": {"kind": "crayon_box"}, "seed": 1, "at": [7.965, 8.96, 0.75], "rot": 208},
+      {"id": "kd_crayons", "asset": "small/toys", "params": {"kind": "crayons", "n": 4}, "seed": 2, "at": [8.095, 8.93, 0.75], "rot": 20}
+    ] },
+    { "why": "West side: Jess plans the block party. The glasses are always where she got up last.", "items": [
+      {"id": "kd_party_letter", "asset": "small/sheet", "params": {"n": 0}, "seed": 2, "at": [7.365, 8.6, 0.7505], "rot": -88},
+      {"id": "kd_party_list", "asset": "small/note", "params": {"kind": "grocery", "n": 1}, "seed": 1, "at": [7.345, 8.385, 0.7505], "rot": -71},
+      {"id": "kd_pen_jess", "asset": "small/pen", "params": {"kind": "click", "n": 1}, "seed": 1, "at": [7.4021, 8.262, 0.75], "rot": [16.03, 0.01, -11]},
+      {"id": "kd_reading_glasses", "asset": "small/glasses", "params": {"kind": "reading", "n": 0, "state": "folded"}, "seed": 1, "at": [7.33, 8.8, 0.7505], "rot": -14},
+      {"id": "kd_coasters", "asset": "small/coasters", "params": {"kind": "cork", "n": 3}, "seed": 2, "at": [7.44, 9.08, 0.75], "rot": -20},
+      {"id": "kd_cards", "asset": "small/games", "params": {"kind": "cards"}, "seed": 1, "at": [7.375, 9.3, 0.75], "rot": 8}
+    ] }
+  ]
+}

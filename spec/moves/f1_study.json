@@ -1,0 +1,20 @@
+{
+  "note": "makes_sense, 28 Dec 02:05: the armchair 35 mm away from the bookcase, two of its cabinet doors ran 25 mm into the chair (layout: cy - 0.035). clash_ground, second reader, 27 Dec, for the study assembled at 04:57. From untidiness 3 on: sm_study_songs_4, ls_pencil_piano; the rest untidiness 2. Hidden (untidiness 3 and more): sm_study_paper_1 to _3, a stack that hangs 11 cm in the air since the other papers are gone; in_l0a_5, a calculator inside the letters of a drawer. Copy of before: cook/snapshots/clash_ground/reader2_0448.",
+  "moves": {
+    "armchair_study": { "by": [0, -0.035, 0] },
+    "ls_throw": { "by": [0, -0.035, 0] },
+    "ls_novel": { "by": [0, -0.035, 0] },
+    "sm_study_papers": { "by": [0, 0, -0.0034] },
+    "in_l1a_1": { "by": [0, 0, 0.001], "alone": true },
+    "in_l1a_2": { "by": [0, 0, 0.0022], "alone": true },
+    "in_l1a_3": { "by": [0, 0, 0.0022], "alone": true },
+    "study_photo_1": { "by": [0, 0, -0.0015] },
+    "study_photo_2": { "by": [0, 0, -0.0015] },
+    "study_photo_3": { "by": [0, 0, -0.0015] },
+    "piano_photo": { "by": [0, 0, -0.0015] },
+    "oak_photo": { "by": [0, 0, -0.0015] },
+    "sm_study_songs_4": { "by": [0, 0, -0.0036] },
+    "study_plant": { "by": [-0.0145, 0, 0] }
+  },
+  "hide": ["sm_study_paper_1", "sm_study_paper_2", "sm_study_paper_3", "in_l0a_5"]
+}

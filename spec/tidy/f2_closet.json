@@ -1,0 +1,19 @@
+{
+  "note": "Walk-in closet. Everything that hangs, lies folded or stands in the shelves is the room itself (0). At 2: free floor with the ottoman, one folded sweater on it, suitcase and hamper at the wall; dresser top with jewelry box, watch, tray with perfume and ring dish, tissues. At 3 gift and store bag, brush, belt and necklace on the top; at 4 things on the floor and the heap to be ironed; at 5 coins, threads, lint.",
+  "things": {
+    "suitcase": 0, "hamper": 0, "tote_a": 0, "straw_hat": 0, "tray_closet": 0,
+    "tissues_closet": 1, "scarf_a": 1, "scarf_b": 1,
+    "watch_closet": 2,
+    "sm_lb_closet_box_jess": 3, "fold_ottoman": 3, "ring_dish_closet": 3, "belt_top": 3, "sm_lb_closet_gift": 3, "sm_lb_closet_brush": 3, "sm_lb_closet_lint_roller": 3, "sm_lb_closet_necklace": 3, "hang_0_7": 3, "hang_1_5": 3, "hang_1_10": 3, "hang_2_7": 3, "hang_2_8": 3, "hang_4_5": 3, "boots_low_l": 3, "boots_low_r": 3,
+    "tee_dropped": 4, "shoe_031_l": 4, "shoe_031_r": 4, "sm_lb_closet_iron_heap": 4, "sm_lb_closet_tie": 4, "sm_lb_closet_hanger_floor": 4, "sm_lb_closet_flashlight": 4, "sm_lb_closet_receipt": 4, "sm_lb_closet_polish": 4, "sm_lb_closet_studs": 4, "sm_lb_closet_lipstick": 4, "sm_lb_closet_clip": 4, "traces_f2_closet": 4,
+    "sm_lb_closet_button": 5, "sm_lb_closet_thread": 5, "sm_lb_closet_quarter": 5, "sm_lb_closet_penny": 5, "sm_lb_closet_lint": 5, "sm_lb_closet_ball": 5
+  },
+  "groups": {
+    "hat_*": 0, "bin_*": 0, "shoe_box_*": 0, "handbag_*": 0, "jewel_box_closet*": 0,
+    "perfume_closet_*": 1, "sm_lb_closet_case_july*": 1,
+    "sm_lb_closet_store_bag*": 3,
+    "sm_lb_closet_sock/*": 4, "sm_lb_closet_socks*": 4,
+    "sm_lb_closet_hair_tie_1*": 5, "sm_lb_closet_tie_floor*": 5
+  },
+  "rest": 0
+}

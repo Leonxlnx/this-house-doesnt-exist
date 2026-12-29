@@ -1,0 +1,19 @@
+{
+  "note": "detail_living, reader, 28 Dec 01:35, for the dining room assembled at 01:08: everything in the two drawers of the new sideboard hung 5.5 mm over the drawer floor (BOX in blender/assets/fine/g_sideboard.py counts from 33 mm, the floor is at 27.8 mm). What lies on it goes along. When the asset is right (build/t/detail_living/patch_reader.py) these lines do nothing any more and can go. Copy of before: cook/snapshots/detail_living/reader.",
+  "moves": {
+    "in_sbl_0": { "by": [0, 0, -0.0052] },
+    "in_sbl_3": { "by": [0, 0, -0.0052] },
+    "in_sbl_6": { "by": [0, 0, -0.0052] },
+    "in_sbl_7": { "by": [0, 0, -0.0052] },
+    "in_sbl_8": { "by": [0, 0, -0.0052] },
+    "in_sbr_0/coaster_0": { "by": [0, 0, -0.0052] },
+    "in_sbr_1": { "by": [0, 0, -0.0052] },
+    "in_sbr_2": { "by": [0, 0, -0.0052] },
+    "in_sbr_3": { "by": [0, 0, -0.0052] },
+    "in_sbr_4": { "by": [0, 0, -0.0052] },
+    "in_sbr_5": { "by": [0, 0, -0.0052] },
+    "in_sbr_6": { "by": [0, 0, -0.0052] },
+    "in_sbr_7": { "by": [0, 0, -0.0052] }
+  },
+  "hide": []
+}

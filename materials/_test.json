@@ -1,0 +1,7 @@
+{
+  "_test_green": { "color": [0.30, 0.37, 0.31], "rough": 0.42 },
+  "_test_brass": { "color": [0.78, 0.60, 0.34], "rough": 0.28, "metal": 1 },
+  "_test_wood": { "color": [0.78, 0.63, 0.46], "rough": 0.5 },
+  "_test_stone": { "color": [0.90, 0.89, 0.87], "rough": 0.18 },
+  "_test_linen": { "color": [0.82, 0.78, 0.71], "rough": 0.9, "type": "fabric" }
+}

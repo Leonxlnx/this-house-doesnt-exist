@@ -1,0 +1,18 @@
+{
+  "_about": "Cookware and small kitchen things (Lane B, topic cookware, pack blender/assets/kitchenware). cookware_sheet is ONE picture sheet with wood, dry goods, labels, sponges, silicone and plain colours: cook/tools_b/cookware_tex.mjs draws it, blender/assets/kitchenware/cookware_atlas_common.py knows the places (UV 0..1). Bare steel, glass, white enamel and stoneware come from kitchen.json (k_*).",
+
+  "cookware_sheet": { "maps": { "col": "assets-src/generated/b_cookware/sheet_col.png", "nrm": "assets-src/generated/b_cookware/sheet_nrm.png", "rough": "assets-src/generated/b_cookware/sheet_rough.png" }, "size": [1, 1], "res": { "col": 2048, "nrm": 2048, "orm": 1024 }, "rough": [0.0, 1.0], "normal": 0.8 },
+
+  "cookware_iron": { "extends": "cast_iron", "color": [0.150, 0.143, 0.138], "rough": [0.30, 0.56], "normal": 1.3 },
+  "cookware_nonstick": { "color": [0.14, 0.14, 0.14], "maps": { "col": "assets-src/generated/b_cookware/nonstick_col.png", "rough": "assets-src/generated/b_cookware/nonstick_rough.png" }, "size": [0.12, 0.12], "rough": [0.0, 1.0], "clearcoat": 0.15 },
+  "cookware_enamel": { "extends": "enamel_white", "color": [0.520, 0.135, 0.085], "rough": [0.05, 0.30], "normal": 0.30 },
+  "cookware_enamel_teal": { "extends": "enamel_white", "color": [0.165, 0.365, 0.385], "rough": [0.06, 0.32], "normal": 0.30 },
+  "cookware_alu": { "color": [0.76, 0.755, 0.74], "metal": 1, "maps": { "col": "assets-src/generated/b_cookware/alu_col.png", "rough": "assets-src/generated/b_cookware/alu_rough.png" }, "size": [1, 1], "rough": [0.0, 1.0] },
+  "cookware_soap": { "type": "water", "color": [0.42, 0.68, 0.96] },
+
+  "cookware_stripe": { "type": "fabric", "color": [0.86, 0.85, 0.81], "maps": { "col": "assets-src/generated/b_cookware/stripe_col.png", "nrm": "assets-src/generated/b_cookware/stripe_nrm.png" }, "size": [0.48, 0.06], "rough": 0.92, "normal": 0.9, "sheen": 0.12, "res": { "col": 2048, "nrm": 2048 } },
+  "cookware_waffle": { "type": "fabric", "color": [0.84, 0.82, 0.78], "maps": { "col": "assets-src/generated/b_cookware/waffle_col.png", "nrm": "assets-src/generated/b_cookware/waffle_nrm.png" }, "size": [0.072, 0.072], "tint": [0.92, 0.90, 0.85], "rough": 0.94, "normal": 1.0, "sheen": 0.14 },
+  "cookware_check": { "type": "fabric", "color": [0.80, 0.58, 0.53], "maps": { "col": "assets-src/generated/b_cookware/check_col.png", "nrm": "assets-src/generated/b_cookware/check_nrm.png" }, "size": [0.10, 0.10], "rough": 0.92, "normal": 0.9, "sheen": 0.12 },
+  "cookware_quilt": { "type": "fabric", "color": [0.40, 0.46, 0.44], "maps": { "col": "assets-src/generated/b_cookware/quilt_col.png", "nrm": "assets-src/generated/b_cookware/quilt_nrm.png" }, "size": [0.0453, 0.0453], "tint": [0.46, 0.53, 0.50], "rough": 0.93, "normal": 1.0, "sheen": 0.14 },
+  "cookware_paper": { "color": [0.955, 0.952, 0.940], "maps": { "nrm": "assets-src/generated/b_cookware/paper_nrm.png" }, "size": [0.056, 0.056], "rough": 0.96, "normal": 1.0 }
+}

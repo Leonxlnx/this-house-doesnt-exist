@@ -1,0 +1,24 @@
+{
+  "note": "detail_kitchen (reader), 28 Dec 03:08: in_fs1_1 and cw_batter_bowl are back, convex.js has its correction (VERSION 3): both sleep after 8 s and stay standing when their fronts open (three pulls). in_nk1_3 stays hidden for ANOTHER reason: it sleeps now, but tips over by 87 degrees at the first pull of its drawer. clash_service, 27 Dec 07:11, for the assemblies of 26 Dec 21:56 and 27 Dec 04:47 (the same places). Pots off the window post, coffee filters out of the third mug (alone: the mug stays), battery box and notes in the drawers down onto what carries them, one spoon in the crock down, one spatula hidden (too long for the crock). in_nk1_3 (travel mug in the drawer under the coffee corner) is hidden because the physics give it an uneven foot and it tips by 34 degrees: take it out of hide when app/src/physics/convex.js is corrected (build/t/clash_service/r3/convex.js, VERSION 3) and the rooms are packed anew. The same holds for in_fs1_1 (travel mug over the fridge) and cw_batter_bowl (island mixing drawer 2): they rocked for ever and kept 12 to 45 things awake (27 Dec 17:05). pk_pantry_21 (upper one of two soup cans on tray 2 of the pantry) is hidden: it fell 52 cm to the floor when the tray was pulled out. The rolling pin lies along the way of its drawer now (across it rolled out over the front and ended in the drawer below), the two measuring cups have its old place; the tumbler at the back of the upper rack (dw_tumbler_20) is hidden: it fell over at every pull of the rack, also 10 mm and 60 mm further in front (measured 27 Dec 05:50); so are the mug and the glass in its front row (dw_mug_17, dw_tumbler_29: thrown when the rack hits its end stop) and the small plate that wandered over the tines (dw_side_14, 125 mm in three pulls). The entries from tw_sink_dinner on are only seen at untidiness 3 to 5; the last five of hide too: gloves in the soap tray, two boxes in the back of the oven drawer, scissors in the air, a bottle taller than its shelf in the fridge. Pots and filters are in cook/lanes/E/clash_service.layout.md; take them out here once the layout has them.",
+  "moves": {
+    "in_bat_12": {"by": [0, 0, -0.0076]},
+    "in_jnk_11": {"by": [0, 0, -0.0029]},
+    "cw_crock/tool_6": {"by": [0, 0, -0.0042]},
+    "herb_1": {"by": [0, 0.035, 0]},
+    "herb_2": {"by": [0, -0.04, 0]},
+    "coffee_filters": {"by": [0.16, 0, 0], "alone": true},
+    "cw_rolling_pin": {"by": [-0.202, -0.210, 0], "turn": 88.5, "alone": true},
+    "cw_cup_third": {"by": [0.276, 0.218, 0]},
+    "cw_cup_quarter": {"by": [0.270, 0.234, 0]},
+    "tw_sink_dinner": {"by": [0, 0.0001, 0.0041]},
+    "pk_larder_20": {"by": [0.0075, -0.0001, 0]},
+    "in_dog_6": {"by": [-0.0055, 0.0009, -0.0016]},
+    "in_nk2_3": {"by": [0, 0, -0.0083]},
+    "in_jnk_32": {"by": [0, 0, -0.0109]},
+    "in_jnk_27": {"by": [0, 0, -0.0144]},
+    "in_jnk_14": {"by": [0, 0, -0.0043]},
+    "in_jnk_33/hair_tie_0": {"by": [0, 0, -0.003]},
+    "in_jnk_19/die_0": {"by": [0, 0, -0.0036]}
+  },
+  "hide": ["cw_crock/tool_3", "in_nk1_3", "pk_pantry_21", "dw_tumbler_20", "dw_mug_17", "dw_tumbler_29", "dw_side_14", "cw_gloves", "in_ovn_2", "in_ovn_3", "in_wr0_6", "fridge_hot_b"]
+}

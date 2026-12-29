@@ -1,0 +1,19 @@
+{
+  "note": "clash_ground, second reader, 27 Dec, for the living room assembled at 04:34. shelf_photo_1, _2 and die_0: untidiness 2, the rest only from untidiness 3 on; hidden: in_alb_5, a card inside a battery in the closed cupboard (3 and more). Copy of before: cook/snapshots/clash_ground/reader2_0448.",
+  "moves": {
+    "shelf_photo_1": { "by": [0, 0, -0.0015] },
+    "shelf_photo_2": { "by": [0, 0, -0.0015] },
+    "in_wbx_5/die_0": { "by": [0, 0, -0.0072] },
+    "ls_track_3": { "by": [-0.0015, -0.0033, 0] },
+    "ls_corn_t1": { "by": [0.0017, -0.0032, 0.0005] },
+    "ls_corn_1": { "by": [-0.0016, -0.0018, 0.0026] },
+    "ls_pad_white": { "by": [0.012, 0.003, 0.0068] },
+    "ls_pad_black": { "by": [-0.003, -0.001, 0.0046] },
+    "ls_glass": { "by": [0, 0, -0.0073] },
+    "in_gam_6/die_1": { "by": [0, 0, -0.0084] },
+    "in_gam_6/die_0": { "by": [0, 0, -0.008] },
+    "ls_headphones": { "by": [0, 0, -0.0088] },
+    "ls_brick_sofa": { "by": [0, 0, -0.0114] }
+  },
+  "hide": ["in_alb_5"]
+}

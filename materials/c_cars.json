@@ -1,0 +1,17 @@
+{
+  "_note": "Topic cars (cook/lanes/C/cars.md). cars_kit: one picture for every plain part and print of all cars, cars_ink: dirt, bugs and letters with alpha; cells in assets-src/generated/cars/cars_cells.json, drawn by make.mjs there. Paint: metal flakes under clear coat, base/smudge.png is the thin film of a week on the road. Everything is own work.",
+  "cars_kit": {"color": [0.4, 0.4, 0.4], "maps": {"col": "assets-src/generated/cars/kit_col.png", "nrm": "assets-src/generated/cars/kit_nrm.png", "rough": "assets-src/generated/cars/kit_rough.png", "metal": "assets-src/generated/cars/kit_metal.png"}, "size": [1, 1], "res": {"col": 2048, "nrm": 2048, "orm": 1024}, "rough": [0.0, 1.0], "normal": 1.0},
+  "cars_ink": {"type": "decal", "maps": {"col": "assets-src/generated/cars/ink.png"}, "size": [1, 1], "res": 1024, "rough": 0.7},
+  "cars_paint_slate": {"color": [0.255, 0.345, 0.435], "maps": {"rough": "assets-src/generated/base/smudge.png"}, "size": [0.9, 0.9], "rough": [0.26, 0.48], "metal": 0.45, "clearcoat": 1.0, "clearcoatRough": 0.035},
+  "cars_paint_white": {"color": [0.875, 0.872, 0.855], "maps": {"rough": "assets-src/generated/base/smudge.png"}, "size": [0.9, 0.9], "rough": [0.30, 0.52], "metal": 0.0, "clearcoat": 1.0, "clearcoatRough": 0.05},
+  "cars_paint_silver": {"color": [0.640, 0.650, 0.655], "maps": {"rough": "assets-src/generated/base/smudge.png"}, "size": [0.9, 0.9], "rough": [0.28, 0.50], "metal": 0.6, "clearcoat": 1.0, "clearcoatRough": 0.05},
+  "cars_paint_graphite": {"color": [0.215, 0.220, 0.228], "maps": {"rough": "assets-src/generated/base/smudge.png"}, "size": [0.9, 0.9], "rough": [0.26, 0.48], "metal": 0.5, "clearcoat": 1.0, "clearcoatRough": 0.04},
+  "cars_paint_red": {"color": [0.470, 0.075, 0.070], "maps": {"rough": "assets-src/generated/base/smudge.png"}, "size": [0.9, 0.9], "rough": [0.30, 0.52], "metal": 0.2, "clearcoat": 1.0, "clearcoatRough": 0.06},
+  "cars_paint_champagne": {"color": [0.600, 0.545, 0.460], "maps": {"rough": "assets-src/generated/base/smudge.png"}, "size": [0.9, 0.9], "rough": [0.34, 0.60], "metal": 0.4, "clearcoat": 0.7, "clearcoatRough": 0.16},
+  "cars_glass": {"type": "glass", "thin": true, "color": [0.80, 0.865, 0.835], "rough": 0.0, "ior": 1.5, "double": true},
+  "cars_glass_dark": {"type": "glass", "thin": true, "color": [0.265, 0.280, 0.285], "rough": 0.0, "ior": 1.5, "double": true},
+  "cars_lens": {"type": "glass", "thin": true, "color": [0.955, 0.965, 0.970], "rough": 0.02, "ior": 1.5, "double": true},
+  "cars_glow_white": {"type": "emissive", "color": [0.86, 0.87, 0.88], "emissive": [1.0, 0.97, 0.92], "strength": 9.0, "rough": 0.12},
+  "cars_glow_red": {"type": "emissive", "color": [0.46, 0.025, 0.030], "emissive": [1.0, 0.045, 0.030], "strength": 4.0, "rough": 0.10},
+  "cars_glow_amber": {"type": "emissive", "color": [0.76, 0.35, 0.05], "emissive": [1.0, 0.38, 0.03], "strength": 6.0, "rough": 0.12}
+}

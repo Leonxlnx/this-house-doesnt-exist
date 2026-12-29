@@ -1,0 +1,6 @@
+{
+  "_about": "Part dress_living (cook/lanes/D/dress_living.md). Terry of the towels that wait on the stairs: polyhaven terry_cloth without its strong blue (assets-src/generated/d_dress_living/terry_col.jpg, only the light and dark of the loops). Track of the wooden train: the beech of the kid's room, a second darker piece of wood.",
+  "fam_terry_blue": { "type": "fabric", "color": [0.29, 0.36, 0.43], "maps": { "col": "assets-src/generated/d_dress_living/terry_col.jpg", "nrm": "assets-src/polyhaven/terry_cloth/nrm.jpg", "rough": "assets-src/polyhaven/terry_cloth/rough.jpg" }, "size": [0.13, 0.13], "tint": [0.41, 0.515, 0.62], "rough": [0.86, 1.0], "normal": 1.3, "sheen": 0.35 },
+  "fam_terry_sand": { "extends": "fam_terry_blue", "color": [0.62, 0.55, 0.45], "tint": [0.86, 0.775, 0.645] },
+  "fam_beech_dark": { "extends": "kid_beech", "tint": [0.8, 0.684, 0.584] }
+}

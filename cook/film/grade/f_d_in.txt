@@ -1,0 +1,1 @@
+format=gbrp10le,sendcmd=c='1.3-2.1 [expr] colorchannelmixer rr 1.03-0.03*TI,[expr] colorchannelmixer gg 1.0146-0.0146*TI,[expr] colorchannelmixer br 0.1236-0.1236*TI,[expr] colorchannelmixer bb 0.9064+0.0936*TI',colorchannelmixer=rr=1.03:gg=1.0146:br=0.1236:bb=0.9064

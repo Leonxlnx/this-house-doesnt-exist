@@ -1,0 +1,14 @@
+{
+  "note": "Level 2 after STYLE.md: runner free from end to end; console with lamp, bowl, vase, three books and a basket below; frames on the walls, nothing stuck up. Films, game controller, dog bowl, signs, vacuum and what waits for the stairs come at 3.",
+  "things": {
+    "basket_hall": 1, "book_hall_0": 1, "book_hall_1": 1, "book_hall_2": 1, "house_sill_0": 1, "house_sill_1": 1, "house_sill_2": 1,
+    "lgh_basket_up": 3, "yarn_hall_a": 3, "sm_hall_studio": 3, "lgh_film_0": 3, "lgh_film_1": 3, "lgh_gamepad": 3, "yarn_hall_b": 3, "sm_hall_nogrownups": 3, "sm_hall_bowl": 3, "sm_hall_vacuum": 3, "sm_hall_ladder": 3, "sm_hall_library_1": 3, "sm_hall_library_2": 3, "sm_hall_library_3": 3, "lgh_hoodie": 3, "needles_hall": 3, "vase_sill_hall": 3, "stone_hall": 3, "sm_hall_vacuum_plug": 3, "lgh_flipflop": 3, "lgh_slipper": 3, "sm_hall_freshener": 3,
+    "fit_hal_cushion": 4, "fit_hal_plane_plain": 4, "fit_hal_plane_next": 4, "fit_hal_paper_0": 4, "fit_hal_paper_1": 4, "fit_hal_paper_half": 4, "fit_hal_pencil": 4, "fit_hal_tower": 4, "lgh_hose": 4, "lgh_brush": 4, "lgh_crevice": 4, "lgh_driver": 4, "sm_hall_car": 4, "sm_hall_tennis": 4, "sm_hall_plane": 4, "sm_hall_slip": 4, "sm_hall_picture_hooks": 4, "sm_hall_fallen": 4, "sm_hall_clip_sill": 4, "felt_dog": 4, "felt_console": 4, "cl_lost_sock": 4, "cl_lost_knob": 4, "cl_screwdriver": 4, "cl_throat_drops": 4, "traces_f2_hall": 4,
+    "fit_hal_paper_ball": 5, "lgh_roll": 5, "sm_hall_old_battery": 5, "sm_hall_earbud": 5, "string_end_hall": 5, "cl_empty_core": 5
+  },
+  "groups": {
+    "lgh_flipflop/*": 4, "lgh_slipper/*": 4, "lgh_coins/*": 4, "lgh_hair_tie/*": 4, "lgh_crayons/*": 4,
+    "fit_hal_clip_*": 5, "sm_hall_brick/*": 5, "cl_hair_tie/*": 5
+  },
+  "rest": 0
+}

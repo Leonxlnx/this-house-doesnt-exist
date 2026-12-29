@@ -1,0 +1,17 @@
+{
+  "note": "Level 2 after STYLE.md: floor free but for the furniture; piano = photo, metronome, one open score; reading corner = cushion, throw, on the side table a candle and one book with glasses; library counter = record player with its speakers, globe, box, plant, photo; walls = the framed prints only. Basket with papers, cup, ukulele, tuning forks, songbooks, stuck papers and the reading pile come at 3, sheets, tablet, headphones on the floor at 4.",
+  "things": {
+    "ls_throw": 1, "bk_table_study_0": 1, "reading_glasses": 1, "study_candle": 1, "sm_study_vase": 1, "in_l0a_0": 1, "in_l0a_1": 1, "in_l0a_2": 1, "in_l0b_0": 1, "in_l0b_1": 1, "in_l0b_2": 1, "in_l0b_3": 1, "in_l0b_4": 1, "in_l1a_0": 1, "in_l1a_1": 1, "in_l1a_4": 1, "in_l1a_5": 1, "in_l3a_0": 1, "in_l3a_1": 1, "in_l3a_2": 1, "in_l4a_0": 1,
+    "in_l0b_5": 2, "in_l0b_6": 2, "in_l0b_7": 2, "in_l1a_2": 2, "in_l1b_0": 2, "in_l1b_1": 2, "in_l1b_4": 2, "in_l1b_6": 2, "in_l3a_3": 2, "in_l3b_0": 2, "in_l3b_6": 2, "in_l3b_7": 2, "in_l4a_1": 2, "in_l4a_4": 2, "in_l4b_0": 2, "in_l4b_2": 2, "in_l4b_7": 2,
+    "ls_ukulele": 3, "sm_study_phones_hang": 3, "sm_study_paper_1": 3, "sm_study_paper_2": 3, "ls_thanks": 3, "sm_study_paper_3": 3, "ls_pencil_piano": 3, "ls_note_fsharp": 3, "ls_brush": 3, "ls_songbooks": 3, "ls_forks": 3, "ls_dino": 3, "ls_postcard": 3, "sm_study_brick_house": 3, "ls_ball": 3, "sm_study_school_bag": 3, "sm_study_score_1": 3, "sm_study_score_2": 3, "sm_study_record_1": 3, "ls_chair_pillow": 3, "sm_study_tea": 3, "ls_practice": 3, "book_open": 3, "ls_novel": 3, "ls_wool_jacket": 3, "piano_sheet": 3, "ls_fork_a": 3, "ls_study_coaster": 3, "record_3": 3, "record_4": 3, "record_6": 3, "ls_lesson": 3, "ls_pen_lesson": 3, "ls_snowed": 3, "ls_remote": 3, "ls_old_key": 3, "ls_snail_shell": 3, "sm_study_seeds_1": 3, "sm_study_seeds_2": 3, "ls_egg_2": 3, "sm_study_photo": 3, "in_l0a_5": 3, "in_l0b_8": 3, "in_l0b_9": 3, "in_l1a_3": 3, "in_l1b_2": 3, "in_l1b_3": 3, "in_l1b_5": 3, "in_l1b_8": 3, "in_l3b_1": 3, "in_l3b_2": 3, "in_l3b_3": 3, "in_l3b_4": 3, "in_l3b_5": 3, "in_l3b_8": 3, "in_l3b_10": 3, "in_l3b_11": 3, "in_l3b_12": 3, "in_l4a_2": 3, "in_l4a_3": 3, "in_l4b_1": 3, "in_l4b_3": 3, "in_l4b_4": 3, "in_l4b_5": 3, "in_l4b_6": 3, "in_l4b_8": 3, "in_l4b_9": 3, "sm_study_hook": 3, "sm_study_papers": 3, "study_coaster": 3, "piano_glass_box": 3,
+    "ls_bottle": 4, "ls_card": 4, "ls_egg_1": 4, "ls_recorder": 4, "ls_songs43": 4, "ls_study_sock": 4, "sm_study_bands": 4, "sm_study_binder_clip": 4, "sm_study_charger": 4, "sm_study_tablet": 4, "sm_study_headphones": 4, "sm_study_pencil": 4, "sm_study_sheet": 4, "sm_study_softball": 4, "sm_study_supper": 4, "felt_pad_study": 4, "ls_lip_balm": 4, "ls_stickers": 4, "ls_battery": 4, "ls_quarter": 4, "ls_band": 4, "ls_tuner": 4, "ls_eraser": 4, "ls_button": 4, "in_l1a_6": 4, "in_l1b_7": 4, "traces_f1_study": 4,
+    "ls_tissue": 5, "ls_shaving_1": 5, "ls_shaving_2": 5
+  },
+  "groups": {
+    "ls_shells/*": 1,
+    "ls_tea/*": 3, "sm_study_read_*": 3, "sm_study_songs_*": 3, "in_l0a_3/*": 3, "in_l0a_4/*": 3, "in_l3b_9/*": 3, "bk_piano_*": 3,
+    "sm_study_sheet_*": 4, "ls_string_*": 4, "sm_study_brick_1/*": 4, "sm_study_brick_2/*": 4, "ls_study_hair_tie/*": 4
+  },
+  "rest": 0,
+  "skins": {"record_player":{"study_acrylic_dust":3}}
+}

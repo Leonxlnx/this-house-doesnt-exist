@@ -1,0 +1,21 @@
+{
+  "_about": "Kid's room (lane C, topic kid, pack blender/assets/kids). kid_atlas = plastics, paint, block faces, labels; kid_print = book covers, drawings, letters; both are drawn by assets-src/generated/kid/make.mjs, cells in atlas.json there, UV 0-1 on the whole sheet through kid_common.py. The rest are tints of finished fabrics and woods. 14 materials.",
+
+  "kid_atlas": { "color": [0.70, 0.62, 0.48], "maps": { "col": "assets-src/generated/kid/atlas_col.png", "rough": "assets-src/generated/kid/atlas_rough.png" }, "size": [1, 1], "res": { "col": 2048, "orm": 1024 }, "rough": [0.0, 1.0] },
+  "kid_print": { "color": [0.70, 0.66, 0.56], "maps": { "col": "assets-src/generated/kid/print_col.jpg", "rough": "assets-src/generated/kid/print_rough.png" }, "size": [1, 1], "res": { "col": 2048, "orm": 1024 }, "rough": [0.0, 1.0] },
+  "kid_ink": { "type": "decal", "maps": { "col": "assets-src/generated/kid/ink.png" }, "size": [1, 1], "res": 512, "rough": 0.9 },
+
+  "kid_beech": { "color": [0.768, 0.645, 0.49], "maps": {"col": "assets-src/polyhaven/white_maple_veneer/col.jpg"}, "size": [0.45, 0.45], "tint": [0.878, 0.783, 0.707], "rough": 0.5 },
+  "kid_paint": { "extends": "wood_painted_white", "color": [0.365, 0.475, 0.490], "rough": [0.40, 0.66] },
+
+  "kid_duvet": { "type": "fabric", "color": [0.86, 0.83, 0.76], "maps": { "col": "assets-src/generated/kid/duvet.jpg", "nrm": "assets-src/polyhaven/stretch_poplin_2k/nrm.jpg" }, "size": [0.36, 0.36], "res": 1024, "rough": 0.90, "normal": 0.35, "sheen": 0.12 },
+  "kid_fleece": { "extends": "liv_teddy", "tint": [0.800, 0.475, 0.255], "size": [0.24, 0.24], "sheen": 0.40 },
+  "kid_plush_green": { "extends": "liv_teddy", "tint": [0.455, 0.560, 0.345], "size": [0.20, 0.20] },
+  "kid_plush_grey": { "extends": "liv_teddy", "tint": [0.660, 0.650, 0.635], "size": [0.24, 0.24] },
+  "kid_camp": { "extends": "shm_jersey", "color": [0.890, 0.730, 0.250], "tint": [0.930, 0.755, 0.255] },
+  "kid_rug_green": { "extends": "liv_rug_plain", "tint": [0.520, 0.590, 0.490] },
+  "kid_rug_orange": { "extends": "liv_rug_plain", "tint": [0.830, 0.560, 0.370] },
+
+  "kid_globe": { "extends": "study_globe", "tint": [0.86, 0.98, 1.04], "rough": 0.30 },
+  "kid_night": { "type": "emissive", "color": [0.93, 0.86, 0.72], "emissive": [1.0, 0.72, 0.40], "strength": 2.2, "rough": 0.42 }
+}

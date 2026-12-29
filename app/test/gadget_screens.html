@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Screens of the small electronics</title><link rel="icon" href="data:,">
+<style>body { margin: 0; padding: 14px; background: #56585b; display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-start; } canvas { background: #000; } .phone { width: 210px; border-radius: 24px; } .tablet { width: 250px; } .wide { width: 360px; } .laptop { width: 620px; } .smartwatch { width: 120px; border-radius: 26px; } .lcd { width: 260px; }</style></head>
+<body><script type="module">
+  // Every page that gadget_screen.js and gadget_desk.js draw, side by side: node tools/shot.mjs --page /test/gadget_screens.html --no-image --script cook/lanes/D/desk_tools/screens.mjs
+  const errors = []; window.__house = { errors, sys: {}, ready: (async () => {
+    const S = (await import('/src/behaviors/gadget_screen.js')).default, D = (await import('/src/behaviors/gadget_desk.js')).default, THREE = await import('three');
+    const add = (cls, w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; c.className = cls; document.body.append(c); return c.getContext('2d'); }, now = () => new Date(2026, 6, 11, 14, 37, 5);
+    const sys = (list) => ({ THREE, time: 0, hs: (n) => n.userData.hs ?? {}, events: { on: () => () => {} }, joints: { of: () => null }, screen: (n, w, h, draw) => { list.draw = draw; list.w = w; list.h = h; return { level: 1, redraw() {}, stop() {}, material: null }; } });
+    const make = (def, hs) => { const root = new THREE.Object3D(), s = new THREE.Object3D(), list = {}; root.name = hs.kind + (hs.look ?? 0); root.userData.hs = hs; s.userData.hs = { part: 'screen' }; root.add(s); const b = Object.create(def); b.node = root; b.setup(root, hs, sys(list)); b.now = now; return [b, list]; };
+    for (const [kind, n, look, extra] of [['phone', 4, 1], ['phone', 1, 0], ['tablet', 3, 0], ['tablet', 1, 0, { landscape: true }], ['laptop', 1, 0], ['smartwatch', 2, 0]]) for (let p = 0; p < n; p++) { try { const [b] = make(S, { kind, look, ...extra }); b.notes = [0, 3]; b.page = p; if (kind === 'laptop') b.typing = () => {}; b.draw(add(extra ? 'wide' : kind, ...b.size)); } catch (e) { errors.push(`${kind} ${p}: ${e.stack}`); } }
+    for (const keys of ['1234.5', '7×', '8÷0=']) { try { const [b, l] = make(D, { kind: 'calculator' }); b.update(0.016); b.sum.clear(); for (const k of keys) b.sum.key(k); const c = add('lcd', l.w, l.h); l.draw(c); } catch (e) { errors.push(`calculator: ${e.stack}`); } }
+    return true;
+  })() };
+</script></body></html>

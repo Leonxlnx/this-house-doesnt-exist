@@ -1,0 +1,18 @@
+{
+  "note": "Level 2 after STYLE.md: ready for a guest. Bed with its pillows, nothing on it; nightstand = lamp, clock, one book; suitcase stand with blanket and cushion; chest = vase, folded guest towels, candle; desk = pen jar, mirror, string box, yarn in its basket; walls = framed pictures only. Posters, lists, ads, cards, cocoa, sketch pad and rabbit come at 3.",
+  "things": {
+    "bed_guest_sleep_l": 0, "bed_guest_sleep_r": 0, "bed_guest_square": 0, "luggage_rack": 0, "desk_chair": 0, "pillow_chair": 0, "vase_guest": 0, "sm_guest_barn": 0, "sm_guest_photo": 0, "basket_guest": 0, "sm_guest_bin": 0, "doorstop_guest": 0, "map_penn": 0, "clip_drawer": 0, "journal_old": 0, "notebook_nora": 0, "washi_drawer": 0, "bracelet_drawer": 0, "clip_chest": 0, "brush_drawer": 0, "book_horse": 0, "book_loud": 0, "book_second_base": 0,
+    "book_raising": 1, "book_guest_b": 1, "blanket_guest": 1, "pillow_plum": 1, "sticker_mirror": 1, "candle_guest": 1, "bird_nora": 1, "book_cabins": 1,
+    "poster_otters": 3, "rabbit": 3, "plan_july": 3, "sm_guest_cow": 3, "book_marlow": 3, "cocoa": 3, "sketch_pad": 3, "pencil_pad": 3, "note_wifi": 3, "games_july": 3, "phone_ad": 3, "sm_guest_card_1": 3, "sm_guest_photo_sill": 3, "hoodie": 3, "order_book": 3, "book_hands": 3, "paint_card": 3, "sm_guest_seat": 3, "sm_guest_softball": 3, "sm_lb_guest_sheets": 3, "sm_guest_card_2": 3, "washi_a": 3, "washi_b": 3, "washi_c": 3, "library_card": 3, "ring_cocoa": 3, "sm_guest_charger": 3, "string_box/skein_1": 3, "string_box/skein_4": 3, "string_box/skein_9": 3, "photo_string": 3,
+    "crackers": 4, "cracker_a": 4, "cracker_b": 4, "pattern_desk": 4, "bracelet_new": 4, "polish_teal": 4, "gel_pen_desk": 4, "gel_pen_0": 4, "gel_pen_1": 4, "gel_pen_2": 4, "stickers": 4, "car_lost": 4, "book_ghost": 4, "book_knots": 4, "gel_pen_book": 4, "clipboard": 4, "pencil_clipboard": 4, "sm_guest_scissors": 4, "sm_guest_sketch": 4, "sm_guest_journal": 4, "sm_guest_cup": 4, "sm_guest_tablet": 4, "sm_guest_shirt": 4, "sm_guest_jeans": 4, "sm_guest_cap": 4, "sm_guest_packing_tape": 4, "sm_guest_brush": 4, "sm_guest_cream": 4, "cracker_crumbs": 4, "traces_f2_guest": 4,
+    "pencil_under_rug": 5, "sm_guest_clip": 5, "sm_guest_paper_ball": 5
+  },
+  "groups": {
+    "lamp_guest*": 0, "alarm_guest*": 0, "guest_*": 0, "clock_travel*": 0, "art_guest_*": 0, "photo_string*": 0, "sm_lb_guest_case_linda*": 0, "marker_drawer_*": 0, "in_*": 0,
+    "string_box*": 1, "pens_nora*": 1, "stone_coast_*": 1, "yarn_basket_*": 1,
+    "phone_jar*": 3, "bracelets*": 3, "sm_guest_shoes*": 3, "sm_guest_library_bag*": 3, "sm_guest_novel_*": 3, "sm_guest_shoe_box*": 3, "sm_guest_move_box*": 3, "coins_shelf*": 3,
+    "sm_guest_craft*": 4, "sm_guest_yarn_*": 4, "sm_guest_sheet*": 4, "sm_guest_headphones*": 4, "sm_guest_sock_2*": 4,
+    "bobby_*": 5, "string_end_*": 5, "hair_tie_*": 5, "sm_guest_marker*": 5, "sm_guest_washi_*": 5, "sm_guest_tie_1*": 5
+  },
+  "rest": 0
+}

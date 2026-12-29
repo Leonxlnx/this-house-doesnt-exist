@@ -1,0 +1,79 @@
+// Broken glass with real physics: node app/test/panes.test.mjs [part of a name]
+import breakable from '../src/behaviors/breakable.js';
+import * as THREE from 'three';
+import { mat as matOf, fling, ground, kit, load, near, ok, run, sash, say, sunk, test, thing, timed } from './panes.lib.mjs';
+
+/** name, thing, speed (m/s), what happens to the insulated window, sheet by sheet: 0 whole, 1 cracked, 2 broken. */
+const TABLE = [
+  ['pillow', { mat: 'fabric', mass: 0.6, size: [0.45, 0.14, 0.45], at: [0, 1.5, 1.4] }, 8, 'whole'],
+  ['rolled sock', { mat: 'fabric', mass: 0.05, r: 0.04 }, 12, 'whole'],
+  ['tennis ball', { mat: 'rubber', mass: 0.058, r: 0.033 }, 14, 'whole'],
+  ['basketball', { mat: 'rubber', mass: 0.6, r: 0.12 }, 8, 'whole'],
+  ['book', { mat: 'paper', mass: 0.5, size: [0.15, 0.22, 0.03] }, 7, 'whole'],
+  ['remote', { mat: 'plastic', mass: 0.12, size: [0.045, 0.17, 0.018] }, 7, 'whole'],
+  ['apple, tossed', { mat: 'food_hard', mass: 0.18, r: 0.038 }, 8, 'whole'],
+  ['apple, thrown hard', { mat: 'food_hard', mass: 0.18, r: 0.038 }, 12.5, 'not all'],
+  ['mug, set down', { mat: 'ceramic', mass: 0.35, size: [0.085, 0.095, 0.085], hs: { breakable: true } }, 1.5, 'whole'],
+  ['mug, thrown', { mat: 'ceramic', mass: 0.35, size: [0.085, 0.095, 0.085], hs: { breakable: true } }, 7.5, 'all'],
+  ['baseball', { mat: 'leather', mass: 0.145, r: 0.037 }, 15, 'some'],
+  ['wine bottle', { mat: 'glass', mass: 1.2, size: [0.075, 0.3, 0.075], hs: { breakable: true } }, 6, 'all'],
+  ['chair', { mat: 'wood', mass: 5, size: [0.42, 0.85, 0.42], at: [0, 1.5, 1.4] }, 4.5, 'breaks'],
+  ['hammer', { mat: 'metal', mass: 0.6, size: [0.12, 0.03, 0.03] }, 6, 'all'],
+];
+test('energy table', async () => {
+  for (const [name, t, v, want] of TABLE) {
+    const k = await kit(); ground(k); sash(k); const n = thing(k, name, t); k.build(); ok(k.panes.units.size === 1, `${k.panes.units.size} panes found`); const u = [...k.panes.units][0]; ok(u.sheets.length === 2, 'two sheets'); ok(u.through, 'can be flown through');
+    fling(k, n, [0, 1.2, -v], [1, 2, 0.5]); let past = false; const r = k.phys.byNode.get(n); k.run(1.4, () => { if (r.p1.z < -0.25) past = true; }); const s = u.sheets.map((x) => x.state).join(''); say(`${name.padEnd(20)} ${String(v).padStart(5)} m/s  ${s}  ${past ? 'through' : 'stays in'}  ${k.phys.shards.size} pieces`);
+    ok(!k.problems.length, `${name}: ${k.problems[0]}`); if (want === 'whole') ok(s === '00', `${name} did ${s}`); if (want === 'all') { ok(s === '22', `${name} did ${s}`); ok(past, `${name} did not fly on`); } if (want === 'breaks') ok(s === '22', `${name} did ${s}`); if (want === 'some') ok(/2/.test(s), `${name} did ${s}`); if (want === 'not all') ok(s !== '22', `${name} did ${s}`);
+  }
+});
+test('window: pieces on both sides, nothing through the floor, all asleep', async () => {
+  const k = await kit(); ground(k); sash(k); const n = thing(k, 'mug', { mat: 'ceramic', mass: 0.35, size: [0.085, 0.095, 0.085], at: [0.1, 1.5, 2] }); k.build(); fling(k, n, [0, 1.5, -9]); const T = timed(k, 3.5); say(`worst picture ${T.worst.toFixed(1)} ms (at ${(T.at / 60).toFixed(2)} s), mean ${T.mean.toFixed(2)} ms, load factor ${load().toFixed(1)}`); k.run(4);
+  const S = [...k.phys.shards], out = S.filter((r) => r.p1.z < -0.03).length, back = S.filter((r) => r.p1.z > 0.03).length, d = sunk(k), awake = S.filter((r) => k.phys.active.has(r) && !r.body.isSleeping()).length, flat = S.filter((r) => { const v = new THREE.Vector3(0, 0, 1).applyQuaternion(r.q1); return Math.abs(v.y) > 0.9; }).length; say(`${S.length} pieces, ${out} outside, ${back} inside, ${flat} flat, ${awake} awake, lowest ${d.low.toFixed(3)}, dust ${k.dust}`);
+  ok(S.length > 25 && S.length < 200, `${S.length} pieces`); ok(out > 5 && back > 3, `outside ${out}, inside ${back}`); ok(d.n === 0, `${d.n} under the floor`); ok(awake <= 2, `${awake} still awake after 7 s`); ok(flat > S.length * 0.75, `only ${flat} of ${S.length} lie flat`);
+  const u = [...k.panes.units][0], left = u.sheets.map((s) => k.panes.breaks.size && [...k.panes.breaks].find((b) => b.sheet === s)?.rest?.left); say('left in the frame', left.join(' and ')); ok(left.some((x) => x > 1), 'nothing left in the frame'); const T2 = timed(k, 1); const mid = T2.frames.sort((a, b) => a - b)[T2.frames.length >> 1]; say(`at rest ${T2.mean.toFixed(3)} ms per picture, median ${mid.toFixed(3)}`); ok(mid < 1, 'costs too much at rest'); ok(!k.problems.length, k.problems[0]);
+});
+test('repair puts everything back', async () => {
+  const k = await kit(); ground(k); const s = sash(k), before = s.glass.geometry; const n = thing(k, 'mug', { mat: 'ceramic', mass: 0.35, at: [0, 1.5, 1.5] }); k.build(); const cols = k.phys.world.colliders.len(), bodies = k.phys.world.bodies.len(), meshes = count(k.scene); fling(k, n, [0, 1.2, -9]); k.run(2); ok(s.glass.geometry !== before, 'pane still drawn'); ok(k.phys.world.colliders.len() > cols, 'no pieces');
+  ok(k.log.some((l) => l[0] === 'event' && l[1] === 'opening' && l[2].open01 > 0), 'no opening event'); ok(k.panes.repairAll() === 1, 'repairAll'); k.run(0.5); ok(s.glass.geometry === before, 'glass not back'); near(k.phys.world.colliders.len(), cols, 0, 'colliders'); near(k.phys.world.bodies.len(), bodies, 0, 'bodies'); near(count(k.scene), meshes + 1, 1, 'nodes');
+  k.phys.place(n, new THREE.Vector3(0, 1.5, 1.2)); k.run(0.02); fling(k, n, [0, 1.2, -2]); k.run(0.8); ok([...k.panes.units][0].sheets.every((x) => x.state === 0), 'breaks at 2 m/s'); ok(k.phys.byNode.get(n).p1.z > 0, 'the repaired window is open'); ok(!k.problems.length, k.problems[0]);
+});
+test('a pane in a moving sash', async () => {
+  const k = await kit(); ground(k); const s = sash(k, { name: 'win_test_u1_lower', hs: { joint: 'slide', axis: 'z', min: 0, max: 0.6, feel: 'sash', name: 'lower sash' } }); const n = thing(k, 'mug', { mat: 'ceramic', mass: 0.35, at: [0, 1.5, 1.5] }); k.build(); const j = k.phys.jointOf(s); fling(k, n, [0, 1.2, -9]); k.run(1.6); const u = [...k.panes.units][0]; ok(u.sheets.every((x) => x.state === 2), 'not broken');
+  j.target(0.5); k.run(2); say('sash at', j.value.toFixed(2)); ok(j.value > 0.45, `sash stuck at ${j.value}`); const rest = u.marker.children[0], p = rest.getWorldPosition(new THREE.Vector3()); near(p.y, 1.5 + j.value, 0.02, 'the jagged rest moves along'); const b = [...k.panes.breaks].find((x) => x.teeth); ok(b, 'no teeth'); const c = b.teeth.colliders[0], q = b.pieces.find((x) => x.col === c), w = c.translation(); say('tooth collider', w.y.toFixed(2), 'piece', (q.c.y + p.y).toFixed(2)); ok(Math.abs(w.y - p.y) < 0.02, 'teeth did not move');
+  const m = thing(k, 'ball', { mat: 'rubber', mass: 0.1, r: 0.03, at: [0.05, 0, 0] }); m.position.set(0.02, 1.5 + j.value, 1); k.phys.adopt(m); m.userData.at = m.position.toArray(); fling(k, m, [0, 0.6, -8]); let past = false; k.run(0.5, () => { if (m.position.z < -0.2) past = true; }); ok(past, 'the hole did not move with the sash'); ok(!k.problems.length, k.problems[0]);
+});
+test('a swinging door with broken lights still closes', async () => {
+  const k = await kit(); ground(k); const d = k.node('door_test_leaf', [0, 0, 0], k.scene, { joint: 'hinge', axis: 'z', min: 0, max: 100, feel: 'door_int', name: 'glazed door' }); k.box('col_1', [0.8, 2.05, 0.04], [0.4, 1.03, 0], d); const { Mesh } = THREE, lib = await import('./panes.lib.mjs'), g = new Mesh(lib.quads(0.6, 1.6, [[-0.002, -1], [0.002, 1]]), lib.mat('glass_thin')); g.name = 'door_test_leaf_1'; g.position.set(0.4, 1.1, 0); d.add(g); const n = thing(k, 'mug', { mat: 'ceramic', mass: 0.35, at: [0.4, 1.2, 1.5] }); k.build();
+  const j = k.phys.jointOf(d); fling(k, n, [0, 1.2, -9]); k.run(1.5); const u = [...k.panes.units][0]; ok(u.sheets[0].state === 2, 'not broken'); j.target(80); k.run(2.5); say('door at', j.value.toFixed(0)); ok(j.value > 70, `door ${j.value}`); j.target(0); k.run(3); ok(j.value < 2, `door does not close: ${j.value}`); ok(!k.problems.length, k.problems[0]);
+});
+test('tempered: cubes, a heap, few bodies', async () => {
+  const k = await kit(); ground(k, 'stone'); sash(k, { name: 'door_patio_leaf', at: [0, 1.15, 0], w: 0.88, h: 2.1, two: true }); const n = thing(k, 'chair', { mat: 'wood', mass: 5, size: [0.42, 0.85, 0.42], at: [0, 1.1, 1.6] }); k.build(); const u = [...k.panes.units][0]; ok(u.kind === 'tempered', u.kind); fling(k, n, [0, 1.5, -7]); const T = timed(k, 3); k.run(3); const past = k.phys.byNode.get(n).p1.z < -0.3 && k.phys.byNode.get(n).p1.y > -0.1;
+  say(`worst picture ${T.worst.toFixed(1)} ms at ${(T.at / 60).toFixed(2)} s, mean ${T.mean.toFixed(2)}`); const st = k.panes.stats(); say(JSON.stringify(st)); ok(u.sheets.every((s) => s.state === 2), 'did not break'); ok(st.cubes > 2500, `${st.cubes} cubes`); ok(k.phys.shards.size < 160 && k.phys.shards.size > 20, `${k.phys.shards.size} bodies`); ok(past, 'the chair stays inside');
+  let low = 0, high = 0, fly = 0; for (const h of k.panes.heaps) { fly += h.cubes.count; for (let i = 0; i < h.cubes.n; i++) { const y = h.cubes.pos[i * 3 + 1]; if (y < -0.01) low++; if (y > 0.12) high++; } } say(`flying ${fly}, under the floor ${low}, still up in the frame ${high}`); ok(low === 0, `${low} cubes under the floor`); ok(fly === 0, `${fly} still fly`); ok(high < st.cubes * 0.08, `${high} hang in the air`); ok(sunk(k).n === 0, 'bodies under the floor'); const T2 = timed(k, 1); const mid = T2.frames.sort((a, b) => a - b)[T2.frames.length >> 1]; say(`at rest ${T2.mean.toFixed(3)} ms, median ${mid.toFixed(3)}`); ok(mid < 1, 'costs too much at rest');
+  k.sys.events.emit('footstep', { foot: 'left', mat: 'stone', gain: 0.6, speed: 1.4, position: new THREE.Vector3(0.1, 0, -0.3) }); ok(k.log.some((l) => l[1] === 'glass_crunch'), 'no crunch'); k.run(1); ok(k.panes.repairAll() === 1, 'repair'); ok(k.panes.heaps.size === 0 && k.phys.shards.size === 0, 'heap left'); ok(!k.problems.length, k.problems[0]);
+});
+test('mirror, screen, picture frame, bulb', async () => {
+  const k = await kit(); ground(k); const lib = await import('./panes.lib.mjs'); const wall = k.node('bath', [0, 0, -0.1]); k.box('col_wall', [6, 3, 0.1], [0, 1.5, -0.05], wall); const m = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.9, 0.006), lib.mat('mirror')); m.name = 'mirror_a'; m.position.set(-1.5, 1.5, -0.09); k.scene.add(m);
+  const tv = k.node('tv_test', [1.4, 1.4, -0.1]); k.box('col_tv', [1.45, 0.85, 0.05], [0, 0, 0.03], tv); const sc = new THREE.Mesh(new THREE.PlaneGeometry(1.4, 0.8), lib.mat('screen_tv')); sc.name = 'tv_screen'; sc.position.z = 0.056; tv.add(sc);
+  const frame = k.node('photo_frame', [0, 1.4, 1.5], k.scene, { prop: true, mass: 0.35, mat: 'wood' }); k.box('wood', [0.2, 0.25, 0.015], [0, 0, 0], frame); const pg = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.21, 0.002), lib.mat('glass_thin')); pg.position.z = 0.009; frame.add(pg);
+  const lamp = k.node('table_lamp', [2.5, 0.9, 1.5], k.scene, { prop: true, mass: 1.6, mat: 'ceramic', group: 'lamp_a' }); k.box('foot', [0.14, 0.3, 0.14], [0, 0, 0], lamp); const bulb = new THREE.Mesh(new THREE.SphereGeometry(0.03, 16, 12), lib.mat('liv_bulb')); bulb.name = 'bulb'; bulb.position.y = 0.2; lamp.add(bulb);
+  const G = { goal: 1, set(l) { this.goal = l; } }; k.sys.lights = { group: () => G }; const a = thing(k, 'mug a', { mat: 'ceramic', mass: 0.35, at: [-1.5, 1.6, 1.2] }), b = thing(k, 'mug b', { mat: 'ceramic', mass: 0.35, at: [1.4, 1.5, 1.2] }); k.phys.playing = true; k.phys.addTree(k.scene, 'test'); k.panes.finish(); const by = (kind) => [...k.panes.units].find((u) => u.kind === kind); say([...k.panes.units].map((u) => u.kind).join(' ')); for (const x of ['mirror', 'screen', 'picture', 'bulb']) ok(by(x), 'no ' + x);
+  fling(k, a, [0, 1, -8]); fling(k, b, [0, 1, -8]); k.run(3); for (const x of ['mirror', 'screen', 'picture', 'bulb']) { const u = by(x), br = [...k.panes.breaks].filter((q) => q.u === u); say(`${x.padEnd(8)} state ${u.sheets[0].state}, fell ${br.reduce((n, q) => n + q.pieces.filter((p) => p.gone).length, 0)} of ${br.reduce((n, q) => n + q.pieces.length, 0)}`); }
+  ok(by('mirror').sheets[0].state === 2 && by('screen').sheets[0].state === 2, 'mirror or screen whole'); ok(by('picture').sheets[0].state > 0, 'the picture fell 1.4 m and its glass is whole'); ok(by('bulb').sheets[0].state === 2 && G.goal === 0, `bulb ${by('bulb').sheets[0].state}, light ${G.goal}`); G.set(1); ok(G.goal === 0, 'a dead bulb shines'); ok(sunk(k).n === 0, 'under the floor'); for (const r of k.phys.shards) ok(r.p1.z > -0.1, 'a piece in the wall'); k.panes.repairAll(); G.set(1); ok(G.goal === 1, 'light after repair'); ok(!k.problems.length, k.problems[0]);
+});
+test('many windows: number of pieces stays bounded', async () => {
+  const k = await kit(); ground(k); for (let i = 0; i < 6; i++) sash(k, { name: `win_t${i}_u1`, at: [-3 + i * 1.3, 1.5, 0], w: 1.1 }); k.build(); ok(k.panes.units.size === 6, `${k.panes.units.size} units`); let most = 0; for (const u of k.panes.units) { k.panes.strike(u, { severity: 3, speed: 9 }); k.run(0.7); most = Math.max(most, k.phys.shards.size); } k.run(4); say('most', most, 'afterwards', k.phys.shards.size); ok(most <= 262, `${most} pieces`); ok(sunk(k).n === 0, 'under the floor'); ok(!k.problems.length, k.problems[0]);
+});
+test('room goes and comes back: broken panes stay broken', async () => {
+  const k = await kit(); ground(k); k.build(); const make = () => { const r = k.node('room_x', [0, 0, 0]); r.userData.room = 'x'; sash(k, { parent: r }); return r; }; let r = make(); k.phys.playing = true; k.phys.addTree(r, 'x'); k.panes.finish(); const cols = k.phys.world.colliders.len(); k.panes.strike([...k.panes.units][0], { severity: 2 }); k.run(1.5); k.phys.removeRoom('x'); r.removeFromParent(); ok(k.panes.units.size === 0 && k.panes.breaks.size === 0 && k.phys.shards.size === 0, `left: ${JSON.stringify(k.panes.stats())}`); near(k.phys.world.colliders.len(), cols - 1, 0, 'colliders after unloading');
+  r = make(); k.phys.addTree(r, 'x'); k.panes.finish(); k.run(0.6); const u = [...k.panes.units][0]; ok(u.sheets.every((s) => s.state === 2), 'whole again'); ok(k.phys.shards.size === 0, 'pieces fall again'); ok(u.marker.children.length === 2, 'no jagged rest'); ok(!k.problems.length, k.problems[0]);
+});
+test('a bulb that hangs free, and the behaviour "breakable" on a window', async () => {
+  const k = await kit(); ground(k); const s = sash(k, { at: [2, 1.5, 0] }), b = new THREE.Mesh(new THREE.SphereGeometry(0.035, 16, 12), matOf('light_bulb_warm')); b.name = 'pendant_bulb'; b.position.set(0, 2, 0); k.scene.add(b); const ball = thing(k, 'baseball', { mat: 'leather', mass: 0.145, r: 0.037, at: [0, 2, 1.5] }); k.phys.playing = true; k.build();
+  const off = []; k.sys.report ??= (w, e) => { throw e; }; const bus = k.sys.events; ok(bus?.on, 'no events in the kit'); const inst = Object.create(breakable); inst.node = s; inst.setup(s, {}, k.sys); inst.on('change', (e) => off.push(e.state));
+  ok(inst.units.length === 1 && !inst.broken, 'the behaviour finds its pane'); const bulb = [...k.panes.units].find((u) => u.kind === 'bulb'); ok(bulb?.ball?.isEnabled(), 'the free bulb has no ball'); fling(k, ball, [0, 1.1, -6]); k.run(1.2); ok(bulb.sheets[0].state === 2, 'the bulb is whole'); ok(!bulb.ball.isEnabled(), 'its ball is still in the way'); ok(k.phys.body(ball).translation().z < -0.3, `the ball stopped at ${k.phys.body(ball).translation().z.toFixed(2)}`);
+  ok(inst.strike({ severity: 2.2 }), 'strike'); k.run(1); ok(inst.broken, 'not broken'); ok(off.includes('broken'), 'nobody was told'); ok(inst.repair() === 1 && !inst.broken, 'repair'); ok(off.includes('repaired'), 'nobody was told of the repair'); inst.dispose(); k.panes.repairAll(); ok(bulb.ball.isEnabled(), 'the ball is not back'); ok(!k.problems.length, k.problems[0]);
+});
+const count = (s) => { let n = 0; s.traverse((o) => { if (o.name !== 'pane_marker') n++; }); return n; };
+run();

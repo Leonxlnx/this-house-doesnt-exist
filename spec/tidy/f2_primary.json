@@ -1,0 +1,19 @@
+{
+  "note": "Level 2 after STYLE.md: floor free but for the slippers side by side at the bed and the waste basket; bed made and empty, bench with the folded throw; nightstands with lamp, clock or carafe and one book each; dresser with photo, jewelry box, tray with perfume, vase; reading corner with one book; sills empty. At 3 magazine, tea, glasses, candle, cards, watch and the laundry basket, at 4 clothes on bed, bench and floor, at 5 hair ties, coins, wrappers.",
+  "things": {
+    "art_bed": 0, "bed_euro_l": 0, "bed_euro_r": 0, "bed_sleep_l": 0, "bed_sleep_r": 0, "bed_lumbar": 0, "lounge_chair_bed": 0, "side_table_bed": 0, "vase_dresser": 0, "vase_reading": 0, "photo_dresser": 0, "tray_dresser": 0, "sm_primary_bin": 0, "alarm_clock_bed": 0, "book_drawer_l": 0, "book_drawer_r": 0, "hand_cream": 0, "watch_drawer": 0,
+    "throw_bench": 1, "carafe": 1, "sm_lb_primary_glass": 1, "book_night_a": 1, "book_reading": 1, "slipper_l": 1, "slipper_r": 1,
+    "sm_lb_primary_book_rivers": 2, "sm_lb_primary_glasses": 2,
+    "candle_dresser": 3, "sm_primary_dumbbell": 3, "book_night_b": 3, "glasses_bed": 3, "magazine_bench": 3, "sm_lb_primary_tea": 3, "watch_dresser": 3, "sm_primary_card": 3, "sm_primary_photo": 3, "ring_dish": 3, "phone_bed": 3, "sm_lb_primary_card": 3, "sm_lb_primary_cream": 3, "sm_lb_primary_pills": 3, "sm_lb_primary_balm": 3, "sm_lb_primary_sketch": 3, "sm_lb_primary_pencil": 3, "sm_lb_primary_book_down": 3, "sm_primary_mag_1": 3, "sm_primary_mag_2": 3, "sm_primary_cushion": 3, "sm_primary_scarf": 3, "wallet_dresser": 3, "sm_lb_primary_crown": 3, "sm_lb_primary_lint_roller": 3, "sm_lb_primary_necklace": 3, "sm_lb_primary_ticket": 3, "sm_primary_charger": 3, "charger_bed": 3, "tray_cream_3": 3,
+    "runner_floor_l": 4, "runner_floor_r": 4, "sm_primary_loafer_1": 4, "sm_primary_loafer_2": 4, "sm_primary_socks_1": 4, "sm_primary_mug": 4, "sm_primary_glass": 4, "sm_primary_sunday_paper": 4, "sm_primary_bone": 4, "sm_lb_primary_dress": 4, "sm_lb_primary_belt": 4, "sm_lb_primary_jeans_bench": 4, "sm_lb_primary_shirt_bench": 4, "receipt_dresser": 4, "sm_lb_primary_receipt": 4, "sm_lb_primary_receipt_1": 4, "sm_lb_primary_studs": 4, "sm_lb_primary_plugs": 4, "sm_lb_primary_tissue": 4, "sm_lb_primary_shelf_cable": 4, "sm_lb_primary_shelf_drops": 4, "sm_primary_clip": 4, "traces_f2_primary": 4,
+    "sm_lb_primary_button": 5
+  },
+  "groups": {
+    "floor_lamp_bed*": 0, "lamp_bed_l*": 0, "lamp_bed_r*": 0, "sm_primary_photo_*": 0, "in_*": 0, "drawer_*": 0,
+    "book_shelf_*": 1, "tray_perfume_*": 1, "tray_cream_*": 1, "jewel_box*": 1,
+    "sm_primary_basket*": 3, "sm_lb_primary_wash_*": 3, "sm_primary_night_*": 3, "sm_primary_shoe_box*": 3,
+    "sm_primary_wash_*": 4, "sm_primary_jeans_*": 4, "sm_primary_sock/*": 4, "coins_dresser/*": 4, "sm_lb_primary_coin_*": 4,
+    "sm_primary_brick/*": 5, "sm_lb_primary_gum*": 5, "sm_lb_primary_fell_*": 5, "sm_lb_primary_tie*": 5
+  },
+  "rest": 0
+}

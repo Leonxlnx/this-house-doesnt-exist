@@ -1,0 +1,19 @@
+// The sound engine in the real browser: worker, decoding of every recording, real nodes, levels at the output.
+// node tools/shot.mjs --synthetic --params "sound=1" --no-image --script app/test/audio.browser.mjs
+export default async ({ evaluate, log }) => {
+  const r = await evaluate(`
+    const a = sys.audio, out = { bad: [] }, wait = (ms) => new Promise((r) => setTimeout(r, ms)); if (!a.ctx) return { bad: ['no sound: is sound=1 in the address?'] };
+    await a.ctx.resume(); let run = true; const beat = setInterval(() => { if (run) { sys.time += 0.016; a.update(0.016); } }, 16); await wait(300); out.state = a.ctx.state; out.rate = a.ctx.sampleRate; out.worker = !!a.bank.worker; out.latency = Math.round((a.ctx.baseLatency + (a.ctx.outputLatency || 0)) * 1000);
+    // every recording
+    const list = a.bank.samples, t0 = performance.now(); let n = 0, sec = 0; for (const k in list) { try { const u = a.bank.urls['./samples/' + list[k].f]; if (!u) throw new Error('no address'); const b = await a.ctx.decodeAudioData(await (await fetch(u)).arrayBuffer()), x = b.getChannelData(0); let p = 0; for (let i = 0; i < x.length; i++) p = Math.max(p, Math.abs(x[i])); if (p < 0.3 || p > 1.15 || b.duration < 0.05) out.bad.push(k + ' peak ' + p.toFixed(2) + ' ' + b.duration.toFixed(2) + ' s'); n++; sec += b.duration; } catch (e) { out.bad.push(k + ' ' + e.message); } } out.recordings = n + ' decoded, ' + sec.toFixed(0) + ' s, ' + (performance.now() - t0).toFixed(0) + ' ms';
+    // the queue of the first minutes
+    const t1 = performance.now(); while (a.stats().queue && performance.now() - t1 < 60000) await wait(100); out.queue = { ms: Math.round(performance.now() - t1), ...a.stats(), render: Math.round(a.bank.ms) };
+    // levels behind the limiter
+    const an = a.ctx.createAnalyser(); an.fftSize = 32768; a.mix.clip.connect(an); const buf = new Float32Array(an.fftSize), db = (v) => +(20 * Math.log10(Math.max(1e-9, v))).toFixed(1), meter = async (ms) => { await wait(ms); an.getFloatTimeDomainData(buf); let p = 0, s = 0; for (const v of buf) { p = Math.max(p, Math.abs(v)); s += v * v; } return { peak: db(p), rms: db(Math.sqrt(s / buf.length)) }; };
+    const ear = a.mix.ear, at = (x, y, z) => new THREE.Vector3(ear.x + x, ear.y + y, ear.z + z); a.setVolume(1); await wait(1500); out.quiet = await meter(700); const said = async (name, f, ms = 500) => { await wait(900); f(); out[name] = await meter(ms); };
+    await said('cabinet 1 m', () => a.play('cabinet_close', { at: at(1, 0, 0), gain: 0.3 })); await said('slam 2 m', () => a.play('door_slam', { at: at(2, 0, 0), gain: 0.5 })); await said('mug on stone 1 m', () => a.impact('ceramic', 'stone', 0.14, at(1, -0.6, 0))); await said('step', () => a.step('wood', { at: at(0, -1.6, 0) }));
+    await said('chord', () => { for (const m of [48, 60, 64, 67]) a.piano.note(m, 0.7, { at: at(0, -0.4, 0.8) }); }, 800); a.piano.setPedal(0); const w = a.loop('water_stream', { at: at(0.7, -0.4, 0), gain: 0.6 }); await said('tap 0.8 m', () => {}, 900); w.stop(); await said('everything at once', () => { for (let i = 0; i < 12; i++) a.play(['break_glass', 'door_slam', 'car_door_close'][i % 3], { at: at(0.4, 0, 0.2), gain: 1 }); }, 450);
+    a.mix.clip.disconnect(an); await wait(3000); out.after = a.stats(); run = false; clearInterval(beat); const t2 = performance.now(); for (let i = 0; i < 300; i++) { sys.time += 0.016; a.update(0.016); } out.updateMs = +((performance.now() - t2) / 300).toFixed(4); out.errors = (house.errors ?? []).filter((e) => /audio/i.test(e.where + e.message)).map((e) => e.where + ': ' + e.message); return out;`);
+  log(JSON.stringify(r, null, 1));
+  const loud = r['everything at once']; if (r.bad.length || r.errors?.length || !(loud?.peak <= 0)) { log('FAILED'); process.exitCode = 1; } else log('browser check passed');
+};

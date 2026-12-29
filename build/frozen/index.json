@@ -1,0 +1,132 @@
+{
+ "v": 2,
+ "made": "2026-12-28T04:43:55.828Z",
+ "rooms": {
+  "ext_house": {
+   "file": "ext_house.ad20c9de43.bin",
+   "key": "2|c968c09e2768c005|rooms/ext_house.glb|2|tz8oeu4nzp",
+   "code": "d2dda0e82e25",
+   "bytes": 72624
+  },
+  "ext_street": {
+   "file": "ext_street.be791a5e93.bin",
+   "key": "2|ce8b5e60eae35a3f|rooms/ext_street.glb|2|ufk5wkctu9",
+   "code": "d2dda0e82e25",
+   "bytes": 256146
+  },
+  "ext_yard": {
+   "file": "ext_yard.445c1e1984.bin",
+   "key": "2|0d484e0db6e956e4|rooms/ext_yard.glb|2|ibne8a7bvj",
+   "code": "d2dda0e82e25",
+   "bytes": 363042
+  },
+  "f1_dining": {
+   "file": "f1_dining.397d6be266.bin",
+   "key": "2|f458f82e495877b7|rooms/f1_dining.glb|2|byvj8w2e36",
+   "code": "d2dda0e82e25",
+   "bytes": 102235
+  },
+  "f1_foyer": {
+   "file": "f1_foyer.fd696582a7.bin",
+   "key": "2|9be19dbfae4af7ef|rooms/f1_foyer.glb|2|iudv45hc1r",
+   "code": "d2dda0e82e25",
+   "bytes": 237170
+  },
+  "f1_kitchen": {
+   "file": "f1_kitchen.34ab160eca.bin",
+   "key": "2|a6e959fb3b7225a5|rooms/f1_kitchen.glb|2|164utj56urw",
+   "code": "d2dda0e82e25",
+   "bytes": 2109786
+  },
+  "f1_laundry": {
+   "file": "f1_laundry.d989ac8510.bin",
+   "key": "2|e0a3e297f6b6e839|rooms/f1_laundry.glb|2|fd422d005t",
+   "code": "d2dda0e82e25",
+   "bytes": 418273
+  },
+  "f1_living": {
+   "file": "f1_living.2b61ef1fe2.bin",
+   "key": "2|3be06873b6432c2b|rooms/f1_living.glb|2|aigpbihjte",
+   "code": "d2dda0e82e25",
+   "bytes": 411366
+  },
+  "f1_mudhall": {
+   "file": "f1_mudhall.6f5327e9dc.bin",
+   "key": "2|01ab9755388d8426|rooms/f1_mudhall.glb|2|10oo90uvzcs",
+   "code": "d2dda0e82e25",
+   "bytes": 318103
+  },
+  "f1_powder": {
+   "file": "f1_powder.b621014506.bin",
+   "key": "2|127d676b2375d30a|rooms/f1_powder.glb|2|5evchqk1y5",
+   "code": "d2dda0e82e25",
+   "bytes": 63999
+  },
+  "f1_study": {
+   "file": "f1_study.758098b040.bin",
+   "key": "2|62da129edda362c9|rooms/f1_study.glb|2|1276s2tr9km",
+   "code": "d2dda0e82e25",
+   "bytes": 473224
+  },
+  "f2_closet": {
+   "file": "f2_closet.02c2f520be.bin",
+   "key": "2|f60e625b59a7ea26|rooms/f2_closet.glb|2|10mfgmrhhed",
+   "code": "d2dda0e82e25",
+   "bytes": 747207
+  },
+  "f2_guest": {
+   "file": "f2_guest.b762538f8b.bin",
+   "key": "2|3e215b135b72b227|rooms/f2_guest.glb|2|xm9dcwwho3",
+   "code": "d2dda0e82e25",
+   "bytes": 363532
+  },
+  "f2_hall": {
+   "file": "f2_hall.f47de4058a.bin",
+   "key": "2|29400a6be90ab0a3|rooms/f2_hall.glb|2|9f13vmaq3l",
+   "code": "d2dda0e82e25",
+   "bytes": 192866
+  },
+  "f2_hallbath": {
+   "file": "f2_hallbath.460c95bf9c.bin",
+   "key": "2|8d37f1a94aeca6b5|rooms/f2_hallbath.glb|2|xhd0wmcwrg",
+   "code": "d2dda0e82e25",
+   "bytes": 179441
+  },
+  "f2_kid": {
+   "file": "f2_kid.38b480d61f.bin",
+   "key": "2|ede772cfb0c88442|rooms/f2_kid.glb|2|17cui9yqnj8",
+   "code": "d2dda0e82e25",
+   "bytes": 401312
+  },
+  "f2_office": {
+   "file": "f2_office.c09426e95e.bin",
+   "key": "2|43663f90397d55b8|rooms/f2_office.glb|2|w7jd1fj84d",
+   "code": "d2dda0e82e25",
+   "bytes": 419182
+  },
+  "f2_primary": {
+   "file": "f2_primary.fa0071e73e.bin",
+   "key": "2|c5d8c5f77aea67b1|rooms/f2_primary.glb|2|rg72isbdvy",
+   "code": "d2dda0e82e25",
+   "bytes": 474822
+  },
+  "f2_primary_bath": {
+   "file": "f2_primary_bath.6f965b6bfa.bin",
+   "key": "2|6f35df6f5b798d69|rooms/f2_primary_bath.glb|2|bvj4p2bvxk",
+   "code": "d2dda0e82e25",
+   "bytes": 202540
+  },
+  "f3_loft": {
+   "file": "f3_loft.6a789a697a.bin",
+   "key": "2|deb1bc19545e8f2f|rooms/f3_loft.glb|2|1295qoi1gc4",
+   "code": "d2dda0e82e25",
+   "bytes": 465090
+  },
+  "garage": {
+   "file": "garage.618e636db7.bin",
+   "key": "2|778b6e566876c0e6|rooms/garage.glb|2|13v1ygrxef3",
+   "code": "d2dda0e82e25",
+   "bytes": 953230
+  }
+ }
+}

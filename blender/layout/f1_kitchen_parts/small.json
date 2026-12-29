@@ -1,0 +1,99 @@
+{
+  "about": "Written by cook/lanes/D/dress_kitchen/settle.mjs from plan.mjs, poses at rest. Change the plan, not this file. Placed by small.py.",
+  "moves": [],
+  "groups": [
+    { "why": "End of the west counter, \"the dump\": whoever comes in lays it here. The tax letter is on top, because Jess put it there this morning.", "items": [
+      {"id":"kd_mail_seeds","asset":"small/kd_paper","params":{"kind":"seeds"},"seed":1,"at":[0.2514,10.4017,0.9197],"rot":101},
+      {"id":"kd_mail_otters","asset":"small/kd_paper","params":{"kind":"otters"},"seed":7,"at":[0.318,10.088,0.9197],"rot":82},
+      {"id":"kd_mail_vet","asset":"small/kd_paper","params":{"kind":"vet"},"seed":8,"at":[0.2461,10.0462,0.9197],"rot":117.16},
+      {"id":"kd_mail_bank","asset":"small/mail","params":{"kind":"envelope","n":2},"seed":3,"at":[0.598,10.19,0.9205],"rot":99},
+      {"id":"kd_mail_colloway","asset":"small/kd_paper","params":{"kind":"colloway"},"seed":2,"at":[0.6267,10.2158,0.9221],"rot":85.85},
+      {"id":"kd_mail_tax","asset":"small/kd_paper","params":{"kind":"tax"},"seed":9,"at":[0.3944,10.2697,0.9197],"rot":85.88},
+      {"id":"kd_mail_sticky","asset":"small/kd_paper","params":{"kind":"sticky"},"seed":2,"at":[0.3062,10.3123,0.9225],"rot":80.25},
+      {"id":"kd_mail_gutter","asset":"small/kd_paper","params":{"kind":"gutter"},"seed":5,"at":[0.532,10.452,0.9197],"rot":63},
+      {"id":"kd_mail_coupon","asset":"small/kd_paper","params":{"kind":"coupon"},"seed":4,"at":[0.588,10.4458,0.9197],"rot":111.96},
+      {"id":"kd_mail_torn","asset":"small/mail","params":{"kind":"envelope","n":4},"seed":6,"at":[0.2887,10.5562,0.921],"rot":[-1.58,-0.04,9.05]},
+      {"id":"kd_scrap","asset":"small/desk_bits","params":{"kind":"scrap","n":1},"seed":1,"at":[0.6898,10.329,0.9215],"rot":[8.33,1.19,78.12]},
+      {"id":"kd_photo_beach","asset":"small/kd_paper","params":{"kind":"photo_beach"},"seed":1,"at":[0.6124,9.9914,0.9197],"rot":83.89},
+      {"id":"kd_photo_snow","asset":"small/kd_paper","params":{"kind":"photo_snow"},"seed":2,"at":[0.5584,10.0215,0.9197],"rot":98.83},
+      {"id":"kd_plumber_card","asset":"small/card","params":{"kind":"business","n":0},"seed":1,"at":[0.455,10.04,0.9205],"rot":71}
+    ] },
+    { "why": "What came out of pockets after the bridge: Mark drove, Jess paid the coffee.", "items": [
+      {"id":"kd_bridge_card","asset":"small/kd_paper","params":{"kind":"bridge"},"seed":1,"at":[0.5,10.655,0.9197],"rot":102},
+      {"id":"kd_keys_suv","asset":"small/key_ring","params":{"n":1},"seed":2,"at":[0.555,10.8,0.9199],"rot":[0.03,0,24]},
+      {"id":"kd_flag_kitchen","asset":"small/kd_bits","params":{"kind":"paper_flag"},"seed":1,"at":[0.262,10.8,0.92],"rot":101},
+      {"id":"kd_receipt_market","asset":"small/receipt","params":{"n":0},"seed":3,"at":[0.3951,10.9451,0.9217],"rot":[1.61,0.81,74.06]},
+      {"id":"kd_sunglasses","asset":"small/glasses","params":{"kind":"sun","n":0,"state":"folded"},"seed":1,"at":[0.6099,10.9051,0.9179],"rot":[0.46,0,65.99]},
+      {"id":"kd_receipt_coffee","asset":"small/receipt","params":{"n":2},"seed":1,"at":[0.64,11.05,0.9205],"rot":128},
+      {"id":"kd_loyalty","asset":"small/card","params":{"kind":"loyalty"},"seed":1,"at":[0.52,11.045,0.9205],"rot":17},
+      {"id":"kd_coins","asset":"small/coins","params":{"kind":"few","n":1},"seed":2,"at":[0.668,10.69,0.9205],"rot":20},
+      {"id":"kd_balm","asset":"small/toiletries","params":{"kind":"lip_balm"},"seed":1,"at":[0.69,10.79,0.92],"rot":37},
+      {"id":"kd_gum","asset":"small/desk_bits","params":{"kind":"wrapper"},"seed":1,"at":[0.455,10.835,0.9205],"rot":141},
+      {"id":"kd_screws","asset":"small/fasteners","params":{"kind":"screws","n":4,"r":0.03},"seed":5,"at":[0.69,10.56,0.92],"rot":0},
+      {"id":"kd_speaker","asset":"small/speaker","params":{"n":0},"seed":1,"at":[0.185,11.05,0.9205],"rot":62},
+      {"id":"kd_battery_a","asset":"small/battery","params":{"kind":"aa"},"seed":1,"at":[0.3,11.0901,0.9199],"rot":[12.85,0,33]},
+      {"id":"kd_battery_b","asset":"small/battery","params":{"kind":"aa"},"seed":2,"at":[0.3251,11.1201,0.9199],"rot":[-12.85,0,151]}
+    ] },
+    { "why": "Camp form, half filled in; the envelope for the six dollars is still empty.", "items": [
+      {"id":"kd_camp_env","asset":"small/kd_paper","params":{"kind":"camp_env"},"seed":1,"at":[0.385,9.64,0.9197],"rot":81},
+      {"id":"kd_camp_form","asset":"small/sheet","params":{"n":3},"seed":2,"at":[0.4049,9.815,0.9224],"rot":[1.35,0.22,93.98]},
+      {"id":"kd_pen_black","asset":"small/pen","params":{"kind":"click","n":0},"seed":1,"at":[0.505,9.8454,0.9227],"rot":[45.9,-1.03,151.92]},
+      {"id":"kd_pen_gel","asset":"small/pen","params":{"kind":"gel","n":0,"cap":false},"seed":2,"at":[0.6399,9.6402,0.92],"rot":[-15.02,0,23.98]},
+      {"id":"kd_paperclip","asset":"small/clips","params":{"kind":"clip"},"seed":1,"at":[0.655,9.88,0.9205],"rot":118},
+      {"id":"kd_scissors","asset":"small/scissors","params":{"n":0},"seed":1,"at":[0.662,9.805,0.9197],"rot":97.07},
+      {"id":"kd_dock","asset":"small/charger","params":{"kind":"dock"},"seed":1,"at":[0.19,9.65,0.9202],"rot":[-0.18,0.31,98]},
+      {"id":"kd_earbuds","asset":"small/earbuds","params":{"n":0},"seed":1,"at":[0.189,9.652,0.9285],"rot":141}
+    ] },
+    { "why": "Behind the towel that somebody dropped (topic cookware): Biscuit got something for waiting, the bag was cut open and the clip is gone.", "items": [
+      {"id":"kd_treats","asset":"small/inside_wraps","params":{"kind":"treats"},"seed":1,"at":[0.1847,9.235,0.9206],"rot":[2.05,0,78.42]},
+      {"id":"kd_biscuits","asset":"small/dog_things","params":{"kind":"biscuits","n":2},"seed":1,"at":[0.198,9.42,0.92],"rot":40},
+      {"id":"kd_flashlight","asset":"small/flashlight","params":{"kind":"metal"},"seed":1,"at":[0.17,9.055,0.92],"rot":87},
+      {"id":"kd_handcream","asset":"small/toiletries","params":{"kind":"hand_cream","stand":true},"seed":1,"at":[0.16,8.905,0.92],"rot":75}
+    ] },
+    { "why": "Window over the sink: rings off before the dishes, a seed packet that was opened in May.", "items": [
+      {"id":"kd_rings","asset":"small/kd_bits","params":{"kind":"ring_dish"},"seed":1,"at":[0.086,7.93,1.145],"rot":20},
+      {"id":"kd_seed_packet","asset":"small/garden_things","params":{"kind":"seed_packet","n":1,"torn":true},"seed":1,"at":[0.088,8.768,1.145],"rot":7},
+      {"id":"kd_hairtie_faucet","asset":"small/kd_bits","params":{"kind":"hair_tie_on","r":0.02},"at":[0.175,8,0.9246],"rot":0}
+    ] },
+    { "why": "Island, side of the stools. Stool 1: Mark, phone on the cable, his cap. Stool 2: today's Courier beside his mug. Stool 3 and 4: Nora's hair tie, Theo with his orange juice and the jar for bugs.", "items": [
+      {"id":"kd_phone_mark","asset":"small/phone","params":{"n":0},"seed":1,"at":[2.8,7.4,0.9205],"rot":82},
+      {"id":"kd_phone_brick","asset":"small/charger","params":{"kind":"brick","drop":0.45},"at":[2.256,7.0325,0.6805],"rot":0},
+      {"id":"kd_phone_cord","asset":"small/charger","params":{"kind":"cord","points":[[2.256,7.0255,0.231],[2.262,7.018,0.15],[2.3,7,0.095],[2.352,6.985,0.13],[2.402,6.978,0.3],[2.441,6.98,0.6],[2.468,6.988,0.85],[2.476,6.9958,0.905],[2.48,6.9974,0.919],[2.486,7.0045,0.9226],[2.502,7.02,0.922],[2.55,7.058,0.9219],[2.66,7.16,0.9219],[2.8,7.255,0.9219],[2.925,7.3,0.9219],[2.958,7.36,0.9219],[2.93,7.396,0.9222],[2.8935,7.3915,0.9241]]},"at":[0,0,0],"rot":0},
+      {"id":"kd_cap_mark","asset":"small/clothes","params":{"kind":"cap","color":0},"seed":1,"at":[2.47,7.405,0.92],"rot":205},
+      {"id":"kd_newspaper","asset":"small/newspaper","params":{"state":"quarter"},"seed":1,"at":[3.02,7.9,0.9205],"rot":84},
+      {"id":"kd_pen_crossword","asset":"small/pen","params":{"kind":"stick","n":1,"cap":false},"seed":1,"at":[3.05,8.09,0.92],"rot":[15,0,14]},
+      {"id":"kd_rubber_band","asset":"small/clips","params":{"kind":"band"},"seed":1,"at":[3.13,7.75,0.9205],"rot":15},
+      {"id":"kd_hairtie","asset":"small/toiletries","params":{"kind":"hair_tie","n":1,"color":1},"seed":1,"at":[3.115,8.64,0.92],"rot":0},
+      {"id":"kd_bug_jar","asset":"small/kd_bits","params":{"kind":"bug_jar"},"seed":1,"at":[2.965,9.285,0.92],"rot":15},
+      {"id":"kd_magnifier","asset":"small/kd_bits","params":{"kind":"magnifier"},"seed":1,"at":[3.14,9.38,0.92],"rot":10},
+      {"id":"kd_moons","asset":"small/kd_bits","params":{"kind":"moons","n":3,"spread":0.05},"seed":1,"at":[3.095,9.17,0.92],"rot":0},
+      {"id":"kd_bottle_nora","asset":"small/drink_bottles","params":{"kind":"steel","color":1},"seed":1,"at":[2.175,7.215,0.92],"rot":40},
+      {"id":"kd_jotter","asset":"small/note","params":{"kind":"jotter"},"seed":1,"at":[2.42,7.725,0.9205],"rot":-84},
+      {"id":"kd_jotter_pencil","asset":"small/pen","params":{"kind":"pencil","n":1},"seed":1,"at":[2.405,7.615,0.92],"rot":[-15.57,0,8]}
+    ] },
+    { "why": "Coffee corner: what is left of breakfast. Machine, toaster and mugs come from others.", "items": [
+      {"id":"kd_bread_clip","asset":"small/desk_bits","params":{"kind":"bread_clip","n":1},"seed":1,"at":[4.272,5.43,0.9205],"rot":33},
+      {"id":"kd_twist_tie","asset":"small/desk_bits","params":{"kind":"twist_tie","n":0},"seed":1,"at":[3.8,5.425,0.9205],"rot":12}
+    ] },
+    { "why": "Floor. Bowls on the free wall towards the slider, never in the way; the market bag still waits with three cans; toys roll under the island, not into the path.", "items": [
+      {"id":"kd_dog_water","asset":"small/dog_things","params":{"kind":"bowl","fill":2},"seed":1,"at":[4.92,11.5,0],"rot":12},
+      {"id":"kd_dog_food","asset":"small/dog_things","params":{"kind":"bowl","fill":0},"seed":2,"at":[5.175,11.452,0],"rot":77},
+      {"id":"kd_dog_drops","asset":"small/kd_bits","params":{"kind":"drops","n":9,"r":0.11},"seed":1,"at":[4.855,11.33,0],"rot":0},
+      {"id":"kd_dog_drops_2","asset":"small/kd_bits","params":{"kind":"drops","n":4,"r":0.05},"seed":2,"at":[5.03,11.29,0],"rot":60},
+      {"id":"kd_dog_rope","asset":"small/dog_things","params":{"kind":"rope"},"seed":1,"at":[5.52,11.33,0],"rot":64},
+      {"id":"kd_moon_crushed","asset":"small/kd_bits","params":{"kind":"crushed"},"seed":1,"at":[3.285,7.395,0],"rot":0},
+      {"id":"kd_moon_floor","asset":"small/kd_bits","params":{"kind":"moons","n":1},"seed":4,"at":[3.335,7.48,0],"rot":0},
+      {"id":"kd_toy_car","asset":"small/toys","params":{"kind":"car","model":1,"color":0},"seed":1,"at":[3.055,8.56,0],"rot":128},
+      {"id":"kd_tennis_ball","asset":"small/balls","params":{"kind":"tennis"},"seed":1,"at":[3.035,9.66,0],"rot":0},
+      {"id":"kd_grocery_bag","asset":"small/bags","params":{"kind":"shopper","art":0},"seed":1,"at":[4.59,5.098,0],"rot":86},
+      {"id":"kd_grocery_can_a","asset":"food/pack_can","params":{"kind":"corn"},"seed":5,"at":[4.545,5,0.0095],"rot":200},
+      {"id":"kd_grocery_can_b","asset":"food/pack_can","params":{"kind":"blackbeans"},"seed":6,"at":[4.6267,5.0525,0.0073],"rot":[-0.02,-0.01,74.96]},
+      {"id":"kd_grocery_can_c","asset":"food/pack_can","params":{"kind":"northern"},"seed":7,"at":[4.5724,5.2067,0.0074],"rot":[0.02,0.01,-50.3]}
+    ] },
+    { "why": "On the wall beside the larder and inside the cupboard with the spices.", "items": [
+      {"id":"kd_calendar","asset":"small/wall_calendar","params":{"n":0},"seed":1,"at":[0.1002,6.02,1.72],"rot":90},
+      {"id":"kd_sitter_list","asset":"small/kd_paper","params":{"kind":"sitter"},"seed":1,"at":[2.03,11.3822,2.085],"rot":[0,1.2,180]},
+      {"id":"kd_kitchen_numbers","asset":"small/kd_paper","params":{"kind":"butter"},"seed":1,"at":[1.69,11.3822,1.7],"rot":[0,-2.1,180]}
+    ] }
+  ]
+}

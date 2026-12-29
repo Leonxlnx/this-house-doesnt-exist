@@ -1,0 +1,17 @@
+{
+  "_about": "Personal and household things (Lane D, key small_home, pack blender/assets/small). shm_print is ONE picture sheet with all prints, labels, photos, leather, felt and 72 plain colours: cook/lanes/D/tools_small_home/atlas.mjs draws it, blender/assets/small/atlas_small_home_common.py knows the places. Everything hard and not metal uses it. Cloth: tinted versions of finished fabrics.",
+
+  "shm_print": { "maps": { "col": "assets-src/generated/d_small_home/col.png", "nrm": "assets-src/generated/d_small_home/nrm.png", "rough": "assets-src/generated/d_small_home/rough.png" }, "size": [1, 1], "res": { "col": 4096, "nrm": 2048, "orm": 1024 }, "rough": [0.0, 1.0], "normal": 1.0 },
+
+  "shm_knit_grey": { "extends": "liv_knit", "tint": [0.640, 0.645, 0.655] },
+  "shm_knit_rust": { "extends": "liv_knit", "tint": [0.660, 0.365, 0.270] },
+  "shm_knit_navy": { "extends": "liv_knit", "tint": [0.275, 0.335, 0.440] },
+  "shm_jersey": { "type": "fabric", "color": [0.845, 0.840, 0.825], "maps": { "col": "assets-src/generated/base/poplin_col.png", "nrm": "assets-src/polyhaven/cotton_jersey_2k/nrm.jpg" }, "size": [0.25, 0.25], "tint": [0.910, 0.905, 0.890], "rough": 0.93, "normal": 1.0, "sheen": 0.12 },
+  "shm_jersey_blue": { "extends": "shm_jersey", "color": [0.420, 0.500, 0.590], "tint": [0.460, 0.545, 0.645] },
+  "shm_twill_navy": { "extends": "shm_jersey", "color": [0.185, 0.225, 0.310], "maps": { "col": "assets-src/generated/base/poplin_col.png", "nrm": "assets-src/polyhaven/stretch_poplin_2k/nrm.jpg" }, "size": [0.29, 0.28], "tint": [0.200, 0.245, 0.335], "rough": 0.80, "sheen": 0.08 },
+  "shm_twill_olive": { "extends": "shm_twill_navy", "color": [0.400, 0.410, 0.310], "tint": [0.430, 0.440, 0.330] },
+  "shm_plush": { "extends": "liv_teddy", "tint": [0.735, 0.560, 0.405], "size": [0.20, 0.20] },
+  "shm_plaid": { "type": "fabric", "maps": { "col": "assets-src/generated/d_small_home/plaid_col.png", "nrm": "assets-src/generated/d_small_home/plaid_nrm.png" }, "size": [0.24, 0.24], "rough": 0.95, "normal": 0.9, "sheen": 0.25 },
+  "shm_amber": { "extends": "glass_amber", "thin": true, "color": [0.955, 0.520, 0.170] },
+  "shm_led": { "type": "emissive", "color": [0.30, 0.05, 0.04], "emissive": [1.0, 0.16, 0.08], "strength": 1.6, "rough": 0.3 }
+}

@@ -1,0 +1,4 @@
+{
+  "_about": "Part dress_kitchen (cook/lanes/D/dress_kitchen.md). kd_atlas holds every print and tint of blender/assets/small/kd_*.py in one picture (assets-src/generated/d_dress_kitchen/make.mjs, cells in atlas.json): letters of the family pile, notes, Theo's week, flag, coffee house bag. UV 0-1 on the whole sheet.",
+  "kd_atlas": { "color": [0.72, 0.70, 0.65], "maps": { "col": "assets-src/generated/d_dress_kitchen/col.png", "nrm": "assets-src/generated/d_dress_kitchen/nrm.png", "rough": "assets-src/generated/d_dress_kitchen/rough.png", "metal": "assets-src/generated/d_dress_kitchen/metal.png" }, "size": [1, 1], "res": { "col": 4096, "nrm": 2048, "orm": 1024 }, "rough": [0.0, 1.0], "normal": 1.0 }
+}

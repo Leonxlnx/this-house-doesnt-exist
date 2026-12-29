@@ -1,0 +1,4 @@
+{
+  "small_prints": { "color": [0.90, 0.88, 0.83], "maps": { "col": "assets-src/generated/e_detail_small/atlas.png" }, "size": [1, 1], "res": 1024, "rough": 0.62 },
+  "garage_epoxy": { "color": [0.64, 0.64, 0.62], "maps": { "col": "assets-src/generated/e_detail_small/flake_col.png", "nrm": "assets-src/generated/base/powder_nrm.png", "rough": "assets-src/generated/base/smudge.png" }, "size": [1.2, 1.2], "res": 1024, "rough": [0.17, 0.36], "normal": 0.18 }
+}

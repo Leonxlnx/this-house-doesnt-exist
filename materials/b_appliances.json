@@ -1,0 +1,17 @@
+{
+  "_note": "Topic appliances (lane B): dishwasher and small machines on the counter. Print atlas: cook/tools_b/appliances_tex.mjs. Steel of the door is fridge_steel (same maker, Halvorn); wire and dark holes come from b_range.json; everything else from kitchen.json. Nothing here was seen yet (rendering was paused).",
+  "appliances_print": {"type": "decal", "color": [0.5, 0.5, 0.5], "maps": {"col": "assets-src/generated/b_appliances/print.png"}, "size": [1, 1], "rough": 0.46, "res": {"col": 2048}},
+  "appliances_tub": {"extends": "stainless_brushed", "color": [0.735, 0.735, 0.728], "size": [0.4, 1.2], "rough": [0.24, 0.46], "normal": 0.18},
+  "appliances_rack": {"color": [0.545, 0.555, 0.565], "maps": {"nrm": "assets-src/generated/base/grain_nrm.png"}, "size": [0.05, 0.05], "rough": 0.40, "normal": 0.25},
+  "appliances_enamel": {"extends": "enamel_white", "color": [0.560, 0.660, 0.630], "tint": [0.560, 0.660, 0.630], "rough": [0.08, 0.30], "normal": 0.35, "size": [0.25, 0.25]},
+  "appliances_steel": {"extends": "stainless_brushed", "size": [0.18, 0.5], "rough": [0.20, 0.40], "normal": 0.3},
+  "appliances_coil": {"color": [0.345, 0.335, 0.325], "metal": 1, "rough": 0.62},
+  "appliances_clear": {"type": "glass", "thin": true, "color": [0.945, 0.955, 0.958], "rough": 0.055, "ior": 1.55},
+  "appliances_filter": {"color": [0.735, 0.600, 0.430], "maps": {"nrm": "assets-src/generated/base/grain_nrm.png"}, "size": [0.04, 0.04], "rough": 0.92, "normal": 0.5},
+  "appliances_grounds": {"color": [0.155, 0.095, 0.060], "maps": {"nrm": "assets-src/generated/base/grain_nrm.png"}, "size": [0.02, 0.02], "rough": 0.55, "normal": 1.4},
+  "appliances_crumb": {"color": [0.700, 0.500, 0.270], "rough": 0.90},
+  "appliances_led_red": {"type": "emissive", "color": [0.300, 0.060, 0.045], "emissive": [1.0, 0.16, 0.06], "strength": 2.0, "rough": 0.25},
+  "appliances_led_blue": {"type": "emissive", "color": [0.560, 0.640, 0.720], "emissive": [0.25, 0.60, 1.0], "strength": 2.0, "rough": 0.25},
+  "appliances_label": {"color": [0.6, 0.5, 0.4], "maps": {"col": "assets-src/generated/b_appliances/print.png"}, "size": [1, 1], "rough": 0.58, "res": {"col": 2048}},
+  "appliances_clock": {"type": "screen", "color": [0.030, 0.030, 0.034], "maps": {"emit": "assets-src/generated/b_range/disp_range.png"}, "size": [1, 1], "strength": 1.4, "rough": 0.06}
+}

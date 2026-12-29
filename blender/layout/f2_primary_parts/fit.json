@@ -1,0 +1,30 @@
+{
+ "note": "dress_up, 26 Dec (STYLE.md): fewer and finer things. Undo: cook/snapshots/dress_up",
+ "leave": {
+  "charger_bed": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_lb_primary_tie_bed": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_lb_primary_tie_book": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_lb_primary_tie_1": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_lb_primary_tie_2": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_lb_primary_gum": "litter (level 5)",
+  "sm_lb_primary_tie": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_lb_primary_gum_2": "litter (level 5)",
+  "sm_lb_primary_button": "litter (level 5)",
+  "sm_lb_primary_fell_quarter": "litter (level 5)",
+  "sm_lb_primary_fell_receipt": "litter (level 5)",
+  "sm_lb_primary_fell_dime": "litter (level 5)",
+  "sm_lb_primary_tie_table": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_primary_charger": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_primary_dumbbell": "heavy and hidden at the standard level: its shadow would stay on the floor",
+  "traces_f2_primary": "a mark or a melted thing, hidden at the standard level: its shadow would stay",
+  "sm_primary_cushion": "cushion on the floor, it also hung 26 mm in the air"
+ },
+ "move": [
+  {"id": "bed_euro_r", "was": [5.3149, 9.0136, 4.2976], "by": [-0.008, 0, 0.0029], "near": 0.0011, "why": "clash_up: 23 mm in the mattress and the headboard"},
+  {"id": "bed_euro_l", "was": [5.297, 9.9357, 4.2965], "by": [0.006, 0, 0.0026], "near": 0.0011, "why": "clash_up: 23 mm in the mattress"},
+  {"id": "bed_sleep_l", "was": [5.0886, 9.9149, 4.1768], "by": [0, 0, 0.02], "near": 0.0011, "why": "clash_up: 20 mm in the mattress"},
+  {"id": "sm_primary_card", "was": [2.84, 11.7515, 4.0955], "by": [0.078, 0, 0], "near": 0.0011, "why": "clash_up: leaned in the post of the window"},
+  {"id": "bed_lumbar", "was": [4.8612, 9.45, 4.1594], "by": [-0.040, 0, 0], "near": 0.0011, "why": "clash_up: 23 mm in the sleeping pillow behind it"},
+  {"id": "sm_lb_primary_glasses", "was": [1.5366, 11.1223, 3.9508], "by": [0, 0, -0.0026], "near": 0.0011, "why": "clash_up: 2.6 mm over the book"}
+ ]
+}

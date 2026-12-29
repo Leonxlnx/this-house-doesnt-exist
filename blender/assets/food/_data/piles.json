@@ -1,0 +1,10 @@
+{"fruit":[{"asset":"fruit","seed":1,"params":{"kind":"orange","tag":true},"at":[0.06714,0.00795,0.02537],"rot":[-44.747,5.538,52.919]},
+{"asset":"fruit","seed":2,"params":{"kind":"apple"},"at":[-0.05434,0.03689,0.0195],"rot":[-24.823,-2.506,-165.226]},
+{"asset":"fruit","seed":5,"params":{"kind":"apple","tag":true},"at":[0.03293,-0.04922,0.01823],"rot":[-17.692,-11.324,49.216]},
+{"asset":"fruit","seed":4,"params":{"kind":"orange"},"at":[0.02265,0.0687,0.04589],"rot":[36.774,37.224,-153.215]},
+{"asset":"fruit","seed":3,"params":{"kind":"apple_green"},"at":[-0.04459,-0.0306,0.03717],"rot":[25.413,30.915,-75.069]},
+{"asset":"fruit","seed":6,"params":{"kind":"avocado"},"at":[0.00763,0.03316,0.11496],"rot":[101.799,-71.975,-17.642]}],"onions":[{"asset":"vegetable","seed":1,"params":{"kind":"onion"},"at":[0.01364,-0.0015,0.01334],"rot":[-22.936,5.49,16.249]},
+{"asset":"vegetable","seed":2,"params":{"kind":"garlic"},"at":[-0.03212,0.00763,0.04396],"rot":[-50.588,32.738,149.69]},
+{"asset":"vegetable","seed":3,"params":{"kind":"garlic"},"at":[-0.00547,-0.02751,0.04192],"rot":[-50.236,-31.292,141.522]}],"dining":[{"asset":"fruit","seed":7,"params":{"kind":"banana_a"},"at":[0.03927,0.07442,0.03642],"rot":[-21.9,-6.405,138.098]},
+{"asset":"fruit","seed":8,"params":{"kind":"banana_c"},"at":[-0.01183,0.05248,0.05034],"rot":[-2.531,26.499,155.002]},
+{"asset":"fruit","seed":9,"params":{"kind":"lemon"},"at":[0.06454,-0.04609,0.06371],"rot":[-141.661,-52.533,99.349]}]}

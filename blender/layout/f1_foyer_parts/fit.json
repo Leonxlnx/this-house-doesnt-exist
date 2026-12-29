@@ -1,0 +1,61 @@
+{
+ "leave": {
+  "in_fr_3": "Mark's old wallet lies on the console already (FAMILY f1_foyer 2, fs_wallet_old); a second one in the drawer under it tells the same thing twice",
+  "cl_bag_of_bags": "never in view (tidiness 4 and 5)",
+  "cl_hook_bags": "its hook: nothing hangs on it any more",
+  "cl_battery_dead_0": "never in view (tidiness 4 and 5)",
+  "cl_battery_dead_1": "never in view (tidiness 4 and 5)",
+  "cl_bow": "never in view (tidiness 4 and 5)",
+  "cl_bulb_dead": "never in view (tidiness 4 and 5)",
+  "cl_hair_tie_stairs": "never in view (tidiness 4 and 5)",
+  "cl_lights": "never in view (tidiness 4 and 5)",
+  "cl_mitten": "never in view (tidiness 4 and 5)",
+  "cl_penny": "never in view (tidiness 4 and 5)",
+  "cl_photo_0": "never in view (tidiness 4 and 5)",
+  "cl_photo_1": "never in view (tidiness 4 and 5)",
+  "cl_ribbon": "never in view (tidiness 4 and 5)",
+  "cl_shuttle": "never in view (tidiness 4 and 5)",
+  "cl_tennis_ball": "never in view (tidiness 4 and 5)",
+  "cl_traces": "never in view (tidiness 4 and 5)",
+  "cl_tube": "never in view (tidiness 4 and 5)",
+  "fs_brick_way_0": "never in view (tidiness 4 and 5)",
+  "fs_brick_way_1": "never in view (tidiness 4 and 5)",
+  "fs_bulb_sleeve": "never in view (tidiness 4 and 5)",
+  "fs_button": "never in view (tidiness 4 and 5)",
+  "fs_dime": "never in view (tidiness 4 and 5)",
+  "fs_dog_tag": "never in view (tidiness 4 and 5)",
+  "fs_glove": "never in view (tidiness 4 and 5)",
+  "fs_mailer": "never in view (tidiness 4 and 5)",
+  "fs_maple_0": "never in view (tidiness 4 and 5)",
+  "fs_maple_1": "never in view (tidiness 4 and 5)",
+  "fs_parcel_filters": "never in view (tidiness 4 and 5)",
+  "fs_penny": "never in view (tidiness 4 and 5)",
+  "fs_quarter": "never in view (tidiness 4 and 5)",
+  "fs_screw": "never in view (tidiness 4 and 5)",
+  "fs_sneakers_mark": "never in view (tidiness 4 and 5)",
+  "fs_sock_stairs": "never in view (tidiness 4 and 5)",
+  "fs_stamps": "never in view (tidiness 4 and 5)",
+  "fs_trowel": "never in view (tidiness 4 and 5)",
+  "fs_wagon": "never in view (tidiness 4 and 5)",
+  "in_fl_5": "never in view (tidiness 4 and 5)",
+  "in_fl_6": "never in view (tidiness 4 and 5)",
+  "in_fl_7": "never in view (tidiness 4 and 5)",
+  "in_fr_12": "never in view (tidiness 4 and 5)",
+  "in_fr_13": "never in view (tidiness 4 and 5)",
+  "in_fr_14": "never in view (tidiness 4 and 5)",
+  "in_fr_15": "never in view (tidiness 4 and 5)",
+  "traces_f1_foyer": "never in view (tidiness 4 and 5)"
+ },
+ "move": [
+  {"id": "lamp_foyer", "was": [4.829, 0.985], "by": [0.012, 0, 0], "why": "the shade reached 8 mm into the wall; 4 mm of air now"}
+ ],
+ "set": [
+  {"id": "fs_doormat", "scale": [1, 1, 0.86], "why": "19 mm high under a leaf with 18 mm of air: worn down to 16"}
+ ],
+ "add": [
+  {"id": "fit_foy_pier", "asset": "decor/frame_art", "at": [8.2, 0.1005, 3.2], "rot": 180, "seed": 4, "params": {"art": "boats", "w": 0.74, "mat": 0.065, "kind": "walnut", "tilt": 0}, "why": "STYLE foyer 3: ONE picture, 0.90 wide, below the middle of the stair window (x 7.70 to 8.70, sill 3.70), instead of two small ones"},
+  {"id": "fit_foy_dunes", "asset": "small/photo_frame", "at": [9.3395, 2.375, 3.66], "rot": -90, "seed": 5, "params": {"kind": "wall", "art": 3, "size": 1, "frame": 2}, "why": "east wall beside the upper flight, 1.42 m over the nosing line there (z 2.24)"},
+  {"id": "fit_foy_oakleaf", "asset": "decor/frame_art", "at": [9.3395, 2.985, 4.005], "rot": -90, "seed": 2, "params": {"art": "oakleaf", "w": 0.145, "mat": 0.03, "kind": "thin", "tilt": 0}, "why": "same wall, 1.36 m over the nosing line; close to the next one, far from the first"},
+  {"id": "fit_foy_blocks", "asset": "decor/frame_art", "at": [9.3395, 3.345, 4.33], "rot": -90, "seed": 9, "params": {"art": "blocks", "w": 0.21, "mat": 0.04, "kind": "walnut", "tilt": 0}, "why": "same wall, 1.44 m over the nosing line"}
+ ]
+}

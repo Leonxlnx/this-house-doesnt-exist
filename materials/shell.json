@@ -1,0 +1,5 @@
+{
+  "_about": "Interior shell pack (blender/shell/interior.py, stairs.py). shell_blocker: closed slabs hidden inside walls, floors and ceilings, they only cast shadows. Type screen keeps them out of the light maps. oak_beam: the oak of the floor, one step less yellow, because the ceiling beams get their light from the warm floor.",
+  "shell_blocker": { "type": "screen", "color": [0.06, 0.06, 0.06], "emissive": [0, 0, 0], "strength": 0, "rough": 1.0 },
+  "oak_beam": { "extends": "floor_oak", "tint": [0.9, 0.892, 0.88], "rough": [0.46, 0.66], "normal": 0.8 }
+}

@@ -1,0 +1,4 @@
+{
+  "_about": "Upstairs, loft, garage, porch, garden after cook/lanes/E/STYLE.md (part dress_up). Pictures: assets-src/generated/dress_up, made by build/t/dress_up/canopy_oat.py from the canopy of c_yard.json.",
+  "u_canopy": { "extends": "yard_canopy", "color": [0.62, 0.545, 0.43], "maps": { "col": "assets-src/generated/dress_up/canopy_oat.png" } }
+}

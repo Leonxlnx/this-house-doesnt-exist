@@ -1,0 +1,8 @@
+{
+  "note": "Two things of 3 mm that stood in the grass. The 50 plants and feet of clash_out (26 Dec) are in the layout since 27 Dec (OUT in ext_yard_parts/green.py), their lines did nothing any more and are gone (cook/snapshots/detail_out/r/moves_ext_yard.json)",
+  "moves": {
+    "os_y_can_green": {"by": [0, 0, 0.003]},
+    "os_y_bath_foot": {"by": [0, 0, 0.003]}
+  },
+  "hide": []
+}

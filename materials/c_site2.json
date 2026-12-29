@@ -1,0 +1,13 @@
+{
+  "_note": "Topic site, third pass. Mailbox: pictures of cook/lanes/C_tools/site_box.mjs, unrolled over the real part (uv 0..1), so scratches, chips and rust sit where the hems, rivets and hands are. Own file, so that c_site.json stays short.",
+  "site_box_skin": {"maps":{"col":"assets-src/generated/site/box_col.jpg","nrm":"assets-src/generated/site/box_nrm.jpg","rough":"assets-src/generated/site/box_rough.jpg"},"size":[1,1],"rough":[0,1],"normal":1},
+  "site_box_door": {"maps":{"col":"assets-src/generated/site/boxdoor_col.jpg","nrm":"assets-src/generated/site/boxdoor_nrm.jpg","rough":"assets-src/generated/site/boxdoor_rough.jpg"},"size":[1,1],"rough":[0,1],"normal":1},
+  "site_box_in": {"maps":{"col":"assets-src/generated/site/boxin_col.jpg","nrm":"assets-src/generated/site/boxin_nrm.jpg","rough":"assets-src/generated/site/boxin_rough.jpg"},"size":[0.3,0.3],"rough":[0,1],"normal":1},
+  "site_flag_worn": {"maps":{"col":"assets-src/generated/site/flag_col.jpg","nrm":"assets-src/generated/base/powder_nrm.png"},"size":[0.256,0.128],"rough":0.46,"normal":0.25},
+  "site_vinyl": {"color":[0.155,0.156,0.162],"rough":0.3},
+  "site_post_paint": {"maps":{"col":"assets-src/generated/site/postpaint_col.jpg","nrm":"assets-src/generated/site/postpaint_nrm.jpg"},"size":[0.2,0.4],"rough":0.52,"normal":1},
+  "site_post_foot": {"type":"decal","maps":{"col":"assets-src/generated/site/postfoot.png"},"size":[1,1],"rough":0.9},
+  "site_pages": {"maps":{"col":"assets-src/generated/site/pages_col.jpg","nrm":"assets-src/generated/site/pages_nrm.jpg"},"size":[0.06,0.0042],"rough":0.7,"normal":0.8},
+  "site_ply_board": {"extends":"k_plywood","tint":[0.84,0.80,0.74],"rough":[0.62,0.86]},
+  "site_batten": {"extends":"homes_cedar","tint":[0.86,0.84,0.80]}
+}

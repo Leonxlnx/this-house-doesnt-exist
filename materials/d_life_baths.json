@@ -1,0 +1,6 @@
+{
+  "_about": "Part life_baths (cook/lanes/D/life_baths.md): one picture sheet for everything of blender/assets/small/lw_*.py (assets-src/generated/d_life_baths/make.py, cells in atlas.json). lw_atlas = plastics and paper labels, lw_cloth = the same sheet as cloth, lw_terry_teal = Nora's towel.",
+  "lw_atlas": { "color": [0.7, 0.66, 0.6], "maps": { "col": "assets-src/generated/d_life_baths/col.png" }, "size": [1, 1], "res": { "col": 2048 }, "rough": 0.42 },
+  "lw_cloth": { "type": "fabric", "color": [0.5, 0.55, 0.5], "maps": { "col": "assets-src/generated/d_life_baths/col.png" }, "size": [1, 1], "res": { "col": 2048 }, "rough": 0.93, "sheen": 0.12 },
+  "lw_terry_teal": { "extends": "fam_terry_blue", "color": [0.17, 0.42, 0.42], "tint": [0.225, 0.545, 0.545] }
+}

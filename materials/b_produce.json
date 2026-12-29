@@ -1,0 +1,13 @@
+{
+  "_note": "Lane B, topic produce: food. Pictures from cook/tools_b/produce_tex.py, one atlas per kind (places: blender/assets/food/produce_atlas.py). size [1,1] = uv 0..1. Nothing is baked in as light. rough is read as it is ([0,1]).",
+  "produce_scan_a": {"maps":{"col":"assets-src/generated/b_produce/scan_a_col.jpg","nrm":"assets-src/generated/b_produce/scan_a_nrm.jpg","rough":"assets-src/generated/b_produce/scan_a_rough.jpg"},"color":[0.62,0.46,0.16],"size":[1,1],"res":{"col":2048,"nrm":2048,"orm":1024},"rough":[0,1],"normal":1.0},
+  "produce_scan_b": {"maps":{"col":"assets-src/generated/b_produce/scan_b_col.jpg","nrm":"assets-src/generated/b_produce/scan_b_nrm.jpg","rough":"assets-src/generated/b_produce/scan_b_rough.jpg"},"color":[0.38,0.30,0.16],"size":[1,1],"res":{"col":2048,"nrm":1024,"orm":512},"rough":[0,1],"normal":1.0},
+  "produce_skin": {"maps":{"col":"assets-src/generated/b_produce/skin_col.jpg","nrm":"assets-src/generated/b_produce/skin_nrm.jpg","rough":"assets-src/generated/b_produce/skin_rough.jpg"},"color":[0.55,0.40,0.22],"size":[1,1],"res":{"col":2048,"nrm":2048,"orm":1024},"rough":[0,1],"normal":1.0},
+  "produce_cut": {"maps":{"col":"assets-src/generated/b_produce/cut_col.jpg","nrm":"assets-src/generated/b_produce/cut_nrm.jpg","rough":"assets-src/generated/b_produce/cut_rough.jpg"},"color":[0.86,0.78,0.52],"size":[1,1],"res":{"col":2048,"nrm":1024,"orm":1024},"rough":[0,1],"normal":0.8},
+  "produce_bread": {"maps":{"col":"assets-src/generated/b_produce/bread_col.jpg","nrm":"assets-src/generated/b_produce/bread_nrm.jpg","rough":"assets-src/generated/b_produce/bread_rough.jpg"},"color":[0.72,0.55,0.34],"size":[1,1],"res":{"col":2048,"nrm":2048,"orm":1024},"rough":[0,1],"normal":1.0},
+  "produce_toast": {"extends":"produce_bread","tint":[0.74,0.56,0.38]},
+  "produce_leaf": {"type":"foliage","maps":{"col":"assets-src/generated/b_produce/leaf_col.png","nrm":"assets-src/generated/b_produce/leaf_nrm.jpg","rough":"assets-src/generated/b_produce/leaf_rough.jpg"},"color":[0.45,0.55,0.25],"size":[1,1],"res":{"col":2048,"nrm":1024,"orm":512},"rough":[0,1],"normal":0.8,"translucency":0.30,"alphaTest":0.45},
+  "produce_dry_skin": {"extends":"produce_leaf","translucency":0.50},
+  "produce_print": {"maps":{"col":"assets-src/generated/b_produce/print_col.jpg","rough":"assets-src/generated/b_produce/print_rough.jpg"},"color":[0.85,0.80,0.70],"size":[1,1],"res":{"col":2048,"orm":512},"rough":[0,1]},
+  "produce_pulp": {"maps":{"nrm":"assets-src/generated/base/plaster_nrm.png"},"color":[0.66,0.635,0.575],"size":[0.11,0.11],"rough":0.93,"normal":1.6}
+}

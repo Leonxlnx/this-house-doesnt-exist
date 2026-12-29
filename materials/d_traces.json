@@ -1,0 +1,8 @@
+{
+  "_about": "Traces of life on the house (lane D, key traces). One picture for everything: assets-src/generated/d_traces/marks.png (0-1 UVs, cells in marks.json, made by make.mjs there). All of it gets probe light, no lightmap. dtr_bits is the cut-out type on purpose: solid little things without a place in the lightmap.",
+
+  "dtr_marks": { "type": "decal", "maps": { "col": "assets-src/generated/d_traces/marks.png" }, "size": [1, 1], "res": 2048, "rough": 0.84 },
+  "dtr_gloss": { "extends": "dtr_marks", "rough": 0.34 },
+  "dtr_thread": { "extends": "dtr_marks", "rough": 0.62, "double": true },
+  "dtr_bits": { "type": "foliage", "maps": { "col": "assets-src/generated/d_traces/marks.png" }, "size": [1, 1], "res": 2048, "rough": 0.50, "translucency": 0, "alphaTest": 0.5 }
+}

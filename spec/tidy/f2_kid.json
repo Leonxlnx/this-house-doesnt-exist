@@ -1,0 +1,21 @@
+{
+  "note": "Level 2 after STYLE.md: a loved, tidied child's room. Bed with pillow, the bear and Rex, no blanket tent; floor = rug, bin, tubs in the shelf, the parking garage at the wall with its car, one ball; desk = lamp, globe, pen cup, one drawing; walls = the framed row, kite, pennant, one poster. Lists, notes, cards, castle and what stands loose on the dresser come at 3, bricks and clothes at 4.",
+  "things": {
+    "desk_chair": 0, "desk_lamp": 0, "pillow": 0, "night_light": 0, "art_bug": 0, "art_dig": 0, "art_train": 0, "medal": 0, "pennant": 0, "kite": 0, "sm_kid_poster": 0, "photo_dresser_kid": 0, "photo_kid": 0, "trophy": 0, "sm_kid_bin": 0, "tub_bricks": 0, "tub_cars": 0, "tub_dinos": 0, "tub_stuff": 0, "bear": 0,
+    "globe": 1, "mop": 1, "book_plain9": 1, "book_moon": 1, "book_niche_a": 1, "book_niche_b": 1, "dino_niche": 1, "lk_jar": 1, "pine_cone": 1, "sm_kid_backpack": 1, "board_game": 1, "puzzle_box_b": 1, "rabbit": 1, "dino_shelf": 1, "dino_top_0": 1, "dino_top_1": 1, "xylophone": 1, "mallet": 1, "game_shelf": 1, "book_plain6": 1, "rex": 1,
+    "soccer_ball": 2, "drawing_bridge": 2, "lk_garage": 2, "lk_car_parked": 2, "crawler": 2,
+    "art_worm": 3, "award": 3, "reading_log": 3, "pin_board": 0, "books_toys": 0, "sm_kid_buglist": 3, "castle": 3, "castle_man": 3, "cap_kid": 3, "dino_dresser": 3, "birthday_card": 3, "marker_a": 3, "water_bottle": 3, "cards_niche": 3, "car_van": 3, "crown": 3, "sm_kid_car_sill": 3, "sm_kid_note": 3, "sm_kid_key": 3, "lk_dino_roof": 3, "book_pelican": 3, "book_sticky": 3, "book_plain5": 3, "book_bugs": 3, "flashlight": 3, "binoculars": 3, "feather": 3, "top": 3, "bouncy_niche": 3, "pajama_top": 3, "tooth_letter": 3, "coin_a": 3, "coin_b": 3, "stone_a": 3, "stone_b": 3, "yoyo": 3, "sunscreen": 3, "drawing_chest": 3, "stone_paper": 3, "dino_top_2": 3, "block_spare": 3, "stick": 3, "stick_good": 3, "tape_masking": 3, "book_plain13": 3, "magnifier_box": 3, "magnet": 3, "scissors_kid": 3, "sharpener": 3, "acorn_a": 3, "acorn_b": 3, "engine": 3, "tunnel": 3, "station_sign": 3, "dino_ring": 3, "lk_car_late": 3, "lk_owl": 3, "lk_elephant": 3, "lk_snake": 3, "lk_table": 3, "brick_bucket": 3, "brick_lid": 3, "castle_dino": 3, "balloon": 3, "dino_rug": 3, "base_dino": 3, "sm_kid_charger": 3, "lk_road": 3,
+    "cave": 4, "block_rolled": 4, "parking_sign": 4, "glue_open": 4, "pencil_desk": 4, "marker_b": 4, "marker_c": 4, "marker_d": 4, "cap_0": 4, "cap_1": 4, "cap_2": 4, "snail_shell": 4, "pencil_cave": 4, "sword": 4, "drum_lid": 4, "drum_spoon": 4, "lk_ruler_test": 4, "lk_agenda": 4, "camp_shirt": 4, "shorts": 4, "book_atlas": 4, "book_late": 4, "drawing_floor": 4, "plane": 4, "plane_under_bed": 4, "sm_kid_tablet": 4, "sm_kid_car": 4, "lk_car_road": 4, "snack_bowl": 4, "track_spare_a": 4, "peg_lost": 4, "peg_fallen": 4, "sm_kid_paper_ball": 4, "sm_kid_paper_ball_2": 4, "sock_under_bed": 4, "traces_f2_kid": 4,
+    "strip_dresser": 5, "marble_bed": 5, "marble_wall": 5, "marble_corner": 5, "marble_desk": 5, "cap_floor": 5, "domino_sock": 5, "sm_kid_bouncy": 5
+  },
+  "groups": {
+    "tub_bricks_in*": 0, "crayons_drawer*": 0,
+    "stuff_*": 1, "tub_car_*": 1, "tub_dino_*": 1, "tower_*": 1,
+    "sm_kid_sneakers*": 2, "base_dino*": 2,
+    "egg_*": 3, "tees_waiting*": 3, "coins_kid*": 3, "cards_deck*": 3, "block_*": 3, "track_*": 3, "wagon_*": 3, "passenger_*": 3, "platform_*": 3, "peg_*": 3, "toy_tree_*": 3, "house_*": 3, "lk_dino_*": 3, "lk_speaker*": 3, "base_tower*": 3, "lk_sticker_*": 3,
+    "puzzle/*": 4, "domino_*": 4, "jam_*": 4, "lk_pier_*": 4, "lk_load_*": 4, "lk_tomorrow_*": 4, "sock/*": 4, "sm_kid_sock/*": 4, "crayons*": 4, "bricks_1*": 4, "bricks_2*": 4, "sm_kid_dice*": 4,
+    "snip_*": 5, "crayon_broken*": 5, "snack_*": 5, "wrapper_*": 5, "cracker_*": 5, "lint_*": 5, "bit_*": 5, "sm_kid_dart_*": 5, "sm_kid_brick_*": 5, "sm_kid_playing_card*": 5, "bricks_under_bed*": 5
+  },
+  "free": ["pillow"],
+  "rest": 0
+}

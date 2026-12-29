@@ -1,0 +1,92 @@
+{
+ "parts": {
+  "lawn": {
+   "file": "lawn.a6933ef60d.bin",
+   "bytes": 406066,
+   "by": [
+    "world/made_lawn.js"
+   ],
+   "code": [
+    "11qweyob46"
+   ],
+   "input": "gtk49dr9ih",
+   "before": []
+  },
+  "wear": {
+   "file": "wear.9164c916c5.bin",
+   "bytes": 570735,
+   "by": [
+    "render/wear_field.js",
+    "render/wear_marks.js",
+    "render/wear.json"
+   ],
+   "code": [
+    "o3x955yklg",
+    "15el2m2nk12",
+    "kw0236sj1t"
+   ],
+   "input": "v6n3xzt26k",
+   "before": []
+  },
+  "noise3": {
+   "file": "noise3.be685f8434.bin",
+   "bytes": 240346,
+   "by": [
+    "fx/paint.js"
+   ],
+   "code": [
+    "tanlt2u18d"
+   ],
+   "input": "qwnom6ztu3",
+   "before": []
+  },
+  "bubbles": {
+   "file": "bubbles.1e10638cd0.bin",
+   "bytes": 237354,
+   "by": [
+    "fx/paint.js"
+   ],
+   "code": [
+    "tanlt2u18d"
+   ],
+   "input": "qwnom6ztu3",
+   "before": []
+  },
+  "terry": {
+   "file": "terry.3a0b6472c4.bin",
+   "bytes": 193055,
+   "by": [
+    "fx/paint.js"
+   ],
+   "code": [
+    "tanlt2u18d"
+   ],
+   "input": "qwnom6ztu3",
+   "before": []
+  },
+  "weave": {
+   "file": "weave.8595c83058.bin",
+   "bytes": 193047,
+   "by": [
+    "fx/paint.js"
+   ],
+   "code": [
+    "tanlt2u18d"
+   ],
+   "input": "qwnom6ztu3",
+   "before": []
+  },
+  "atlas": {
+   "file": "atlas.349c8cfd8a.bin",
+   "bytes": 149865,
+   "by": [
+    "fx/paint.js"
+   ],
+   "code": [
+    "tanlt2u18d"
+   ],
+   "input": "qwnom6ztu3",
+   "before": []
+  }
+ }
+}

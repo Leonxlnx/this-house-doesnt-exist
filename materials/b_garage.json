@@ -1,0 +1,15 @@
+{
+  "_about": "Pack garage (cook/lanes/B/garage.md). garage_atlas and garage_ink: one picture each, cells in assets-src/generated/b_garage/atlas.json and ink.json, made by make.mjs there; blender/assets/garage/garage_common.py puts parts on their cells (UV 0-1 on the whole picture). Everything else has UV in metres. Wood photos: Poly Haven white_maple_veneer (CC0), ambientCG Chipboard004 (CC0).",
+  "garage_atlas": { "color": [0.55, 0.55, 0.55], "maps": { "col": "assets-src/generated/b_garage/atlas_col.png", "rough": "assets-src/generated/b_garage/atlas_rough.png", "metal": "assets-src/generated/b_garage/atlas_metal.png" }, "size": [1, 1], "res": { "col": 2048, "orm": 1024 }, "rough": [0.0, 1.0] },
+  "garage_ink": { "type": "decal", "maps": { "col": "assets-src/generated/b_garage/ink.png" }, "size": [1, 1], "res": 1024, "rough": 0.85 },
+  "garage_pegboard": { "color": [0.52, 0.38, 0.26], "maps": { "col": "assets-src/generated/b_garage/peg_col.png", "nrm": "assets-src/generated/b_garage/peg_nrm.png", "rough": "assets-src/generated/b_garage/peg_rough.png" }, "size": [0.2032, 0.2032], "res": 512, "rough": [0.0, 1.0], "normal": 1.0 },
+  "garage_lumber": { "extends": "k_maple", "color": [0.80, 0.66, 0.45], "tint": [0.98, 0.87, 0.67], "size": [0.75, 0.75], "rough": [0.60, 0.82], "normal": 1.0 },
+  "garage_lumber_old": { "extends": "k_maple", "color": [0.62, 0.48, 0.32], "tint": [0.76, 0.63, 0.46], "size": [0.75, 0.75], "rough": [0.52, 0.80], "normal": 1.2 },
+  "garage_board": { "color": [0.70, 0.57, 0.40], "maps": { "col": "assets-src/ambientcg/Chipboard004/col.jpg", "nrm": "assets-src/ambientcg/Chipboard004/nrm.jpg", "rough": "assets-src/ambientcg/Chipboard004/rough.jpg" }, "size": [0.9, 0.9], "rough": [0.55, 0.80], "normal": 0.7 },
+  "garage_red": { "color": [0.60, 0.075, 0.060], "maps": { "rough": "assets-src/generated/base/smudge.png" }, "size": [0.6, 0.6], "rough": [0.22, 0.50] },
+  "garage_white": { "color": [0.86, 0.86, 0.85], "maps": { "nrm": "assets-src/generated/base/powder_nrm.png", "rough": "assets-src/generated/base/smudge.png" }, "size": [0.22, 0.22], "rough": [0.30, 0.48], "normal": 0.35 },
+  "garage_heater": { "color": [0.62, 0.64, 0.65], "maps": { "rough": "assets-src/generated/base/smudge.png" }, "size": [0.7, 0.7], "rough": [0.30, 0.55] },
+  "garage_bin": { "type": "glass", "thin": true, "color": [0.88, 0.91, 0.93], "rough": 0.28, "ior": 1.5 },
+  "garage_bulb": { "type": "emissive", "color": [0.90, 0.90, 0.88], "emissive": [1.0, 0.97, 0.90], "strength": 3.0, "rough": 0.4 },
+  "garage_led": { "type": "emissive", "color": [0.10, 0.45, 0.16], "emissive": [0.25, 1.0, 0.35], "strength": 1.3, "rough": 0.3 }
+}

@@ -1,0 +1,15 @@
+{
+ "_about": "Topic decor (Lane C): pictures, clocks, rugs, blinds, fan, vases, guest room, upstairs hall. Prefix decor_. Three picture sheets drawn by cook/lanes/C_tools/decor_art.mjs; since 28 Dec real works of art and photographs in the cells that hang in the house (cook/film/art/compose.mjs, titles and rights in assets-src/CREDITS_FILM.md: do not run decor_art.mjs again); everything else tints maps that other packs already load.",
+ "decor_art": { "maps": { "col": "assets-src/generated/decor/art_col.jpg", "nrm": "assets-src/generated/decor/art_nrm.jpg" }, "size": [1, 1], "res": { "col": 4096, "nrm": 2048 }, "rough": 0.72, "normal": 0.55 },
+ "decor_paper": { "maps": { "col": "assets-src/generated/decor/paper_col.jpg" }, "size": [1, 1], "res": { "col": 2048 }, "rough": 0.58 },
+ "decor_rug": { "type": "fabric", "maps": { "col": "assets-src/generated/decor/rug_col.jpg", "nrm": "assets-src/generated/decor/rug_nrm.jpg" }, "size": [1, 1], "res": { "col": 2048, "nrm": 2048 }, "rough": 0.97, "normal": 0.8, "sheen": 0.2 },
+ "decor_gilt": { "extends": "metal_brass_aged", "tint": [0.86, 0.70, 0.45], "rough": [0.34, 0.72] },
+ "decor_slat": { "color": [0.905, 0.895, 0.868], "maps": { "nrm": "assets-src/gen_b/paint_nrm.jpg", "rough": "assets-src/gen_b/paint_rough.jpg" }, "size": [0.5, 0.5], "rough": [0.38, 0.56], "normal": 0.06 },
+ "decor_paint_mist": { "color": [0.505, 0.590, 0.590], "maps": { "nrm": "assets-src/gen_b/paint_nrm.jpg", "rough": "assets-src/gen_b/paint_rough.jpg" }, "size": [0.35, 0.35], "rough": [0.44, 0.66], "normal": 0.12 },
+ "decor_paint_cream": { "extends": "decor_paint_mist", "color": [0.850, 0.815, 0.730] },
+ "decor_glaze_ochre": { "extends": "liv_ceramic_plain", "color": [0.690, 0.500, 0.245], "rough": [0.14, 0.34] },
+ "decor_glaze_teal": { "extends": "liv_ceramic_plain", "color": [0.180, 0.350, 0.365], "rough": [0.10, 0.26] },
+ "decor_glass_green": { "type": "glass", "color": [0.705, 0.815, 0.745], "thin": true, "rough": 0.0, "ior": 1.5 },
+ "decor_terry_sand": { "extends": "cotton_white", "tint": [0.83, 0.755, 0.655], "rough": 0.98 },
+ "decor_velvet_plum": { "type": "fabric", "color": [0.330, 0.225, 0.330], "maps": { "nrm": "assets-src/generated/base/linen_nrm.png" }, "size": [0.25, 0.25], "rough": 0.86, "normal": 0.25, "sheen": 0.75 }
+}

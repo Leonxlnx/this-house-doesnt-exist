@@ -1,0 +1,3 @@
+#!/bin/bash
+# hot.sh <room> ... : the page of the films takes the light maps of these rooms anew, without opening it again
+cd "$(dirname "$0")/../../.."; for r in "$@"; do node tools/film.mjs look "const L = sys.lights.rooms.get('$r').lm, M = sys.world.manifest.rooms.find((x) => x.id === '$r').lightmaps, T = sys.world.textures, g = Object.values(M.groups ?? {}); const a = L.uLmSky.value; L.uLmSky.value = await T.lightmap('/build/' + M.sky); a.dispose(); if (g.length && L.uLmGrp) { const b = L.uLmGrp.value; L.uLmGrp.value = await T.lightmapArray(g.map((p) => '/build/' + p)); b.dispose(); } return '$r: light anew'"; done

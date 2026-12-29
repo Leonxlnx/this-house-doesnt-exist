@@ -1,0 +1,53 @@
+{
+ "leave": {
+  "sm_mudhall_shoes_theo": "third pair of Theo's sneakers in the same six metres (one pair in the bench, one at the way to the living room); without it the shoes no longer stand in a row in front of the bench",
+  "sm_mudhall_tennis": "tennis balls also lie in the living room, in the store cupboard and under the stairs; the rope stays, it belongs to the lost dog boot beside it",
+  "cl_fly_swatter": "STYLE.md: no cheap plastic in view; it hung on the side of the cupboard, in the walkway",
+  "cl_nail_swatter": "its nail",
+  "cl_puzzle_top": "top of the store cupboard: one basket and air, no games, paper plates and rope",
+  "cl_paper_plates": "top of the store cupboard: one basket and air, no games, paper plates and rope",
+  "cl_jump_rope": "top of the store cupboard: one basket and air, no games, paper plates and rope",
+  "cl_ball_bouncy": "never in view (tidiness 4 and 5)",
+  "cl_ball_pingpong": "never in view (tidiness 4 and 5)",
+  "cl_battery_aa": "never in view (tidiness 4 and 5)",
+  "cl_bulb_hall": "never in view (tidiness 4 and 5)",
+  "cl_clothes_peg": "never in view (tidiness 4 and 5)",
+  "cl_door_wedge": "never in view (tidiness 4 and 5)",
+  "cl_lighter": "never in view (tidiness 4 and 5)",
+  "cl_quarter": "never in view (tidiness 4 and 5)",
+  "lgm_boot_1": "never in view (tidiness 4 and 5)",
+  "lgm_boot_2": "never in view (tidiness 4 and 5)",
+  "lgm_boot_3": "never in view (tidiness 4 and 5)",
+  "lgm_boot_4": "never in view (tidiness 4 and 5)",
+  "lgm_grit_1": "never in view (tidiness 4 and 5)",
+  "lgm_grit_2": "never in view (tidiness 4 and 5)",
+  "lgm_grit_3": "never in view (tidiness 4 and 5)",
+  "lgm_hair_tie": "never in view (tidiness 4 and 5)",
+  "lgm_mug": "never in view (tidiness 4 and 5)",
+  "lgm_sneakers_nora": "never in view (tidiness 4 and 5)",
+  "lgm_stick": "never in view (tidiness 4 and 5)",
+  "lgm_stone": "never in view (tidiness 4 and 5)",
+  "lgm_turner": "never in view (tidiness 4 and 5)",
+  "lgm_waste_bags": "never in view (tidiness 4 and 5)",
+  "sm_mudhall_cleat_1": "never in view (tidiness 4 and 5)",
+  "sm_mudhall_cleat_2": "never in view (tidiness 4 and 5)",
+  "sm_mudhall_dog_towel": "never in view (tidiness 4 and 5)",
+  "sm_mudhall_mailer": "never in view (tidiness 4 and 5)",
+  "sm_mudhall_paper": "never in view (tidiness 4 and 5)",
+  "sm_mudhall_parcel": "never in view (tidiness 4 and 5)",
+  "sm_mudhall_receipt": "never in view (tidiness 4 and 5)",
+  "sm_mudhall_socks": "never in view (tidiness 4 and 5)"
+ },
+ "move": [
+  {"id": "sm_mudhall_returns", "was": [12.842, 4.521], "near": 0.3, "to": [12.985, 4.527], "yaw": 4, "why": "group that wants to go out: store bag against the basket, mug and receipt beside it, instead of nine things 30 to 60 cm apart along the whole wall"},
+  {"id": "sm_mudhall_ball", "was": [12.13, 4.56], "near": 0.3, "to": [14.113, 4.588], "yaw": 108, "why": "rolled under the children's coats between lunch box and parcel; the west half of the wall stays empty except for the charger and Theo's drawing"},
+  {"id": "sm_mudhall_water", "was": [12.48, 4.6], "near": 0.3, "to": [13.676, 4.664], "yaw": 320, "why": "Theo's bottle belongs to his lunch box"},
+  {"id": "lgm_sunscreen", "was": [14.325, 2.778], "to": [14.142, 2.792], "turn": 0, "why": "stood 1 cm in the mailer"},
+  {"id": "lgm_bug_spray", "was": [14.258, 2.752], "to": [14.2, 2.74], "turn": 31, "why": "beside the sunscreen behind the mailer; 44 cm of the bench stay free to sit on"},
+  {"id": "sm_mudhall_umbrella", "was": [14.93, 4.53], "near": 0.03, "to": [14.93, 4.518], "why": "its tip was 10 mm in the wall; a fixed place, because the preview of the room leans it at 4.549 and the assembler at 4.530"}
+ ],
+ "set": [],
+ "add": [
+  {"id": "fit_mud_shirt", "asset": "closet/folded", "on": "sm_mudhall_returns", "at": [-0.018, 0.076, 0.168], "rot": [84, 0, 0], "params": {"kind": "shirt", "n": 1}, "why": "FAMILY f1_mudhall 16: the blue shirt that goes back. Stands in the bag on its lower end: 0.315 / 2 * sin 84 + bottom 0.010 = 0.168; leans with 6 degrees at the back side (top edge at y 0.0925, the wall of the bag at 0.0965)"}
+ ]
+}

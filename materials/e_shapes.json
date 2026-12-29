@@ -1,0 +1,7 @@
+{
+  "_about": "Part shapes_true (lane E). One tone deeper than the paint it belongs to: a line of 2 to 7 mm in the inside corners of cabinet fronts, the soft shadow of the frame that is too narrow for the light map. Used by blender/assets/kitchen/cabinetry_common.py (INNER) and blender/assets/living/built_in.py; the last one is the ditch beside the seam of blender/assets/living/runner.py.",
+  "cabinetry_white_in": { "extends": "cabinetry_white", "color": [0.800, 0.785, 0.760] },
+  "cabinetry_green_in": { "extends": "cabinetry_green", "color": [0.238, 0.302, 0.248] },
+  "liv_painted_green_in": { "extends": "liv_painted_green", "color": [0.275, 0.312, 0.266] },
+  "liv_linen_oat_seam": { "extends": "liv_linen_oat", "tint": [0.720, 0.673, 0.602] }
+}

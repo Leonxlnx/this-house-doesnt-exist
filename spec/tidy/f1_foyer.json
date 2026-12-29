@@ -1,0 +1,16 @@
+{
+  "note": "Level 2 after STYLE.md: console = lamp, vase, dish with the keys; two books and the box on its lower shelf. Bench = cushion; tote and straw hat on their hooks, slippers side by side under it. Floor: door mat and umbrella stand at the door, nothing else; stairs, landing, sill and rug are free; one picture over the landing. At 3 letter, jacket, cap, boots and the pile for upstairs on the second step, at 4 parcels, shoes and paper planes. cl_ is the closed cupboard under the stairs, in_ are the two closed drawers.",
+  "things": {
+    "keys_family": 1, "bk_foyer_0": 1, "bk_foyer_1": 1, "foyer_box": 1, "pillow_bench": 1, "tote_foyer": 1, "hat_foyer": 1,
+    "fs_letter_ellie": 3, "fs_pen": 3, "fs_jacket": 3, "fs_cap_nora": 3, "fs_receipt": 3, "fs_wallet_old": 3, "fit_foy_courier": 3, "fs_umbrella_small": 3, "fs_towel_0": 3, "fs_towel_1": 3, "fs_towel_2": 3, "fs_book_theo": 3, "in_fr_9": 3, "in_fr_6": 3, "fit_foy_bridge": 3,
+    "fs_glove": 4, "fs_sock_stairs": 4, "fs_bulb_sleeve": 4, "fs_wagon": 4, "fit_foy_flag": 4, "fs_parcel_filters": 4, "fs_mailer": 4, "fit_foy_shoe_jess_1": 4, "fit_foy_shoe_jess_2": 4, "fs_trowel": 4, "fs_stamps": 4, "fs_dog_tag": 4, "fs_quarter": 4, "fs_dime": 4, "fs_penny": 4, "cl_lights": 4, "cl_tube": 4, "cl_mitten": 4, "cl_ribbon": 4, "cl_tennis_ball": 4, "cl_shuttle": 4, "cl_bag_of_bags": 4, "in_fl_5": 4, "in_fl_6": 4, "in_fl_7": 4, "in_fr_12": 4, "in_fr_14": 4, "fit_foy_grit": 4, "traces_f1_foyer": 4, "cl_traces": 4,
+    "fs_button": 5, "fs_maple_0": 5, "fs_maple_1": 5, "cl_bow": 5, "cl_penny": 5, "cl_photo_0": 5, "cl_photo_1": 5, "cl_bulb_dead": 5, "cl_battery_dead_0": 5, "cl_battery_dead_1": 5, "in_fr_13": 5, "in_fr_15": 5
+  },
+  "groups": {
+    "fs_slippers/*": 1,
+    "fs_boots_theo/*": 3,
+    "fit_foy_plane_*": 4, "fs_sneakers_mark/*": 4,
+    "fs_screw/*": 5, "fs_brick_way_0/*": 5, "fs_brick_way_1/*": 5, "cl_hair_tie_stairs/*": 5
+  },
+  "rest": 0
+}

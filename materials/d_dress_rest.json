@@ -1,0 +1,4 @@
+{
+  "_about": "Part dress_rest (cook/lanes/D/dress_rest.md). dr_sheet = notes, signs, prints and posters of the family in one picture (assets-src/generated/d_dress_rest/make.mjs, cells in atlas.json there). UV 0-1 on the whole sheet, used by blender/assets/small/pinned.py.",
+  "dr_sheet": { "color": [0.80, 0.76, 0.66], "maps": { "col": "assets-src/generated/d_dress_rest/col.png" }, "size": [1, 1], "res": 2048, "rough": 0.88 }
+}

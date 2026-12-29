@@ -1,0 +1,7 @@
+{
+  "note": "detail_kitchen, 28 Dec 00:07: cl_sewing_basket taken out, it is in the layout for the assembly of 28 Dec 00:30. clash_service, 27 Dec 02:25: at untidiness 2 the assembly of 22:01 needs nothing (all cures are in its layout). The shirt is only there at 3 to 5. makes_sense, 27 Dec 16:55: the sewing basket 45 mm to the front, its lid opened 43 mm into the back of the cupboard (in the layout too).",
+  "moves": {
+    "fit_mud_shirt": {"by":[0,0,-0.0071]}
+  },
+  "hide": []
+}

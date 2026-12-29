@@ -1,0 +1,10 @@
+// The framed pictures on the stair wall: taken off by a click from the steps they must stay whole, laid down they must lie. Found by a visitor of 28 December (cracked glass in the hand).
+import { fmt, place, xy } from './visit.mjs';
+export default { rooms: ['f1_foyer', 'f1_dining', 'f2_hall'], room: 'f1_foyer', async story(v) {
+  const P = (x, y, z) => place(v.THREE, x, y, z), l = v.props(/fit_foy_(blocks|oakleaf)|frame|picture/i).filter((r) => { const a = v.at(r.node); return a.y > 0.8 && a.x < 11; }).map((r) => v.id(r.node));
+  console.log('pictures here:', l.map((n) => { const a = v.at(n); return `${n} ${fmt(a.x)} ${fmt(-a.z)} ${fmt(a.y)}`; }).join(', '));
+  for (const id of l.filter((n) => /fit_foy/.test(n)).slice(0, 5)) await v.step(`take ${id} off the wall and turn round with it`, async () => {
+    const a = v.at(id).clone(); let from = null, best = 9; for (let x = -1.3; x <= 1.31; x += 0.1) for (let y = -1.5; y <= 1.51; y += 0.1) { const X = a.x + x, Y = -a.z + y, h = v.phys.raycast(P(X, Y, a.y + 0.2), v.V(0, -1, 0), 3, { filter: (r) => r.kind === 'static' }); if (!h || h.normal.y < 0.8 || a.y - h.point.y < 0.7 || a.y - h.point.y > 2.1 || !v.free(X, h.point.y, -Y)) continue; const e = P(X, Y, h.point.y + 1.62), d = Math.abs(e.distanceTo(a) - 1.0); if (d < best && v.seen(e, id, 2)) { best = d; from = P(X, Y, h.point.y); } }
+    v.need(from, `nobody can stand before it at ${xy(a)} z ${fmt(a.y)}`); await v.jumpTo(from); await v.take(id); await v.seconds(0.8); const took = v.events('pane').map((e) => `${e.kind} ${e.state}`); for (let i = 0; i < 40; i++) { v.move(40, i < 20 ? 6 : -6); await v.frames(1); } await v.seconds(0.6);
+    const all = v.events('pane').map((e) => `${e.kind} ${e.state}`), where = v.here(); await v.drop(); await v.seconds(1.5); v.need(!all.length, `glass broke: while taking ${took.join(', ') || 'none'}, all ${all.join(', ')}, stood at ${where}, ${v.soundList()}`); return `whole, stood at ${where}, ${v.soundList()}`; }, { allow: /fast|lost/ });
+} };

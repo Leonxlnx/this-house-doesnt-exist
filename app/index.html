@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The house</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #e9e7e2; font: 15px/1.45 "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; color: #2a2a28; -webkit-font-smoothing: antialiased; }
+    #view { position: fixed; inset: 0; width: 100%; height: 100%; display: block; outline: none; touch-action: none; }
+    #ui { position: fixed; inset: 0; pointer-events: none; user-select: none; }
+    #load { position: fixed; inset: 0; display: grid; place-items: center; background: #e9e7e2; transition: opacity .9s ease; z-index: 5; }
+    #load.done { opacity: 0; pointer-events: none; }
+    #load div { width: min(260px, 60vw); }
+    #load p { margin: 0 0 14px; font-size: 16px; }
+    #load i { display: block; height: 2px; border-radius: 1px; background: #cfccc4; overflow: hidden; }
+    #load b { display: block; height: 100%; width: 0; background: #2f2f2c; transition: width .3s ease; }
+    #load span { display: block; margin-top: 12px; color: #6b6963; font-size: 13px; min-height: 1.4em; }
+    /* the house from the start position: what this browser has drawn at the last visit (src/main.js, keepStill), or the picture of the build */
+    #start { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .3s ease; }
+    #start.there { opacity: 1; }
+    #load.still { place-items: end start; background: #b9b2a6; }
+    #load.still::after { content: ""; position: absolute; inset: auto 0 0 0; height: 190px; background: linear-gradient(to top, rgba(20, 18, 15, .62), rgba(20, 18, 15, 0)); }
+    #load.still div { position: relative; z-index: 1; margin: 0 0 34px 38px; color: #fff; }
+    #load.still i { background: rgba(255, 255, 255, .35); } #load.still b { background: #fff; } #load.still span { color: rgba(255, 255, 255, .85); }
+    .shot #load, .shot #ui { display: none; }
+  </style>
+</head>
+<body>
+  <canvas id="view" tabindex="0" aria-label="The house"></canvas>
+  <div id="ui"></div>
+  <div id="load"><img id="start" alt=""><div><p>Opening the house</p><i><b></b></i><span></span></div></div>
+  <script>
+    (function () {
+      var q = new URLSearchParams(location.search), off = (q.get('no') || '').split(','), root = document.documentElement, load = document.getElementById('load'), img = document.getElementById('start'), kept = {}; if (q.get('shot') === '1') { root.classList.add('shot'); return; }
+      try { kept = JSON.parse(localStorage.getItem('house.v1')) || {}; } catch (e) { /* first visit or no storage */ }
+      if (kept['ui.lang'] === 'de') { root.lang = 'de'; document.querySelector('#load p').textContent = 'Das Haus wird aufgeschlossen'; }      // the language chosen last time (src/ui/settings.js), before anything of the app is there
+      // something to see at once: the same view the house opens with, at the same time of day. ?no=still leaves it out
+      var back = null; try { back = sessionStorage.getItem('house.back'); } catch (e) { /* none */ }      // coming back to another place (src/world/tidy.js)
+      if (!back && !q.get('room') && !q.has('synthetic') && off.indexOf('still') < 0) {
+        var time = q.get('time') || (off.indexOf('quick') < 0 ? 'afternoon' : kept.time) || 'afternoon', still = null; try { still = JSON.parse(localStorage.getItem('house.still')); } catch (e) { /* none */ }
+        img.onload = function () { img.classList.add('there'); load.classList.add('still'); }; img.onerror = function () { if (img.src.slice(0, 5) === 'data:' && time === 'afternoon') img.src = '/build/start/afternoon.jpg'; };
+        if (still && still.time === time && /^data:image\/jpeg/.test(still.data)) img.src = still.data; else if (time === 'afternoon') img.src = '/build/start/afternoon.jpg';
+      }
+      // the first picture is that of the small house (src/start/first.js) and waits for its files and for nothing else. What the engine wants comes through the same doors and the same processors, so it waits until that picture
+      // is there: __open() is called by first.js, by main.js when there is no small house, and by the clock. Measured 28 Dec 03:36: 3 MB of machine code, 5 MB of program and the lists came between eight files. ?no=hold
+      var open = function () {}, held = new Promise(function (ok) { open = ok; }), small = off.indexOf('quick') < 0 && off.indexOf('hold') < 0 && !back && !q.has('synthetic') && !q.has('room') && !q.has('rooms') && (q.get('time') || 'afternoon') === 'afternoon'; window.__open = open; if (small) { window.__held = held; setTimeout(open, 12000); try { new PerformanceObserver(function (l) { if (l.getEntriesByName('house:first').length) open(); }).observe({ type: 'mark', buffered: true }); } catch (e) { /* then first.js says it */ } } else open();
+      var ask = function (u, o) { return held.then(function () { return fetch(u, o); }); };
+      // every question to the server takes 0.5 to 2 s on a full machine, and the program asks for these one after the other once it runs: asked now, all at once, and handed over then (src/world/small.js)
+      if (off.indexOf('early') < 0 && !q.has('synthetic')) setTimeout(function () { var early = window.__early = {}; ['start/small.json', 'manifest.json', 'tidy.json', 'materials.json', 'moves.json', 'frozen/index.json'].forEach(function (p) { early['/build/' + p] = ask('/build/' + p, { cache: 'no-cache', priority: 'low' }).catch(function () { return null; }); }); }, 0);
+      // the machine code of the physics (3 MB) is translated beside everything else, long before the module that needs it is there (src/main.js, loadRapier). With its tag from the last visit the browser keeps what it has translated. ?no=wasm
+      if (off.indexOf('physics') < 0 && off.indexOf('wasm') < 0 && window.WebAssembly && WebAssembly.compileStreaming) { var tag = null; try { tag = localStorage.getItem('house.rapier'); } catch (e) { /* none */ } window.__rapier = ask('/build/start/rapier.wasm' + (tag ? '?v=' + tag : ''), { cache: tag ? 'default' : 'no-cache', priority: 'low' }).then(function (r) { if (!r.ok) return null; var n = +r.headers.get('content-length'); return WebAssembly.compileStreaming(r).then(function (m) { return { module: m, bytes: n }; }); }).catch(function () { return null; }); }
+      // the finished physics of the whole house (app/rest.mjs), when there is one
+      if (off.indexOf('physics') < 0 && off.indexOf('rest') < 0 && !q.has('synthetic')) { window.__restlist = ask('/build/rest/house.json', { cache: 'no-cache', priority: 'low' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
+      // the first real room as finished memory (app/ready.mjs, src/world/ready.js): its pieces side by side, nothing to unpack
+      if (off.indexOf('real') < 0 && off.indexOf('ready') < 0 && !q.has('synthetic')) { var ready = window.__ready = { files: {}, index: ask('/build/ready/index.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { var e = small && j && j.rooms[j.home]; if (e) e.files.forEach(function (p) { ready.files[p.file] = fetch('/build/ready/' + p.file + '?v=' + p.tag).then(function (r) { return r.ok ? r.arrayBuffer() : null; }).catch(function () { return null; }); }); return j; }).catch(function () { return null; }) }; }
+      // the browser starts its process for sound when it is asked for the first time. Asked now it does that beside everything else
+      if (off.indexOf('audio') < 0 && navigator.mediaDevices && navigator.mediaDevices.enumerateDevices) held.then(function () { navigator.mediaDevices.enumerateDevices().catch(function () {}); });
+    })();
+    window.__bootErrors = [];
+    window.addEventListener('error', function (e) { window.__bootErrors.push(String((e.error && e.error.stack) || e.message || e)); });
+    window.addEventListener('unhandledrejection', function (e) { window.__bootErrors.push(String((e.reason && e.reason.stack) || e.reason)); });
+  </script>
+  <script>
+    // ?try=bundle: the finished program (app/bundle.mjs) with a server that was started before it knew of it. The rest of this page, its own loader, is swallowed as text. A server that knows it hands out another page
+    if (!window.__program && /[?&]try=[^&]*bundle/.test(location.search)) document.write('<script src="/build/start/app/page.js?t=' + Date.now() + '"><\/script><plaintext hidden>');
+  </script>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

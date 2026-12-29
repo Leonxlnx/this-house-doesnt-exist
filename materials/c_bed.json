@@ -1,0 +1,1363 @@
+{
+ "_about": "Topic bed (Lane C): bedroom and closet. Prefix bed_. Cloth maps from cook/lanes/C_tools/bed_tex.mjs, tinted. size = metres per tile.",
+ "bed_linen_white": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/materials_true/bed_linen_col.jpg",
+   "nrm": "assets-src/generated/materials_true/bed_linen_nrm.jpg"
+  },
+  "size": [
+   0.8,
+   0.8
+  ],
+  "tint": [
+   0.985,
+   0.975,
+   0.955
+  ],
+  "rough": 0.92,
+  "normal": 1,
+  "sheen": 0.1
+ },
+ "bed_linen_oat": {
+  "extends": "bed_linen_white",
+  "tint": [
+   0.865,
+   0.82,
+   0.745
+  ]
+ },
+ "bed_linen_sage": {
+  "extends": "bed_linen_white",
+  "tint": [
+   0.56,
+   0.6,
+   0.53
+  ]
+ },
+ "bed_linen_blue": {
+  "extends": "bed_linen_white",
+  "tint": [
+   0.475,
+   0.545,
+   0.61
+  ]
+ },
+ "bed_linen_rust": {
+  "extends": "bed_linen_white",
+  "tint": [
+   0.66,
+   0.425,
+   0.325
+  ]
+ },
+ "bed_percale_white": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/materials_true/bed_percale_col.jpg",
+   "nrm": "assets-src/generated/materials_true/bed_percale_nrm.jpg"
+  },
+  "size": [
+   0.8,
+   0.8
+  ],
+  "tint": [
+   1,
+   0.996,
+   0.985
+  ],
+  "rough": 0.84,
+  "normal": 1,
+  "sheen": 0.08
+ },
+ "bed_waffle": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/polyhaven/waffle_pique_cotton/ao.jpg",
+   "nrm": "assets-src/polyhaven/waffle_pique_cotton/nrm.jpg"
+  },
+  "size": [
+   0.24,
+   0.24
+  ],
+  "tint": [
+   0.6,
+   0.63,
+   0.55
+  ],
+  "rough": 0.95,
+  "normal": 1.3,
+  "sheen": 0.25
+ },
+ "bed_yarn": {
+  "type": "fabric",
+  "color": [
+   0.6,
+   0.62,
+   0.55
+  ],
+  "rough": 0.97,
+  "sheen": 0.3
+ },
+ "bed_linen_drape": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/bed/drape_col.png",
+   "nrm": "assets-src/generated/bed/drape_nrm.png"
+  },
+  "size": [
+   0.5,
+   0.5
+  ],
+  "tint": [
+   0.985,
+   0.962,
+   0.922
+  ],
+  "rough": 0.93,
+  "normal": 1,
+  "sheen": 0.1,
+  "translucency": 0.22
+ },
+ "bed_shade": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/bed/shade_col.png",
+   "nrm": "assets-src/generated/bed/shade_nrm.png",
+   "emit": "assets-src/generated/bed/shade_emit_col.png"
+  },
+  "size": [
+   0.25,
+   0.25
+  ],
+  "tint": [
+   0.985,
+   0.965,
+   0.93
+  ],
+  "rough": 0.92,
+  "normal": 1,
+  "sheen": 0.1,
+  "emissive": [
+   1,
+   1,
+   1
+  ],
+  "strength": 1
+ },
+ "bed_shade_trim": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/bed/shade_col.png",
+   "nrm": "assets-src/generated/bed/shade_nrm.png"
+  },
+  "size": [
+   0.25,
+   0.25
+  ],
+  "tint": [
+   0.955,
+   0.93,
+   0.885
+  ],
+  "rough": 0.93,
+  "normal": 1,
+  "sheen": 0.1,
+  "emissive": [
+   1,
+   0.78,
+   0.53
+  ],
+  "strength": 0.17
+ },
+ "bed_walnut": {
+  "color": [
+   0.42,
+   0.295,
+   0.21
+  ],
+  "maps": {
+   "col": "assets-src/generated/bed/walnut_col.png",
+   "nrm": "assets-src/generated/bed/walnut_nrm.png",
+   "rough": "assets-src/generated/bed/walnut_rough.png"
+  },
+  "size": [
+   0.72,
+   1.2
+  ],
+  "rough": [
+   0.34,
+   0.58
+  ],
+  "normal": 1
+ },
+ "bed_walnut_end": {
+  "extends": "cabinetry_oak_end",
+  "maps": {
+   "col": "assets-src/generated/living/oak_end_col.jpg",
+   "nrm": "assets-src/generated/living/oak_end_nrm.jpg"
+  },
+  "size": [
+   0.16,
+   0.16
+  ],
+  "tint": [
+   0.52,
+   0.42,
+   0.36
+  ],
+  "rough": 0.6
+ },
+ "bed_brass": {
+  "color": [
+   0.78,
+   0.68,
+   0.51
+  ],
+  "metal": 1,
+  "maps": {
+   "col": "assets-src/generated/bed/brass_col.png",
+   "nrm": "assets-src/generated/bed/brass_nrm.png",
+   "rough": "assets-src/generated/bed/brass_rough.png"
+  },
+  "size": [
+   0.25,
+   0.25
+  ],
+  "tint": [
+   0.955,
+   0.945,
+   0.925
+  ],
+  "rough": [
+   0.12,
+   0.55
+  ],
+  "normal": 1,
+  "anisotropy": 0.35
+ },
+ "bed_brass_worn": {
+  "extends": "metal_brass_aged",
+  "color": [
+   0.78,
+   0.63,
+   0.41
+  ],
+  "tint": [
+   0.875,
+   0.705,
+   0.465
+  ],
+  "size": [
+   0.22,
+   0.22
+  ],
+  "rough": [
+   0.2,
+   0.48
+  ]
+ },
+ "bed_glaze": {
+  "color": [
+   0.86,
+   0.84,
+   0.79
+  ],
+  "maps": {
+   "col": "assets-src/generated/bed/glaze_col.png",
+   "nrm": "assets-src/generated/bed/glaze_nrm.png",
+   "rough": "assets-src/generated/bed/glaze_rough.png"
+  },
+  "size": [
+   1,
+   1
+  ],
+  "rough": [
+   0.08,
+   0.42
+  ],
+  "normal": 1,
+  "ior": 1.52
+ },
+ "bed_boucle": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/bed/boucle_col.png",
+   "nrm": "assets-src/generated/bed/boucle_nrm.png"
+  },
+  "size": [
+   0.2,
+   0.2
+  ],
+  "tint": [
+   0.955,
+   0.92,
+   0.86
+  ],
+  "rough": 0.95,
+  "normal": 0.75,
+  "sheen": 0.3
+ },
+ "bed_boucle_yarn": {
+  "type": "fabric",
+  "color": [
+   0.86,
+   0.828,
+   0.772
+  ],
+  "rough": 0.96,
+  "sheen": 0.3
+ },
+ "bed_water": {
+  "type": "glass",
+  "thin": false,
+  "color": [
+   0.985,
+   0.994,
+   0.992
+  ],
+  "rough": 0,
+  "ior": 0.887
+ },
+ "bed_glass": {
+  "type": "glass",
+  "thin": false,
+  "color": [
+   0.988,
+   0.994,
+   0.99
+  ],
+  "rough": 0,
+  "ior": 1.5
+ },
+ "bed_glass_line": {
+  "color": [
+   0.93,
+   0.96,
+   0.95
+  ],
+  "rough": 0.05,
+  "ior": 1.5
+ },
+ "bed_lens": {
+  "type": "glass",
+  "thin": true,
+  "color": [
+   0.985,
+   0.99,
+   0.988
+  ],
+  "rough": 0,
+  "ior": 1.5
+ },
+ "bed_scent_amber": {
+  "type": "glass",
+  "thin": false,
+  "color": [
+   0.9,
+   0.7,
+   0.42
+  ],
+  "rough": 0,
+  "ior": 0.907
+ },
+ "bed_scent_rose": {
+  "type": "glass",
+  "thin": false,
+  "color": [
+   0.92,
+   0.75,
+   0.71
+  ],
+  "rough": 0,
+  "ior": 0.907
+ },
+ "bed_scent_green": {
+  "type": "glass",
+  "thin": false,
+  "color": [
+   0.86,
+   0.875,
+   0.755
+  ],
+  "rough": 0,
+  "ior": 0.907
+ },
+ "bed_label_scent": {
+  "maps": {
+   "col": "assets-src/generated/bed/scent_label.png"
+  },
+  "size": [
+   1,
+   1
+  ],
+  "rough": 0.7
+ },
+ "bed_stone": {
+  "color": [
+   0.86,
+   0.89,
+   0.92
+  ],
+  "rough": 0.03,
+  "ior": 2,
+  "clearcoat": 1,
+  "clearcoatRough": 0.02
+ },
+ "bed_velvet_box": {
+  "extends": "velvet_green",
+  "tint": [
+   0.4,
+   0.42,
+   0.45
+  ]
+ },
+ "bed_pearl": {
+  "color": [
+   0.91,
+   0.885,
+   0.84
+  ],
+  "rough": 0.18,
+  "clearcoat": 0.6,
+  "clearcoatRough": 0.12
+ },
+ "bed_tortoise": {
+  "color": [
+   0.2,
+   0.125,
+   0.075
+  ],
+  "rough": 0.16,
+  "clearcoat": 0.5,
+  "clearcoatRough": 0.06
+ },
+ "bed_silicone": {
+  "color": [
+   0.84,
+   0.84,
+   0.82
+  ],
+  "rough": 0.5
+ },
+ "bed_clock_green": {
+  "color": [
+   0.375,
+   0.425,
+   0.365
+  ],
+  "rough": 0.42
+ },
+ "bed_clock_face": {
+  "maps": {
+   "col": "assets-src/generated/bed/clock_face.png"
+  },
+  "size": [
+   1,
+   1
+  ],
+  "rough": 0.65
+ },
+ "bed_watch_face": {
+  "maps": {
+   "col": "assets-src/generated/bed/watch_face.png"
+  },
+  "size": [
+   1,
+   1
+  ],
+  "rough": 0.35
+ },
+ "bed_red": {
+  "color": [
+   0.64,
+   0.16,
+   0.12
+  ],
+  "rough": 0.45
+ },
+ "bed_tissue": {
+  "type": "fabric",
+  "color": [
+   0.915,
+   0.912,
+   0.9
+  ],
+  "rough": 0.96,
+  "sheen": 0.05
+ },
+ "bed_leather_brown": {
+  "extends": "leather_cognac",
+  "tint": [
+   0.42,
+   0.29,
+   0.21
+  ]
+ },
+ "bed_upholstery": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/bed/uphol_col.png",
+   "nrm": "assets-src/generated/bed/uphol_nrm.png"
+  },
+  "size": [
+   0.32,
+   0.32
+  ],
+  "tint": [
+   0.835,
+   0.81,
+   0.765
+  ],
+  "rough": 0.92,
+  "normal": 1,
+  "sheen": 0.12
+ },
+ "bed_shirt_white": {
+  "extends": "bed_percale_white",
+  "normal": 0.7
+ },
+ "bed_shirt_blue": {
+  "extends": "bed_percale_white",
+  "tint": [
+   0.7,
+   0.785,
+   0.885
+  ],
+  "normal": 0.7
+ },
+ "bed_shirt_pink": {
+  "extends": "bed_percale_white",
+  "tint": [
+   0.9,
+   0.77,
+   0.76
+  ],
+  "normal": 0.7
+ },
+ "bed_shirt_chambray": {
+  "extends": "bed_linen_white",
+  "tint": [
+   0.47,
+   0.57,
+   0.7
+  ],
+  "normal": 0.7
+ },
+ "bed_shirt_black": {
+  "extends": "bed_percale_white",
+  "tint": [
+   0.2,
+   0.2,
+   0.21
+  ],
+  "normal": 0.7
+ },
+ "bed_shirt_stripe": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/bed/stripe_col.png",
+   "nrm": "assets-src/generated/bed/percale_nrm.png"
+  },
+  "size": [
+   0.8,
+   0.8
+  ],
+  "rough": 0.84,
+  "normal": 0.7,
+  "sheen": 0.08
+ },
+ "bed_shirt_check": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/bed/check_col.png",
+   "nrm": "assets-src/generated/bed/percale_nrm.png"
+  },
+  "size": [
+   0.4,
+   0.4
+  ],
+  "rough": 0.92,
+  "normal": 0.5,
+  "sheen": 0.2
+ },
+ "bed_floral": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/bed/floral_col.png",
+   "nrm": "assets-src/generated/bed/percale_nrm.png"
+  },
+  "size": [
+   0.4,
+   0.4
+  ],
+  "rough": 0.8,
+  "normal": 0.4,
+  "sheen": 0.1
+ },
+ "bed_silk_cream": {
+  "type": "fabric",
+  "color": [
+   0.88,
+   0.83,
+   0.745
+  ],
+  "maps": {
+   "nrm": "assets-src/generated/bed/percale_nrm.png"
+  },
+  "size": [
+   0.8,
+   0.8
+  ],
+  "rough": 0.46,
+  "normal": 0.35,
+  "sheen": 0.2
+ },
+ "bed_silk_rose": {
+  "extends": "bed_silk_cream",
+  "color": [
+   0.76,
+   0.55,
+   0.52
+  ]
+ },
+ "bed_silk_ink": {
+  "extends": "bed_silk_cream",
+  "color": [
+   0.17,
+   0.21,
+   0.29
+  ]
+ },
+ "bed_crepe_red": {
+  "extends": "bed_silk_cream",
+  "color": [
+   0.53,
+   0.19,
+   0.17
+  ],
+  "rough": 0.7
+ },
+ "bed_crepe_black": {
+  "extends": "bed_silk_cream",
+  "color": [
+   0.16,
+   0.16,
+   0.17
+  ],
+  "rough": 0.7
+ },
+ "bed_crepe_green": {
+  "extends": "bed_silk_cream",
+  "color": [
+   0.23,
+   0.31,
+   0.26
+  ],
+  "rough": 0.7
+ },
+ "bed_jersey_white": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/bed/fineknit_col.png",
+   "nrm": "assets-src/generated/bed/fineknit_nrm.png"
+  },
+  "size": [
+   0.1,
+   0.1
+  ],
+  "tint": [
+   0.96,
+   0.955,
+   0.94
+  ],
+  "rough": 0.93,
+  "normal": 0.45,
+  "sheen": 0.12
+ },
+ "bed_jersey_grey": {
+  "extends": "bed_jersey_white",
+  "tint": [
+   0.6,
+   0.61,
+   0.62
+  ]
+ },
+ "bed_jersey_navy": {
+  "extends": "bed_jersey_white",
+  "tint": [
+   0.2,
+   0.24,
+   0.33
+  ]
+ },
+ "bed_jersey_black": {
+  "extends": "bed_jersey_white",
+  "tint": [
+   0.19,
+   0.19,
+   0.2
+  ]
+ },
+ "bed_jersey_olive": {
+  "extends": "bed_jersey_white",
+  "tint": [
+   0.4,
+   0.42,
+   0.31
+  ]
+ },
+ "bed_knit_oat": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/bed/fineknit_col.png",
+   "nrm": "assets-src/generated/bed/fineknit_nrm.png"
+  },
+  "size": [
+   0.2,
+   0.2
+  ],
+  "tint": [
+   0.85,
+   0.79,
+   0.69
+  ],
+  "rough": 0.96,
+  "normal": 0.9,
+  "sheen": 0.3
+ },
+ "bed_rib_oat": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/bed/rib_col.png",
+   "nrm": "assets-src/generated/bed/rib_nrm.png"
+  },
+  "size": [
+   0.2,
+   0.2
+  ],
+  "tint": [
+   0.85,
+   0.79,
+   0.69
+  ],
+  "rough": 0.96,
+  "normal": 0.9,
+  "sheen": 0.3
+ },
+ "bed_button_white": {
+  "color": [
+   0.9,
+   0.895,
+   0.87
+  ],
+  "rough": 0.22,
+  "clearcoat": 0.4,
+  "clearcoatRough": 0.1
+ },
+ "bed_button_horn": {
+  "color": [
+   0.27,
+   0.2,
+   0.15
+  ],
+  "rough": 0.28,
+  "clearcoat": 0.3,
+  "clearcoatRough": 0.12
+ },
+ "bed_labels": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/bed/labels.png"
+  },
+  "size": [
+   1,
+   1
+  ],
+  "rough": 0.7
+ },
+ "bed_stitch_tan": {
+  "type": "fabric",
+  "color": [
+   0.7,
+   0.52,
+   0.31
+  ],
+  "rough": 0.8
+ },
+ "bed_satin": {
+  "type": "fabric",
+  "color": [
+   0.42,
+   0.36,
+   0.33
+  ],
+  "rough": 0.38,
+  "sheen": 0.2
+ },
+ "bed_denim_mid": {
+  "extends": "denim",
+  "normal": 0.9
+ },
+ "bed_denim_dark": {
+  "extends": "denim",
+  "tint": [
+   0.62,
+   0.56,
+   0.56
+  ]
+ },
+ "bed_denim_black": {
+  "extends": "denim",
+  "tint": [
+   0.5,
+   0.38,
+   0.32
+  ]
+ },
+ "bed_wool_navy": {
+  "type": "fabric",
+  "color": [
+   0.17,
+   0.2,
+   0.27
+  ],
+  "maps": {
+   "col": "assets-src/generated/base/felt_col.png",
+   "nrm": "assets-src/polyhaven/caban_2k/nrm.jpg"
+  },
+  "size": [
+   0.274,
+   0.274
+  ],
+  "tint": [
+   0.185,
+   0.215,
+   0.285
+  ],
+  "rough": 0.95,
+  "normal": 0.7,
+  "sheen": 0.25
+ },
+ "bed_wool_camel": {
+  "extends": "bed_wool_navy",
+  "color": [
+   0.7,
+   0.545,
+   0.38
+  ],
+  "tint": [
+   0.745,
+   0.58,
+   0.405
+  ]
+ },
+ "bed_wool_grey": {
+  "extends": "bed_wool_navy",
+  "color": [
+   0.36,
+   0.36,
+   0.37
+  ],
+  "tint": [
+   0.385,
+   0.385,
+   0.395
+  ]
+ },
+ "bed_wool_black": {
+  "extends": "bed_wool_navy",
+  "color": [
+   0.17,
+   0.17,
+   0.175
+  ],
+  "tint": [
+   0.18,
+   0.18,
+   0.185
+  ]
+ },
+ "bed_wool_tweed": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/polyhaven/poly_wool_herringbone_liv/col.jpg",
+   "nrm": "assets-src/polyhaven/poly_wool_herringbone_liv/nrm.jpg"
+  },
+  "size": [
+   0.35,
+   0.35
+  ],
+  "tint": [
+   1.05,
+   1,
+   0.94
+  ],
+  "rough": 0.95,
+  "normal": 0.8,
+  "sheen": 0.2
+ },
+ "bed_knit_grey": {
+  "extends": "bed_knit_oat",
+  "tint": [
+   0.5,
+   0.51,
+   0.52
+  ]
+ },
+ "bed_rib_grey": {
+  "extends": "bed_rib_oat",
+  "tint": [
+   0.5,
+   0.51,
+   0.52
+  ]
+ },
+ "bed_knit_navy": {
+  "extends": "bed_knit_oat",
+  "tint": [
+   0.21,
+   0.25,
+   0.34
+  ]
+ },
+ "bed_rib_navy": {
+  "extends": "bed_rib_oat",
+  "tint": [
+   0.21,
+   0.25,
+   0.34
+  ]
+ },
+ "bed_knit_rust": {
+  "extends": "bed_knit_oat",
+  "tint": [
+   0.6,
+   0.34,
+   0.24
+  ]
+ },
+ "bed_rib_rust": {
+  "extends": "bed_rib_oat",
+  "tint": [
+   0.6,
+   0.34,
+   0.24
+  ]
+ },
+ "bed_knit_moss": {
+  "extends": "bed_knit_oat",
+  "tint": [
+   0.42,
+   0.45,
+   0.34
+  ]
+ },
+ "bed_rib_moss": {
+  "extends": "bed_rib_oat",
+  "tint": [
+   0.42,
+   0.45,
+   0.34
+  ]
+ },
+ "bed_knit_cream": {
+  "extends": "bed_knit_oat",
+  "tint": [
+   0.94,
+   0.915,
+   0.86
+  ]
+ },
+ "bed_rib_cream": {
+  "extends": "bed_rib_oat",
+  "tint": [
+   0.94,
+   0.915,
+   0.86
+  ]
+ },
+ "bed_knit_charcoal": {
+  "extends": "bed_knit_oat",
+  "tint": [
+   0.27,
+   0.27,
+   0.28
+  ]
+ },
+ "bed_rib_charcoal": {
+  "extends": "bed_rib_oat",
+  "tint": [
+   0.27,
+   0.27,
+   0.28
+  ]
+ },
+ "bed_knit_blue": {
+  "extends": "bed_knit_oat",
+  "tint": [
+   0.5,
+   0.6,
+   0.7
+  ]
+ },
+ "bed_rib_blue": {
+  "extends": "bed_rib_oat",
+  "tint": [
+   0.5,
+   0.6,
+   0.7
+  ]
+ },
+ "bed_shoe_white": {
+  "extends": "leather_cognac",
+  "color": [
+   0.88,
+   0.875,
+   0.86
+  ],
+  "maps": {
+   "nrm": "assets-src/generated/living/leather_nrm.jpg"
+  },
+  "tint": [
+   1,
+   1,
+   1
+  ],
+  "size": [
+   0.3,
+   0.3
+  ],
+  "rough": 0.42
+ },
+ "bed_shoe_sole": {
+  "color": [
+   0.88,
+   0.87,
+   0.84
+  ],
+  "maps": {
+   "nrm": "assets-src/generated/base/grain_nrm.png"
+  },
+  "size": [
+   0.03,
+   0.03
+  ],
+  "rough": 0.62,
+  "normal": 0.8
+ },
+ "bed_shoe_tan": {
+  "color": [
+   0.66,
+   0.5,
+   0.35
+  ],
+  "maps": {
+   "nrm": "assets-src/generated/living/leather_nrm.jpg"
+  },
+  "size": [
+   0.3,
+   0.3
+  ],
+  "rough": 0.55
+ },
+ "bed_shoe_lining": {
+  "type": "fabric",
+  "color": [
+   0.83,
+   0.81,
+   0.77
+  ],
+  "maps": {
+   "nrm": "assets-src/polyhaven/cotton_jersey_2k/nrm.jpg"
+  },
+  "size": [
+   0.15,
+   0.15
+  ],
+  "rough": 0.95,
+  "normal": 0.6
+ },
+ "bed_shoe_mesh": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/bed/fineknit_col.png",
+   "nrm": "assets-src/generated/bed/fineknit_nrm.png"
+  },
+  "size": [
+   0.14,
+   0.14
+  ],
+  "tint": [
+   0.5,
+   0.56,
+   0.62
+  ],
+  "rough": 0.9,
+  "normal": 0.8
+ },
+ "bed_shoe_orange": {
+  "color": [
+   0.8,
+   0.42,
+   0.2
+  ],
+  "maps": {
+   "nrm": "assets-src/generated/base/grain_nrm.png"
+  },
+  "size": [
+   0.03,
+   0.03
+  ],
+  "rough": 0.55
+ },
+ "bed_shoe_dark": {
+  "type": "fabric",
+  "color": [
+   0.2,
+   0.2,
+   0.21
+  ],
+  "rough": 0.95
+ },
+ "bed_shoe_heel": {
+  "color": [
+   0.21,
+   0.155,
+   0.12
+  ],
+  "maps": {
+   "nrm": "assets-src/generated/base/grain_nrm.png"
+  },
+  "size": [
+   0.05,
+   0.05
+  ],
+  "rough": 0.5,
+  "normal": 0.6
+ },
+ "bed_suede_tan": {
+  "type": "fabric",
+  "color": [
+   0.62,
+   0.45,
+   0.3
+  ],
+  "maps": {
+   "col": "assets-src/generated/base/felt_col.png"
+  },
+  "size": [
+   0.2,
+   0.2
+  ],
+  "tint": [
+   0.66,
+   0.48,
+   0.325
+  ],
+  "rough": 0.97,
+  "sheen": 0.35
+ },
+ "bed_shoe_elastic": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/bed/rib_col.png",
+   "nrm": "assets-src/generated/bed/rib_nrm.png"
+  },
+  "size": [
+   0.07,
+   0.07
+  ],
+  "tint": [
+   0.21,
+   0.19,
+   0.18
+  ],
+  "rough": 0.95
+ },
+ "bed_shoe_nude": {
+  "color": [
+   0.8,
+   0.66,
+   0.55
+  ],
+  "rough": 0.5
+ },
+ "bed_shoe_shearling": {
+  "extends": "bed_boucle"
+ },
+ "bed_shoe_lace": {
+  "type": "fabric",
+  "color": [
+   0.88,
+   0.875,
+   0.855
+  ],
+  "rough": 0.95,
+  "sheen": 0.1
+ },
+ "bed_box_rust": {
+  "color": [
+   0.7,
+   0.34,
+   0.2
+  ],
+  "maps": {
+   "nrm": "assets-src/generated/base/kraft_nrm.png"
+  },
+  "size": [
+   0.28,
+   0.28
+  ],
+  "rough": 0.72,
+  "normal": 0.6
+ },
+ "bed_box_cream": {
+  "color": [
+   0.89,
+   0.86,
+   0.8
+  ],
+  "maps": {
+   "nrm": "assets-src/generated/base/kraft_nrm.png"
+  },
+  "size": [
+   0.28,
+   0.28
+  ],
+  "rough": 0.72,
+  "normal": 0.6
+ },
+ "bed_box_green": {
+  "color": [
+   0.26,
+   0.32,
+   0.28
+  ],
+  "maps": {
+   "nrm": "assets-src/generated/base/kraft_nrm.png"
+  },
+  "size": [
+   0.28,
+   0.28
+  ],
+  "rough": 0.72,
+  "normal": 0.6
+ },
+ "bed_box_ink": {
+  "color": [
+   0.17,
+   0.19,
+   0.23
+  ],
+  "maps": {
+   "nrm": "assets-src/generated/base/kraft_nrm.png"
+  },
+  "size": [
+   0.28,
+   0.28
+  ],
+  "rough": 0.72,
+  "normal": 0.6
+ },
+ "bed_shoebox": {
+  "maps": {
+   "col": "assets-src/generated/bed/shoebox.png"
+  },
+  "size": [
+   1,
+   1
+  ],
+  "rough": 0.7
+ },
+ "bed_canvas_bin": {
+  "extends": "canvas"
+ },
+ "bed_leather_wine": {
+  "extends": "leather_cognac",
+  "tint": [
+   0.33,
+   0.14,
+   0.145
+  ]
+ },
+ "bed_felt_camel": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/base/felt_col.png"
+  },
+  "size": [
+   0.25,
+   0.25
+  ],
+  "tint": [
+   0.7,
+   0.55,
+   0.39
+  ],
+  "rough": 0.97,
+  "sheen": 0.3
+ },
+ "bed_straw": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/polyhaven/rough_linen/ao.jpg",
+   "nrm": "assets-src/polyhaven/rough_linen/nrm.jpg"
+  },
+  "size": [
+   0.2,
+   0.2
+  ],
+  "tint": [
+   0.86,
+   0.74,
+   0.54
+  ],
+  "rough": 0.75,
+  "normal": 1.4
+ },
+ "bed_ribbon": {
+  "type": "fabric",
+  "color": [
+   0.17,
+   0.155,
+   0.15
+  ],
+  "rough": 0.75
+ },
+ "bed_rope": {
+  "type": "fabric",
+  "maps": {
+   "col": "assets-src/generated/bed/rib_col.png",
+   "nrm": "assets-src/generated/bed/rib_nrm.png"
+  },
+  "size": [
+   0.09,
+   0.09
+  ],
+  "tint": [
+   0.86,
+   0.79,
+   0.67
+  ],
+  "rough": 0.97,
+  "normal": 0.8,
+  "sheen": 0.15
+ },
+ "bed_case_shell": {
+  "color": [
+   0.36,
+   0.42,
+   0.38
+  ],
+  "maps": {
+   "nrm": "assets-src/generated/base/grain_nrm.png"
+  },
+  "size": [
+   0.05,
+   0.05
+  ],
+  "rough": 0.42,
+  "normal": 0.8
+ }
+}
